@@ -1,0 +1,816 @@
+{
+  "source": "MISP Threat Intelligence Platform UI workflows mapped to NICE PROTECTION and DEFENSE TKS items (Rev 1)",
+  "tool": "misp",
+  "tasks": [
+    {
+      "id": "TASK-001",
+      "name": "Authenticate and access MISP platform",
+      "description": "Log into the MISP web interface using credentials to establish an authenticated session before performing threat intelligence tasks.",
+      "page": "/events/index",
+      "steps": [
+        "Navigate to MISP login page",
+        "Locate the Email textbox",
+        "Enter email credentials (e.g., admin@admin.test)",
+        "Locate the Password textbox",
+        "Enter password credentials",
+        "Click the Login button to submit the form",
+        "Verify successful authentication and redirect to events listing"
+      ],
+      "targetElement": "Email textbox, Password textbox, and Login button on the MISP login form",
+      "completionIndicator": "Redirected to MISP events index after successful login",
+      "tks": [
+        "K0680",
+        "K0685",
+        "K0742"
+      ]
+    },
+    {
+      "id": "TASK-002",
+      "name": "Browse and filter threat events",
+      "description": "Navigate to the Events index page, browse the event listing, and apply filters to locate specific threat intelligence events by date, organization, or threat level.",
+      "page": "/events/index",
+      "steps": [
+        "Navigate to Events index page",
+        "Read the events listing table column headers (Select, Published, Creator org, Owner org, ID, Clusters, Tags, #Attr., #Corr., Creator user, Date, Info, Distribution, Actions)",
+        "Identify event IDs, dates, organizations, and distribution levels in the table rows",
+        "Locate the search textbox ('Enter value to search') and combobox with options (Event info, All fields, ID / UUID, Tag)",
+        "Enter a search query and click the Filter button to filter events",
+        "Use 'Modify filters', 'My Events', 'Org Events', or 'Choose columns to show' links for additional filtering"
+      ],
+      "targetElement": "events listing table with search textbox, combobox (Event info/All fields/ID-UUID/Tag), Filter button, and links (Modify filters, My Events, Org Events, Choose columns to show)",
+      "completionIndicator": "Events table displays filtered results with event metadata visible",
+      "tks": [
+        "K0684",
+        "K0689",
+        "K0924",
+        "S0600",
+        "S0892"
+      ]
+    },
+    {
+      "id": "TASK-003",
+      "name": "View event details and attributes",
+      "description": "Open a specific threat event to examine its attributes, including indicators of compromise (IoCs), tags, galaxies, and related metadata.",
+      "page": "/events/view",
+      "steps": [
+        "Navigate to an event detail page (e.g., /events/view/{id})",
+        "Read event metadata fields (Event ID, Creator org, Owner org, Creator user, Tags, Date, Threat Level, Analysis, Distribution, Published)",
+        "Use toggle buttons (Attributes, Galaxies, Event graph, Event timeline, Correlation graph, Galaxy matrix, Reports, Discussion) to expand sections",
+        "Review event attributes table with columns (Date, Context, Category, Type, Value, Tags, Galaxies, Comment, Correlate, Related Events, Feed hits, IDS, Distribution, Sightings, Activity, Actions)",
+        "Check associated tags (TLP, custom) with Modify relationship and Remove tag buttons",
+        "Use event action links (View Correlation Graph, Edit Event, Add Attribute, Add Object, Download as…, Enrich Event)"
+      ],
+      "targetElement": "event metadata table (Event ID, Creator org, Owner org, Creator user, Tags, Date, Threat Level, Analysis, Distribution, Published) and toggle-section buttons (Attributes, Galaxies, Event graph, Event timeline, Correlation graph, Galaxy matrix, Reports, Discussion)",
+      "completionIndicator": "Event detail page displays with metadata fields, attributes table, tags, and toggle sections visible",
+      "tks": [
+        "K0684",
+        "K0689",
+        "K0789",
+        "K0924",
+        "S0572",
+        "S0600"
+      ]
+    },
+    {
+      "id": "TASK-004",
+      "name": "Search for specific indicators of compromise",
+      "description": "Use the Attributes index page to browse IoCs (IP addresses, domains, file hashes) across all events. The attributes listing table shows per-attribute details with correlation and sighting controls. For targeted searches, use the 'Search Attributes' link to access the advanced search form.",
+      "page": "/attributes/index",
+      "steps": [
+        "Navigate to Attributes index page",
+        "Review the attributes listing table with columns (Date, Event, Org, Category, Type, Value, Tags, Galaxies, Comment, Correlate, Related Events, Feed hits, IDS, Distribution, Sightings, Activity, Actions)",
+        "Browse attribute values to locate IoCs (IP addresses, domains, hashes)",
+        "Use the 'Search Attributes' sidebar link to access the advanced search form if a targeted search is needed",
+        "Check the Related Events column to identify cross-event correlations",
+        "Use per-attribute buttons (Toggle correlation, Add sighting, Mark as false-positive, Advanced sightings) to manage indicators"
+      ],
+      "targetElement": "attributes listing table with columns (Date, Event, Org, Category, Type, Value, Tags, Galaxies, Comment, Correlate, Related Events, Feed hits, IDS, Distribution, Sightings, Activity, Actions) and per-attribute action buttons (Toggle correlation, Add sighting, Mark as false-positive, Advanced sightings)",
+      "completionIndicator": "Attributes table displays IoC values with event references, correlation status, and sighting controls visible",
+      "tks": [
+        "K0684",
+        "K0789",
+        "K0924",
+        "S0544",
+        "S0572",
+        "S0614"
+      ]
+    },
+    {
+      "id": "TASK-005",
+      "name": "Explore MITRE ATT&CK galaxy mappings",
+      "description": "Navigate to the Galaxies page to explore MITRE ATT&CK framework mappings, reviewing threat actor techniques, tactics, and associated intelligence.",
+      "page": "/galaxies/index",
+      "steps": [
+        "Navigate to Galaxies index page",
+        "Review galaxies table with columns (ID, Icon, Name, Version, Namespace, Description, Enabled, Local Only, Actions)",
+        "Use the search textbox ('Enter value to search') and Filter button to locate specific galaxies, or use tab links (All, Enabled, Disabled)",
+        "Select the MITRE ATT&CK galaxy to browse its clusters",
+        "Read galaxy cluster descriptions, versions, and namespace information",
+        "Identify relationships between galaxy entries and threat events"
+      ],
+      "targetElement": "galaxies listing table with columns (ID, Icon, Name, Version, Namespace, Description, Enabled, Local Only, Actions), search textbox, and Filter button",
+      "completionIndicator": "Galaxies table displays with galaxy names, descriptions, and enabled status visible; galaxy detail view accessible",
+      "tks": [
+        "K0684",
+        "K0689",
+        "K0732",
+        "K0924",
+        "S0572"
+      ]
+    },
+    {
+      "id": "TASK-006",
+      "name": "Review galaxy cluster details",
+      "description": "Navigate to a specific galaxy view page to examine its clusters, including threat actor profiles, malware families, and attack patterns. Galaxy clusters are accessed through /galaxies/view/{id}, not a standalone index.",
+      "page": "/galaxies/index",
+      "steps": [
+        "Navigate to Galaxies index page and select a galaxy to view its clusters",
+        "On the galaxy view page, read the cluster listing table with columns (ID, Published, and cluster details)",
+        "Use tab links (All, Default, Custom, My Clusters, Deleted) to filter clusters",
+        "Use the search textbox ('Enter value to search') and Filter button to locate specific clusters",
+        "Select a cluster to view its description, metadata, and relationships",
+        "Use sidebar links (View Fork Tree, View Galaxy Relationships, Export Galaxy Clusters) for further analysis"
+      ],
+      "targetElement": "galaxy cluster listing table within galaxy view page, with search textbox, Filter button, and tab links (All, Default, Custom, My Clusters, Deleted)",
+      "completionIndicator": "Galaxy view page displays cluster listing with cluster names, descriptions, and navigation controls visible",
+      "tks": [
+        "K0684",
+        "K0689",
+        "K0732",
+        "K0789",
+        "K0924",
+        "S0572"
+      ]
+    },
+    {
+      "id": "TASK-007",
+      "name": "Manage and apply tags to events",
+      "description": "Navigate to the Tags page to review available tags, understand the tagging taxonomy, and apply tags to categorize threat intelligence events.",
+      "page": "/tags/index",
+      "steps": [
+        "Navigate to Tags index page",
+        "Review tags table with columns (ID, Exportable, Hidden, Local Only, Name, Restricted to org, Restricted to user, Taxonomy, Tagged events, Tagged attributes, Favourite, Actions)",
+        "Use the search textbox ('Enter value to search') and Filter button to locate specific tags",
+        "Switch between Simple and Advanced views via sidebar links",
+        "Toggle the Favourite checkbox to bookmark important tags",
+        "Review Tagged events and Tagged attributes counts for each tag"
+      ],
+      "targetElement": "tags listing table with columns (ID, Exportable, Hidden, Local Only, Name, Restricted to org, Restricted to user, Taxonomy, Tagged events, Tagged attributes, Favourite, Actions), search textbox, and Filter button",
+      "completionIndicator": "Tags table displays with tag names, taxonomy associations, and event/attribute counts visible",
+      "tks": [
+        "K0684",
+        "K0924",
+        "S0600"
+      ]
+    },
+    {
+      "id": "TASK-008",
+      "name": "Browse and apply taxonomies",
+      "description": "Navigate to the Taxonomies page to review classification systems used for categorizing threat intelligence data according to standardized frameworks.",
+      "page": "/taxonomies/index",
+      "steps": [
+        "Navigate to Taxonomies index page",
+        "Review taxonomies table with columns (ID, Namespace, Description, Version, Enabled, Required, Highlighted, Active Tags, Actions)",
+        "Use tab links (All, Enabled, Disabled) to filter by status",
+        "Use the search textbox ('Enter value to search') and Filter button to locate specific taxonomies",
+        "Select a taxonomy to view its predicates and classification entries",
+        "Understand how taxonomies structure threat classification through namespace and hierarchy"
+      ],
+      "targetElement": "taxonomies listing table with columns (ID, Namespace, Description, Version, Enabled, Required, Highlighted, Active Tags, Actions), search textbox, Filter button, and tab links (All, Enabled, Disabled)",
+      "completionIndicator": "Taxonomies table displays with namespace names, versions, enabled status, and active tag counts visible",
+      "tks": [
+        "K0684",
+        "K0689",
+        "K0924",
+        "S0600"
+      ]
+    },
+    {
+      "id": "TASK-009",
+      "name": "Manage threat intelligence feeds",
+      "description": "Navigate to the Feeds page to review configured threat intelligence feeds, their synchronization status, and manage feed subscriptions for automated IoC ingestion.",
+      "page": "/feeds/index",
+      "steps": [
+        "Navigate to Feeds index page",
+        "Review feeds table with columns (checkbox, ID, Enabled, Caching, Name, Format, Provider, Org, Source, URL, Headers, Target, Publish, Delta, Override, Distribution, Tag, Visible, Caching, Actions)",
+        "Use the search textbox ('Enter value to search') and Filter button, or tab links (Default feeds, Custom feeds, All feeds, Enabled feeds) to filter",
+        "Identify feed names, providers, and source URLs",
+        "Check Enabled and Caching status columns for each feed",
+        "Use sidebar links (Cache all feeds, Fetch and store all feed data, Feed overlap analysis matrix) for feed management"
+      ],
+      "targetElement": "feeds listing table with columns (ID, Enabled, Caching, Name, Format, Provider, Org, Source, URL, Distribution, Actions), search textbox, Filter button, and 'Load default feed metadata' button",
+      "completionIndicator": "Feeds table displays with feed names, providers, URLs, formats, enabled status, and caching status visible",
+      "tks": [
+        "K0684",
+        "K0689",
+        "K0848",
+        "K0924",
+        "S0600",
+        "S0645"
+      ]
+    },
+    {
+      "id": "TASK-010",
+      "name": "Review indicator sightings",
+      "description": "Review sightings of indicators of compromise within event views. Sightings are accessed per-attribute via 'Add sighting', 'Mark as false-positive', and 'Advanced sightings' buttons on the event detail page's attributes table. The sightings listing (Date, Organisation, Type, Source, Event ID, Attribute ID, Actions) loads within event context.",
+      "page": "/events/view",
+      "steps": [
+        "Navigate to an event detail page",
+        "Locate the attributes table with the Sightings and Activity columns",
+        "Use per-attribute 'Add sighting' button to record a new sighting observation",
+        "Use 'Mark as false-positive' button to flag false-positive indicators",
+        "Use 'Advanced sightings' button to view the sightings listing (Date, Organisation, Type, Source, Event ID, Attribute ID, Actions)",
+        "Assess indicator activity over time through sighting dates and types"
+      ],
+      "targetElement": "per-attribute sighting buttons (Add sighting, Mark as false-positive, Advanced sightings) in the event view attributes table, with sightings listing columns (Date, Organisation, Type, Source, Event ID, Attribute ID, Actions)",
+      "completionIndicator": "Sighting controls visible on attribute rows; Advanced sightings view shows sighting dates, organisations, types, and sources",
+      "tks": [
+        "K0684",
+        "K0789",
+        "K0924",
+        "S0544",
+        "S0572"
+      ]
+    },
+    {
+      "id": "TASK-011",
+      "name": "Analyze threat intelligence dashboard",
+      "description": "Navigate to the Dashboard page to review threat intelligence summaries, trend charts, and key metrics for situational awareness.",
+      "page": "/dashboards/index",
+      "steps": [
+        "Navigate to Dashboard page",
+        "Review dashboard configuration links (View Dashboard, Add Widget, Import Config JSON, Export Config JSON, Save Dashboard Config, List Dashboard Templates)",
+        "View dashboard widgets displaying event creation trends over time",
+        "Check attribute type distributions in widget panels",
+        "Identify organization contribution metrics",
+        "Assess overall threat landscape from dashboard data visualizations"
+      ],
+      "targetElement": "dashboard page with widget configuration links (View Dashboard, Add Widget, Import/Export Config JSON, Save Dashboard Config, List Dashboard Templates) and JS-rendered data visualization widgets",
+      "completionIndicator": "Dashboard displays with configuration links and data visualization widgets populated",
+      "tks": [
+        "K0684",
+        "K0689",
+        "K0848",
+        "K0924",
+        "S0600",
+        "S0904"
+      ]
+    },
+    {
+      "id": "TASK-012",
+      "name": "Explore event correlation graph",
+      "description": "Navigate to the Correlation Graph view for a specific event to visualize relationships between events, attributes, and threat actors for advanced threat analysis.",
+      "page": "/events/viewGraph",
+      "steps": [
+        "Navigate to event correlation graph view (e.g., /events/viewGraph/{id}) via 'View Correlation Graph' link on event detail page",
+        "Wait for the canvas-based graph visualization to render",
+        "Use the 'Toggle physics' button to enable/disable graph physics simulation",
+        "Identify event nodes and attribute connections in the graph",
+        "Read node labels and relationship types in the visualization",
+        "Use event action links (View Event, Edit Event, Add Attribute, Download as…) for further analysis"
+      ],
+      "targetElement": "canvas-based correlation graph visualization with 'Toggle physics' button and event action links",
+      "completionIndicator": "Correlation graph renders on canvas showing event relationships and attribute connections with physics toggle available",
+      "tks": [
+        "K0684",
+        "K0689",
+        "K0924",
+        "K1176",
+        "S0572",
+        "S0600"
+      ]
+    },
+    {
+      "id": "TASK-013",
+      "name": "Manage user accounts and roles",
+      "description": "Navigate to the Users admin page to review user accounts, their roles, organizations, and access levels for platform administration.",
+      "page": "/admin/users/index",
+      "steps": [
+        "Navigate to Users admin page",
+        "Review users table with columns (checkbox, ID, Org, Role, Email, NIDS SID, Last Login, Created, Last API Access, Actions)",
+        "Use the search textbox ('Enter value to search') and Filter button to locate specific users",
+        "Use tab links (All, Enabled, Disabled, Inactive) to filter users by status",
+        "Check Last Login and Last API Access timestamps for activity monitoring",
+        "Use sidebar links (Add User, Pending registrations, Contact Users) for user management"
+      ],
+      "targetElement": "users admin table with columns (ID, Org, Role, Email, NIDS SID, Last Login, Created, Last API Access, Actions), search textbox, Filter button, and tab links (All, Enabled, Disabled, Inactive)",
+      "completionIndicator": "User account list displayed with roles, organizations, login timestamps, and filter controls visible",
+      "tks": [
+        "K0680",
+        "K0685",
+        "K0716",
+        "K0742",
+        "K0924",
+        "S0600"
+      ]
+    },
+    {
+      "id": "TASK-014",
+      "name": "Review organization configurations",
+      "description": "Navigate to the Organizations page to review participating organizations, their sharing profiles, and inter-organizational trust relationships.",
+      "page": "/organisations/index",
+      "steps": [
+        "Navigate to Organizations index page",
+        "Review organizations table with columns (ID, Name, UUID, Description, Nationality, Sector, Type, Contacts, Added by, Local, Users, Restrictions, Actions)",
+        "Use the search textbox ('Enter value to search') and Filter button to locate specific organizations",
+        "Use tab links (Local organisations, Known remote organisations, All organisations) to filter by scope",
+        "Review Nationality, Sector, and Type columns to understand organization profiles",
+        "Check the Users column for member counts per organization"
+      ],
+      "targetElement": "organizations listing table with columns (ID, Name, UUID, Description, Nationality, Sector, Type, Contacts, Added by, Local, Users, Restrictions, Actions), search textbox, and Filter button",
+      "completionIndicator": "Organizations table displays with names, UUIDs, descriptions, sectors, nationality, user counts, and local/remote status visible",
+      "tks": [
+        "K0680",
+        "K0689",
+        "K0924",
+        "S0600"
+      ]
+    },
+    {
+      "id": "TASK-015",
+      "name": "Manage MISP server synchronization",
+      "description": "Navigate to the Servers page to review configured MISP server connections, synchronization status, and inter-instance sharing configurations.",
+      "page": "/servers/index",
+      "steps": [
+        "Navigate to Servers index page",
+        "Review servers table with columns (ID, Name, Prio, Connection test, Sync user, Reset API key, Internal, Push, Pull, Push Sightings, Push Clusters, Pull Clusters, Push Analyst Data, Pull Analyst Data, Cache, Unpublish Event, Publish Without Email, URL, Remote Organisation, Cert File, Client Cert File, Self Signed, Skip Proxy, Org, Bound Sync Users, Actions)",
+        "Identify connected MISP instances by reviewing Name and URL columns",
+        "Check synchronization status via Push, Pull, Push Sightings, Push Clusters, Pull Clusters columns",
+        "Review Connection test column for connectivity status",
+        "Use sidebar links (Create Sync Config, New Servers, Server overlap analysis matrix) for server management"
+      ],
+      "targetElement": "servers listing table with columns (ID, Name, Prio, Connection test, Push, Pull, Push Sightings, Push Clusters, Pull Clusters, URL, Remote Organisation, Self Signed, Actions)",
+      "completionIndicator": "Servers table displays with instance names, URLs, sync status columns (Push/Pull/Sightings/Clusters), and connection test results visible",
+      "tks": [
+        "K0689",
+        "K0848",
+        "K0924",
+        "S0600",
+        "S0645"
+      ]
+    },
+    {
+      "id": "TASK-016",
+      "name": "Review and manage warninglists",
+      "description": "Navigate to the Warninglists page to review lists of known benign indicators (e.g., legitimate domains, IPs) that should be flagged to avoid false positives in threat analysis.",
+      "page": "/warninglists/index",
+      "steps": [
+        "Navigate to Warninglists index page",
+        "Review warninglists table with columns (ID, Name, Version, Description, Category, Type, Entries, Default, Enabled, Actions)",
+        "Use the search textbox ('Enter value to search') and Filter button to locate specific warninglists",
+        "Use tab links (All, Enabled, Disabled) to filter by status",
+        "Check the Entries column for the number of indicators per list",
+        "Use the 'Search in Warninglists' sidebar link to cross-reference attributes against warninglist entries"
+      ],
+      "targetElement": "warninglists listing table with columns (ID, Name, Version, Description, Category, Type, Entries, Default, Enabled, Actions), search textbox, Filter button, and tab links (All, Enabled, Disabled)",
+      "completionIndicator": "Warninglists table displays with list names, descriptions, categories, entry counts, and enabled status visible",
+      "tks": [
+        "K0684",
+        "K0689",
+        "K0924",
+        "S0600"
+      ]
+    },
+    {
+      "id": "TASK-017",
+      "name": "Filter events by threat level and analysis status",
+      "description": "Apply filters on the Events page to isolate events by threat level (high, medium, low) and analysis status (initial, ongoing, completed) for prioritized investigation.",
+      "page": "/events/index",
+      "steps": [
+        "Navigate to Events index page",
+        "Use the search textbox ('Enter value to search') with the combobox set to 'Event info' or 'All fields' to search for events",
+        "Click 'Modify filters' link to access advanced filter controls for threat level and analysis status",
+        "Apply filters to isolate high-priority events",
+        "Review filtered event list in the events table",
+        "Identify events requiring immediate attention based on filtered results"
+      ],
+      "targetElement": "events search textbox, combobox (Event info/All fields/ID-UUID/Tag), Filter button, and 'Modify filters' link for advanced filtering by threat level and analysis status",
+      "completionIndicator": "Events filtered by search criteria with prioritized results visible in the events table",
+      "tks": [
+        "K0684",
+        "K0689",
+        "K0816",
+        "K0924",
+        "S0600",
+        "S0892"
+      ]
+    },
+    {
+      "id": "TASK-018",
+      "name": "Investigate threat actor profiles via galaxies",
+      "description": "Use the Galaxies page to research threat actor profiles, understanding their known TTPs, motivations, and targeted sectors.",
+      "page": "/galaxies/index",
+      "steps": [
+        "Navigate to Galaxies index page",
+        "Use the search textbox to search for 'threat actor' or browse the galaxies table (ID, Icon, Name, Version, Namespace, Description, Enabled, Local Only, Actions)",
+        "Select a threat actors galaxy to view its clusters",
+        "On the galaxy view page, browse threat actor cluster entries using search textbox and tab links (All, Default, Custom, My Clusters)",
+        "Select a specific threat actor cluster to read its description, aliases, and motivations",
+        "Review associated techniques, target sectors, and event relationships"
+      ],
+      "targetElement": "galaxies table with search textbox and Filter button, and galaxy view page showing threat actor clusters with search, tab links, and cluster detail views",
+      "completionIndicator": "Threat actor galaxy selected and cluster listing displayed with actor profiles accessible",
+      "tks": [
+        "K0684",
+        "K0689",
+        "K0732",
+        "K0789",
+        "K0831",
+        "S0572"
+      ]
+    },
+    {
+      "id": "TASK-019",
+      "name": "Export event data for external analysis",
+      "description": "Use event export functionality to download threat intelligence data in structured formats (STIX, OpenIOC, CSV) for integration with external security tools.",
+      "page": "/events/view",
+      "steps": [
+        "Navigate to a specific event view (e.g., /events/view/{id})",
+        "Locate the 'Download as…' link in the event action sidebar",
+        "Click 'Download as…' to reveal available export formats",
+        "Select the desired export format from the dropdown",
+        "Initiate the export/download",
+        "Confirm export completion or file download"
+      ],
+      "targetElement": "'Download as…' link in the event view sidebar, providing access to export format options",
+      "completionIndicator": "Event data export initiates via the 'Download as…' action in the selected format",
+      "tks": [
+        "K0684",
+        "K0924",
+        "S0589",
+        "S0600"
+      ]
+    },
+    {
+      "id": "TASK-020",
+      "name": "Analyze attribute type distributions",
+      "description": "Use the Attributes index page to analyze the distribution of attribute types (IP addresses, domains, hashes, etc.) across events for understanding the threat intelligence composition.",
+      "page": "/attributes/index",
+      "steps": [
+        "Navigate to Attributes index page",
+        "Review attribute listing table with columns (Date, Event, Org, Category, Type, Value, Tags, Galaxies, Comment, Correlate, Related Events, Feed hits, IDS, Distribution, Sightings, Activity, Actions)",
+        "Identify attribute types and categories by examining the Category and Type columns",
+        "Use the export combobox at the bottom of the page to export attribute data in various formats (CSV, JSON, STIX, STIX2, Suricata, Snort, YARA, etc.)",
+        "Assess the distribution of indicator types by browsing attribute rows and categories",
+        "Identify the most common IoC categories (network-activity, payload-delivery, etc.)"
+      ],
+      "targetElement": "attributes table with columns (Date, Event, Org, Category, Type, Value, Tags, Galaxies, Comment, Correlate, Related Events, Feed hits, IDS, Distribution, Sightings, Activity, Actions) and export combobox with format options",
+      "completionIndicator": "Attribute table displays IoC values with Category and Type columns showing indicator type distribution across events",
+      "tks": [
+        "K0684",
+        "K0689",
+        "K0924",
+        "S0600",
+        "S0904"
+      ]
+    },
+    {
+      "id": "TASK-021",
+      "name": "Review event sharing and distribution settings",
+      "description": "Examine event distribution levels and sharing group configurations to understand how threat intelligence is shared between organizations.",
+      "page": "/events/view",
+      "steps": [
+        "Navigate to a specific event view (e.g., /events/view/{id})",
+        "Locate the Distribution field in the event metadata table (showing distribution level such as 'Community', 'Organisation only', etc.)",
+        "Review the Tags field for TLP (Traffic Light Protocol) tags (e.g., tlp:amber, tlp:green, tlp:white) with Modify relationship and Remove tag buttons",
+        "Check the Creator org and Owner org fields to identify organizational ownership",
+        "Review the Published field for publication status and timestamps",
+        "Assess information sharing compliance based on distribution level and TLP tagging"
+      ],
+      "targetElement": "event metadata table fields (Distribution, Tags with TLP labels, Creator org, Owner org, Published) in the event detail view",
+      "completionIndicator": "Event sharing configuration visible with Distribution level, TLP tags, organization ownership, and publication status displayed",
+      "tks": [
+        "K0680",
+        "K0689",
+        "K0924",
+        "S0600"
+      ]
+    },
+    {
+      "id": "TASK-022",
+      "name": "Track threat intelligence trends over time",
+      "description": "Use the Dashboard and Events pages to identify trends in threat intelligence data, including emerging threat types, increasing IoC volumes, and shifting attack patterns.",
+      "page": "/dashboards/index",
+      "steps": [
+        "Navigate to Dashboard page",
+        "Use 'Add Widget' link to configure trend visualization widgets if not already present",
+        "Review event creation timeline charts in dashboard widgets",
+        "Identify trending threat categories from widget data",
+        "Compare recent event volumes to historical baselines",
+        "Use 'Save Dashboard Config' and 'Export Config JSON' links to preserve or share dashboard layouts"
+      ],
+      "targetElement": "dashboard page with JS-rendered trend widgets and configuration links (View Dashboard, Add Widget, Import/Export Config JSON, Save Dashboard Config)",
+      "completionIndicator": "Dashboard displays trend charts and timeline visualizations showing temporal patterns in threat intelligence data",
+      "tks": [
+        "K0684",
+        "K0689",
+        "K0816",
+        "K0848",
+        "K0924",
+        "S0600",
+        "S0904"
+      ]
+    },
+    {
+      "id": "TASK-023",
+      "name": "Correlate IoCs across multiple events",
+      "description": "Use attribute searches and correlation features to identify indicators that appear across multiple events, revealing connections between seemingly separate incidents.",
+      "page": "/attributes/index",
+      "steps": [
+        "Navigate to Attributes index page",
+        "Review the attributes table, paying attention to the Correlate, Related Events, and Feed hits columns",
+        "Use per-attribute 'Toggle correlation' checkbox to enable/disable correlation for specific indicators",
+        "Check the Related Events column to identify which events share common indicators",
+        "Use the 'Search Attributes' sidebar link to access the advanced search form for targeted IoC lookups",
+        "Assess whether correlated events (shared indicators across multiple events) indicate a coordinated campaign"
+      ],
+      "targetElement": "attributes table with Correlate column (Toggle correlation checkbox), Related Events column showing cross-event matches, and 'Search Attributes' sidebar link for targeted searches",
+      "completionIndicator": "Cross-event correlations visible in Related Events column showing shared indicators between multiple events",
+      "tks": [
+        "K0684",
+        "K0689",
+        "K0732",
+        "K0789",
+        "K0924",
+        "S0544",
+        "S0572"
+      ]
+    },
+    {
+      "id": "TASK-024",
+      "name": "Assess feed health and coverage",
+      "description": "Review the Feeds page to evaluate the health and coverage of configured threat intelligence feeds, ensuring adequate indicator sources are active and current.",
+      "page": "/feeds/index",
+      "steps": [
+        "Navigate to Feeds index page",
+        "Review feeds table with columns (ID, Enabled, Caching, Name, Format, Provider, Source, URL, Distribution, Actions)",
+        "Check Enabled and Caching status columns for each feed to identify active and cached feeds",
+        "Use tab links (Default feeds, Custom feeds, All feeds, Enabled feeds) to filter by feed category",
+        "Use 'Feed overlap analysis matrix' sidebar link to assess coverage and identify gaps",
+        "Verify feed diversity by reviewing Provider, Format, and Source columns across all configured feeds"
+      ],
+      "targetElement": "feeds table with Enabled and Caching status columns, search textbox, Filter button, tab links (Default/Custom/All/Enabled feeds), and 'Feed overlap analysis matrix' sidebar link",
+      "completionIndicator": "Feed health assessment visible with enabled status, caching status, provider diversity, and overlap analysis accessible",
+      "tks": [
+        "K0684",
+        "K0848",
+        "K0924",
+        "S0600",
+        "S0645"
+      ]
+    },
+    {
+      "id": "TASK-025",
+      "name": "Identify false positives using warninglists",
+      "description": "Use warninglists to identify potential false positive indicators in events by cross-referencing attributes against known benign indicator lists.",
+      "page": "/warninglists/index",
+      "steps": [
+        "Navigate to Warninglists index page",
+        "Use tab links (All, Enabled, Disabled) to view enabled warninglists",
+        "Review warninglists table columns (ID, Name, Version, Description, Category, Type, Entries, Default, Enabled, Actions)",
+        "Select a warninglist to view its entries and identify categories of benign indicators covered",
+        "Use the 'Search in Warninglists' sidebar link to cross-reference specific attribute values against all warninglist entries",
+        "Flag potential false positives based on warninglist matches for further review"
+      ],
+      "targetElement": "warninglists table with columns (ID, Name, Version, Description, Category, Type, Entries, Default, Enabled, Actions), tab links (All, Enabled, Disabled), and 'Search in Warninglists' sidebar link for cross-referencing",
+      "completionIndicator": "Warninglist entries accessible for cross-referencing; 'Search in Warninglists' link available to check attribute values against known benign indicators",
+      "tks": [
+        "K0684",
+        "K0689",
+        "K0924",
+        "S0544",
+        "S0600"
+      ]
+    },
+    {
+      "id": "TASK-026",
+      "name": "Review and manage sharing groups",
+      "description": "Navigate to the Sharing Groups page to review configured sharing groups that define how threat intelligence is distributed between organizations. Sharing groups control which organizations can access specific events and attributes.",
+      "page": "/sharing_groups/index",
+      "steps": [
+        "Navigate to Sharing Groups index page",
+        "Review sharing groups table with sortable columns (ID, UUID, Name, Creator, Description, Org count, Releasable to, Actions)",
+        "Use the search textbox ('Enter value to search') and Filter button to locate specific sharing groups",
+        "Use tab links ('Active Sharing Groups', 'Passive Sharing Groups') to filter by participation type",
+        "Check Org count and Releasable to columns to understand group membership and distribution scope",
+        "Use sidebar links ('Add Sharing Group', 'List Sharing Group Blueprints', 'Add Sharing Group Blueprint') for sharing group management"
+      ],
+      "targetElement": "sharing groups listing table with sortable columns (ID, UUID, Name, Creator, Description, Org count, Releasable to, Actions), search textbox, Filter button, and tab links (Active Sharing Groups, Passive Sharing Groups)",
+      "completionIndicator": "Sharing groups table displays with group names, UUIDs, creators, org counts, and distribution scope visible; Add link and tab links accessible",
+      "tks": [
+        "K0680",
+        "K0689",
+        "K0924",
+        "S0600"
+      ]
+    },
+    {
+      "id": "TASK-027",
+      "name": "Configure sharing group membership and distribution",
+      "description": "Use the Sharing Groups page to manage organization membership within sharing groups, controlling which organizations can access shared threat intelligence through fine-grained distribution settings.",
+      "page": "/sharing_groups/index",
+      "steps": [
+        "Navigate to Sharing Groups index page",
+        "Review existing sharing groups in the table (ID, UUID, Name, Creator, Description, Org count, Releasable to, Actions)",
+        "Click the 'Add' link to create a new sharing group with specified organization membership",
+        "Review the Org count column to assess current group membership sizes",
+        "Check the Releasable to column to verify distribution scope for each group",
+        "Use sidebar link 'List Sharing Group Blueprints' to review reusable sharing templates"
+      ],
+      "targetElement": "'Add' link for creating new sharing groups, sharing groups table with Org count and Releasable to columns, and 'List Sharing Group Blueprints' sidebar link",
+      "completionIndicator": "Sharing group creation accessible via Add link; existing groups show org membership counts and distribution scope in the table",
+      "tks": [
+        "K0680",
+        "K0685",
+        "K0716",
+        "K0924",
+        "S0600"
+      ]
+    },
+    {
+      "id": "TASK-028",
+      "name": "Manage TAXII server connections for automated threat sharing",
+      "description": "Navigate to the TAXII Servers page to configure and manage connections to TAXII (Trusted Automated eXchange of Indicator Information) servers for standardized, automated threat intelligence sharing between MISP and external platforms.",
+      "page": "/TaxiiServers/index",
+      "steps": [
+        "Navigate to TAXII Servers index page",
+        "Read the page description explaining TAXII server connectivity for pushing data with filters",
+        "Review TAXII servers table with columns (Id, Name, Baseurl, Skip Proxy, API root, Collection, Filters, api_key, Description, Actions)",
+        "Use the search textbox ('Enter value to search') and Filter button to locate specific TAXII servers",
+        "Click the 'Add TAXII Server' link to configure a new TAXII server connection",
+        "Use sidebar links ('Create Sync Config', 'List Servers', 'Server overlap analysis matrix', 'List Communities', 'List Cerebrates') for related sync management"
+      ],
+      "targetElement": "TAXII servers listing table with columns (Id, Name, Baseurl, Skip Proxy, API root, Collection, Filters, api_key, Description, Actions), search textbox, Filter button, and 'Add TAXII Server' link",
+      "completionIndicator": "TAXII servers table displays with server names, base URLs, API roots, collections, and filter configurations visible; Add TAXII Server link accessible",
+      "tks": [
+        "K0689",
+        "K0848",
+        "K0924",
+        "S0600",
+        "S0645"
+      ]
+    },
+    {
+      "id": "TASK-029",
+      "name": "Analyze top correlations and over-correlating indicators",
+      "description": "Navigate to the Top Correlations page to identify the most frequently correlated attribute values across events. This helps detect over-correlating indicators that may need exclusion and reveals high-value IoCs that appear across multiple threat events.",
+      "page": "/correlations/top",
+      "steps": [
+        "Navigate to Top Correlations page",
+        "Read the description explaining that the page shows values with the most correlation entries",
+        "Review top correlations table with columns (Value, Excluded, Correlation count, Actions)",
+        "Note the Cache age indicator and use the 'Regenerate cache' link to refresh correlation data if stale",
+        "Identify over-correlating values by reviewing high correlation counts",
+        "Use sidebar links ('List Correlation Exclusions', 'Add Correlation Exclusion', 'Over-correlating Values') to manage exclusions for false-positive-prone indicators"
+      ],
+      "targetElement": "top correlations table with columns (Value, Excluded, Correlation count, Actions), cache age indicator, 'Regenerate cache' link, and sidebar links (List Correlation Exclusions, Add Correlation Exclusion, Over-correlating Values)",
+      "completionIndicator": "Top correlations table displays with attribute values, exclusion status, correlation counts, and cache age visible; correlation management links accessible",
+      "tks": [
+        "K0684",
+        "K0689",
+        "K0789",
+        "K0924",
+        "S0544",
+        "S0572"
+      ]
+    },
+    {
+      "id": "TASK-030",
+      "name": "Export bulk threat intelligence in multiple formats",
+      "description": "Navigate to the Event Export page to generate and download bulk threat intelligence data in various standardized formats (JSON, XML, STIX, STIX2, Suricata, Snort, CSV, RPZ) for integration with external security tools and NIDS/HIDS systems.",
+      "page": "/events/export",
+      "steps": [
+        "Navigate to Event Export page",
+        "Review the export formats table with columns (Type, Last Update, Description, Outdated, Filesize, Progress, Actions)",
+        "Identify available export types: JSON, XML, CSV_Sig, CSV_All, Suricata, Snort, Bro, STIX, STIX2, RPZ, TEXT",
+        "Check the Outdated column to determine if cached exports need regeneration",
+        "Use the Download button for each format to retrieve pre-generated exports, or Generate button to create fresh exports",
+        "Note the deprecation warning recommending the REST client for refined search-based exports"
+      ],
+      "targetElement": "export formats table with columns (Type, Last Update, Description, Outdated, Filesize, Progress, Actions) listing 11 export types (JSON, XML, CSV_Sig, CSV_All, Suricata, Snort, Bro, STIX, STIX2, RPZ, TEXT) with Download and Generate buttons per row",
+      "completionIndicator": "Export page displays with all format types listed, showing last update timestamps, outdated status, and Download/Generate action buttons for each format",
+      "tks": [
+        "K0684",
+        "K0924",
+        "S0589",
+        "S0600"
+      ]
+    },
+    {
+      "id": "TASK-031",
+      "name": "Perform advanced attribute search for targeted IoC hunting",
+      "description": "Navigate to the Attribute Search page to perform targeted searches across all event attributes using multiple filter criteria including expressions, tags, event IDs, organizations, types, categories, and temporal ranges for focused indicator-of-compromise hunting.",
+      "page": "/attributes/search",
+      "steps": [
+        "Navigate to Attribute Search page via the 'Search Attributes' sidebar link or directly",
+        "Review the 'Search Attribute' form group with its search fields",
+        "Enter search expressions in the 'Containing the following expressions' textbox (supports multiple lines, NOT operator with !)",
+        "Optionally filter by tag using the 'Having tag or being an attribute of an event having the tag' textbox",
+        "Optionally filter by event ID/UUID using the 'Being attributes of the following event IDs, event UUIDs or attribute UUIDs' textbox",
+        "Optionally filter by organization using the 'From the following organisation(s)' textbox",
+        "Use checkboxes ('Only find IOCs flagged as to IDS', 'Exclude IOCs spotted in a warning list') for refined filtering",
+        "Optionally set First seen/Last seen date and time ranges for temporal filtering",
+        "Click the Search button to execute the attribute search"
+      ],
+      "targetElement": "'Search Attribute' form group with textboxes (Containing the following expressions, Having tag, Event IDs/UUIDs, Organisation, Object relation), checkboxes (IDS flag, Warning list exclusion), First seen/Last seen date/time fields, and Search button",
+      "completionIndicator": "Search results display matching attributes based on specified criteria; form fields accept input and Search button initiates the query",
+      "tks": [
+        "K0684",
+        "K0789",
+        "K0924",
+        "S0544",
+        "S0572",
+        "S0614"
+      ]
+    }
+  ],
+  "unmappableTks": {
+    "description": "TKS items that cannot be assessed through MISP's web UI. These require organizational knowledge, different tools, or activities outside threat intelligence platform operations. K0723 was recategorized from legal-regulatory-policy to non-threat-intelligence-domain in US-014 (vulnerability data sources are outside MISP's threat intel scope, not a legal/regulatory issue).",
+    "categories": {
+      "legal-regulatory-policy": {
+        "description": "Legal, regulatory, or organizational policy knowledge not assessable via tool UI",
+        "tks": [
+          "K0675",
+          "K0676",
+          "K0677",
+          "K0709",
+          "K0747",
+          "K0756",
+          "K0892",
+          "K0917",
+          "K0918",
+          "K0919",
+          "K0934"
+        ]
+      },
+      "non-threat-intelligence-domain": {
+        "description": "Knowledge or skills in domains outside threat intelligence analysis and sharing",
+        "tks": [
+          "K0018",
+          "K0068",
+          "K0674",
+          "K0691",
+          "K0692",
+          "K0701",
+          "K0707",
+          "K0723",
+          "K0724",
+          "K0736",
+          "K0743",
+          "K0744",
+          "K0757",
+          "K0760",
+          "K0772",
+          "K0781",
+          "K0784",
+          "K0793",
+          "K0797",
+          "K0805",
+          "K0811",
+          "K0813",
+          "K0815",
+          "K0849",
+          "K0857",
+          "K0898",
+          "K0915",
+          "K0937",
+          "K0939",
+          "K0942",
+          "K0948",
+          "K0950",
+          "K0956",
+          "K1079",
+          "K1108"
+        ]
+      },
+      "requires-different-tools": {
+        "description": "Skills or abilities requiring tools or activities MISP does not provide",
+        "tks": [
+          "S0077",
+          "S0080",
+          "S0156",
+          "S0446",
+          "S0547",
+          "S0552",
+          "S0566",
+          "S0574",
+          "S0578",
+          "S0591",
+          "S0592",
+          "S0593",
+          "S0597",
+          "S0615",
+          "S0627",
+          "S0642",
+          "S0643",
+          "S0651",
+          "S0667",
+          "S0688",
+          "S0712",
+          "S0719",
+          "S0804"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,896 @@
+{
+  "source": "OpenVAS/Greenbone Security Assistant UI workflows mapped to NICE PROTECTION and DEFENSE TKS items (Rev 1)",
+  "tool": "openvas",
+  "tasks": [
+    {
+      "id": "TASK-001",
+      "name": "Authenticate and access Greenbone Security Assistant",
+      "description": "Log into the Greenbone Security Assistant (GSA) web interface using credentials to establish an authenticated session before performing vulnerability management tasks.",
+      "page": "/dashboards",
+      "steps": [
+        "Navigate to GSA login page",
+        "Locate the username input field",
+        "Enter username credentials",
+        "Locate the password input field",
+        "Enter password credentials",
+        "Submit the login form",
+        "Verify successful authentication and redirect to dashboard"
+      ],
+      "targetElement": "login form fields and submit button",
+      "completionIndicator": "Redirected to GSA dashboard after successful login",
+      "tks": [
+        "K0680",
+        "K0685",
+        "K0742"
+      ]
+    },
+    {
+      "id": "TASK-002",
+      "name": "Review vulnerability overview dashboard",
+      "description": "Navigate to the GSA dashboard to review high-level vulnerability summaries, severity distributions, and recent scan results for overall security posture awareness.",
+      "page": "/dashboards",
+      "steps": [
+        "Navigate to the Dashboard page",
+        "Read the vulnerability severity distribution chart",
+        "Identify counts of critical, high, medium, and low vulnerabilities",
+        "Review recent scan task status from Tasks by Status widget",
+        "Check NVTs by Severity Class widget for vulnerability test coverage",
+        "Identify any trending or newly discovered vulnerabilities from CVEs by Creation Time chart"
+      ],
+      "targetElement": "dashboard widgets: Tasks by Severity Class, Tasks by Status, CVEs by Creation Time, NVTs by Severity Class",
+      "completionIndicator": "Dashboard displays with four widget panels showing severity distributions and scan summaries",
+      "tks": [
+        "K0682",
+        "K0688",
+        "K0848",
+        "K0924",
+        "S0544",
+        "S0600",
+        "S0904"
+      ]
+    },
+    {
+      "id": "TASK-003",
+      "name": "Create scan targets",
+      "description": "Navigate to the Targets page and create a new scan target by specifying host IP addresses or ranges to be scanned for vulnerabilities.",
+      "page": "/targets",
+      "steps": [
+        "Navigate to the Targets page",
+        "Click the New Icon button to create a new target",
+        "Enter target name",
+        "Specify host IP addresses or CIDR ranges",
+        "Configure port list selection",
+        "Save the target configuration",
+        "Verify the new target appears in the target list"
+      ],
+      "targetElement": "New Icon button and targets table with Name, Hosts, IPs, Port List, Credentials, Actions columns",
+      "completionIndicator": "New target entry appears in the targets table with specified host configuration",
+      "tks": [
+        "K0674",
+        "K0924",
+        "S0600"
+      ]
+    },
+    {
+      "id": "TASK-004",
+      "name": "Configure vulnerability scan task",
+      "description": "Create and configure a new scan task by selecting a target, scan configuration, and scanner to define how vulnerability assessment will be performed.",
+      "page": "/tasks",
+      "steps": [
+        "Navigate to the Tasks page",
+        "Click the New Icon button (or Wizard Icon for guided setup) to create a new task",
+        "Enter task name and description",
+        "Select the scan target from available targets",
+        "Choose a scan configuration (Full and fast, Discovery, etc.)",
+        "Select the scanner to use",
+        "Save the task configuration"
+      ],
+      "targetElement": "New Icon button, Wizard Icon button, and new task form with target and scan config selectors",
+      "completionIndicator": "New scan task appears in the tasks list with configured parameters",
+      "tks": [
+        "K0682",
+        "K0691",
+        "K0924",
+        "S0544",
+        "S0600"
+      ]
+    },
+    {
+      "id": "TASK-005",
+      "name": "Start and monitor scan execution",
+      "description": "Start a configured scan task and monitor its execution progress, checking status indicators and completion percentage.",
+      "page": "/tasks",
+      "steps": [
+        "Navigate to the Tasks page",
+        "Identify the target scan task in the list",
+        "Locate and click the Start Icon button in the task's Actions column",
+        "Monitor the scan progress indicator in the Status column",
+        "Check the scan status (New, Requested, Running, Done, Interrupted)",
+        "Review intermediate result counts as scan progresses"
+      ],
+      "targetElement": "task row Start Icon button and Status column progress indicator",
+      "completionIndicator": "Scan task shows running status with progress percentage updating",
+      "tks": [
+        "K0682",
+        "K0848",
+        "K0924",
+        "S0544",
+        "S0600",
+        "S0645"
+      ]
+    },
+    {
+      "id": "TASK-006",
+      "name": "Review scan task list and history",
+      "description": "Review the Tasks page to examine all configured scans, their last run dates, statuses, and overall scan management.",
+      "page": "/tasks",
+      "steps": [
+        "Navigate to the Tasks page",
+        "Read the task list table columns: Name, Status, Reports, Last Report, Severity, Trend, Actions",
+        "Review task names and descriptions",
+        "Check each task's Status column (New, Done, Interrupted, Running)",
+        "Identify the number of reports per task in the Reports column",
+        "Sort tasks by clicking column header sort buttons (Name, Status, Reports, Last Report, Severity, Trend)"
+      ],
+      "targetElement": "tasks table with Name, Status, Reports, Last Report, Severity, Trend, Actions columns",
+      "completionIndicator": "Tasks table displays with scan history and status information visible for each task row",
+      "tks": [
+        "K0848",
+        "K0924",
+        "S0600",
+        "S0645"
+      ]
+    },
+    {
+      "id": "TASK-007",
+      "name": "View scan report details",
+      "description": "Navigate to the Reports page and open a completed scan report to review vulnerability findings, host summaries, and severity breakdowns.",
+      "page": "/reports",
+      "steps": [
+        "Navigate to the Reports page",
+        "Review the report list table columns: Date, Status, Task, Severity, Critical, High, Medium, Low, Log, False Pos., Actions",
+        "Click a report Date link to open the report detail view",
+        "Read the report summary including severity breakdown (Critical, High, Medium, Low counts)",
+        "Review the host-level vulnerability summary",
+        "Navigate through report sections"
+      ],
+      "targetElement": "report list table with Date, Status, Task, Severity, Critical, High, Medium, Low, Log, False Pos., Actions columns",
+      "completionIndicator": "Report detail view displays with vulnerability findings and severity breakdown",
+      "tks": [
+        "K0682",
+        "K0688",
+        "K0924",
+        "S0544",
+        "S0600",
+        "S0614"
+      ]
+    },
+    {
+      "id": "TASK-008",
+      "name": "Filter and search reports",
+      "description": "Apply filters on the Reports page to narrow results by date range, task, severity, or other criteria for focused analysis.",
+      "page": "/reports",
+      "steps": [
+        "Navigate to the Reports page",
+        "Locate the Filter textbox in the filter bar (present on all GSA list pages)",
+        "Enter powerfilter expression for date range (e.g., created>2026-01-01)",
+        "Filter by scan task or severity level using powerfilter syntax",
+        "Review filtered report list",
+        "Identify relevant reports for investigation"
+      ],
+      "targetElement": "Filter textbox and powerfilter controls in the report page filter bar",
+      "completionIndicator": "Reports list updates to show only reports matching filter criteria",
+      "tks": [
+        "K0816",
+        "K0924",
+        "S0600",
+        "S0892"
+      ]
+    },
+    {
+      "id": "TASK-009",
+      "name": "Compare scan reports",
+      "description": "Compare two scan reports from different time periods to identify new, resolved, or persistent vulnerabilities and track remediation progress.",
+      "page": "/reports",
+      "steps": [
+        "Navigate to the Reports page",
+        "Click the Delta Icon button on the baseline report row to initiate comparison",
+        "Select a comparison report from a later scan",
+        "Identify newly discovered vulnerabilities in the delta view",
+        "Identify resolved vulnerabilities",
+        "Assess overall remediation progress"
+      ],
+      "targetElement": "report row Delta Icon button and delta comparison view",
+      "completionIndicator": "Differences between two reports are identifiable showing new and resolved vulnerabilities",
+      "tks": [
+        "K0682",
+        "K0688",
+        "K0924",
+        "S0544",
+        "S0600",
+        "S0904"
+      ]
+    },
+    {
+      "id": "TASK-010",
+      "name": "Export scan reports",
+      "description": "Export scan reports in various formats (PDF, XML, CSV) for documentation, compliance evidence, or sharing with stakeholders.",
+      "page": "/reports",
+      "steps": [
+        "Navigate to the Reports page",
+        "Click a report Date link to open the report detail view",
+        "Locate the export actions in the report detail toolbar",
+        "Choose the export format from available report format options",
+        "Initiate the export or use the bulk Export Icon button on the reports list",
+        "Confirm export completion"
+      ],
+      "targetElement": "report detail view export toolbar and reports list bulk Export Icon button",
+      "completionIndicator": "Report download initiates or export confirmation appears",
+      "tks": [
+        "K0924",
+        "S0589",
+        "S0600"
+      ]
+    },
+    {
+      "id": "TASK-011",
+      "name": "Analyze vulnerability results by finding",
+      "description": "Navigate to the Results page to examine individual vulnerability findings including affected hosts, NVT details, and remediation guidance.",
+      "page": "/results",
+      "steps": [
+        "Navigate to the Results page",
+        "Review the results table columns: Vulnerability, Solution Type, Severity, QoD, Host (IP/Name), Location, EPSS (Score/Percentile), Created",
+        "Identify severity levels for each result in the Severity column (Critical, High, Medium, Low, Log)",
+        "Click a vulnerability name to open its NVT detail view",
+        "Read the vulnerability description and impact",
+        "Review remediation recommendations indicated by Solution Type icons (Mitigate, Workaround, Willnotfix)"
+      ],
+      "targetElement": "results table with Vulnerability, Solution Type, Severity, QoD, Host, Location, EPSS, Created columns",
+      "completionIndicator": "Individual vulnerability results displayed with NVT details and remediation guidance",
+      "tks": [
+        "K0682",
+        "K0688",
+        "K0924",
+        "S0544",
+        "S0614"
+      ]
+    },
+    {
+      "id": "TASK-012",
+      "name": "Filter results by severity level",
+      "description": "Filter scan results by severity level to focus on critical and high findings that require immediate attention.",
+      "page": "/results",
+      "steps": [
+        "Navigate to the Results page",
+        "Locate the Filter textbox in the filter bar",
+        "Enter severity filter using powerfilter syntax (e.g., severity>7 for High and Critical)",
+        "Apply the filter using the Refresh CCW Icon button",
+        "Review filtered results in the results table",
+        "Identify patterns across high-severity findings using the Results by Severity Class chart"
+      ],
+      "targetElement": "Filter textbox with powerfilter severity expression and results table with Severity column",
+      "completionIndicator": "Results filtered to show only findings matching selected severity level",
+      "tks": [
+        "K0682",
+        "K0688",
+        "K0816",
+        "K0924",
+        "S0544",
+        "S0614",
+        "S0892"
+      ]
+    },
+    {
+      "id": "TASK-013",
+      "name": "Identify web application vulnerabilities",
+      "description": "Filter and review results specific to web application vulnerabilities (XSS, SQL injection, CSRF) to assess web security posture.",
+      "page": "/results",
+      "steps": [
+        "Navigate to the Results page",
+        "Enter web vulnerability keywords in the Filter textbox (e.g., XSS, SQL injection, CSRF)",
+        "Identify XSS, SQL injection, and CSRF findings in filtered results",
+        "Review affected URLs and parameters",
+        "Assess the impact of web application vulnerabilities",
+        "Prioritize web vulnerability remediation"
+      ],
+      "targetElement": "Filter textbox with web vulnerability keywords and results table detail panels",
+      "completionIndicator": "Web application vulnerabilities isolated with affected URLs and parameters visible",
+      "tks": [
+        "K0688",
+        "K0736",
+        "K0924",
+        "K1079",
+        "S0544",
+        "S0614"
+      ]
+    },
+    {
+      "id": "TASK-014",
+      "name": "Review service discovery results",
+      "description": "Analyze scan results focused on service and port discovery to build a network service inventory and identify exposed services.",
+      "page": "/results",
+      "steps": [
+        "Navigate to the Results page",
+        "Enter service detection keywords in the Filter textbox to filter for port scan results",
+        "Identify discovered services and versions in the Location column",
+        "Map open ports to services",
+        "Identify unexpected or unauthorized services",
+        "Cross-reference with network policy for compliance"
+      ],
+      "targetElement": "Filter textbox with service detection keywords and results table Location column showing ports and services",
+      "completionIndicator": "Service discovery results displayed showing ports, services, and versions",
+      "tks": [
+        "K0674",
+        "K0744",
+        "K0924",
+        "S0544",
+        "S0600"
+      ]
+    },
+    {
+      "id": "TASK-015",
+      "name": "Search vulnerabilities by CVE identifier",
+      "description": "Use the Vulnerabilities page to search for specific CVE identifiers and assess their presence across scanned hosts.",
+      "page": "/vulnerabilities",
+      "steps": [
+        "Navigate to the Vulnerabilities page",
+        "Locate the Filter textbox in the filter bar",
+        "Enter a CVE identifier in the Filter textbox",
+        "Apply the filter using the Refresh CCW Icon button",
+        "Review matching vulnerability entries in the table with Name, Oldest Result, Newest Result, Severity, QoD, Results, Hosts columns",
+        "Identify affected hosts count and severity for matched CVEs"
+      ],
+      "targetElement": "Filter textbox and vulnerabilities table with Name, Severity, QoD, Results, Hosts columns",
+      "completionIndicator": "Vulnerability results filtered to show matching CVE entries with host impact",
+      "tks": [
+        "K0682",
+        "K0688",
+        "K0924",
+        "S0544",
+        "S0614",
+        "S0688"
+      ]
+    },
+    {
+      "id": "TASK-016",
+      "name": "Analyze vulnerability severity distribution",
+      "description": "Review the Vulnerabilities page to analyze the distribution of vulnerability severities across all scanned assets.",
+      "page": "/vulnerabilities",
+      "steps": [
+        "Navigate to the Vulnerabilities page",
+        "Review the vulnerability listing table columns: Name, Oldest Result, Newest Result, Severity, QoD, Results, Hosts",
+        "Sort by Severity column to see distribution",
+        "Review the Vulnerabilities by Severity Class dashboard chart for severity breakdown",
+        "Identify the most prevalent vulnerability types by Results count",
+        "Assess overall vulnerability exposure using the Vulnerabilities by CVSS chart"
+      ],
+      "targetElement": "vulnerabilities table with Name, Severity, QoD, Results, Hosts columns and severity distribution charts",
+      "completionIndicator": "Vulnerability severity distribution visible across all scanned assets",
+      "tks": [
+        "K0682",
+        "K0688",
+        "K0848",
+        "K0924",
+        "S0544",
+        "S0600",
+        "S0904"
+      ]
+    },
+    {
+      "id": "TASK-017",
+      "name": "Prioritize vulnerability remediation",
+      "description": "Use the Vulnerabilities page to prioritize remediation efforts by analyzing severity, host counts, and available fixes.",
+      "page": "/vulnerabilities",
+      "steps": [
+        "Navigate to the Vulnerabilities page",
+        "Sort vulnerabilities by clicking the Severity column header (critical first)",
+        "Identify vulnerabilities affecting the most hosts using the Hosts column",
+        "Click a vulnerability Name link to review solution/fix availability",
+        "Cross-reference with asset criticality using the Results count",
+        "Establish a remediation priority order based on severity and host count"
+      ],
+      "targetElement": "vulnerabilities table with sortable Severity and Hosts columns and vulnerability detail views",
+      "completionIndicator": "Vulnerabilities sorted and prioritized for remediation action",
+      "tks": [
+        "K0675",
+        "K0682",
+        "K0688",
+        "K0924",
+        "S0544",
+        "S0614"
+      ]
+    },
+    {
+      "id": "TASK-018",
+      "name": "Review host inventory and vulnerability counts",
+      "description": "Navigate to the Hosts page to review discovered hosts, their operating systems, and vulnerability counts per host.",
+      "page": "/hosts",
+      "steps": [
+        "Navigate to the Hosts page",
+        "Read the hosts listing table columns: Name, Hostname, IP Address, OS, Severity, Modified, Actions",
+        "Identify host IP addresses and hostnames from the Name, Hostname, and IP Address columns",
+        "Review per-host severity ratings in the Severity column",
+        "Sort hosts by clicking the Severity or Modified column headers",
+        "Identify the most vulnerable hosts by highest severity rating"
+      ],
+      "targetElement": "hosts table with Name, Hostname, IP Address, OS, Severity, Modified, Actions columns",
+      "completionIndicator": "Host inventory displayed with per-host severity ratings and OS information",
+      "tks": [
+        "K0674",
+        "K0848",
+        "K0924",
+        "S0544",
+        "S0600"
+      ]
+    },
+    {
+      "id": "TASK-019",
+      "name": "Investigate host-specific vulnerabilities",
+      "description": "Select a specific host from the Hosts page to examine its detailed vulnerability findings, open ports, and remediation status.",
+      "page": "/hosts",
+      "steps": [
+        "Navigate to the Hosts page",
+        "Click a host Name link to select it from the list",
+        "Review the host detail view",
+        "Review host-specific vulnerability findings",
+        "Check open ports and running services",
+        "Assess the host's overall risk level"
+      ],
+      "targetElement": "host row in table and host detail view",
+      "completionIndicator": "Host detail view displays with vulnerability list, ports, and risk assessment",
+      "tks": [
+        "K0674",
+        "K0688",
+        "K0924",
+        "S0544",
+        "S0600",
+        "S0614"
+      ]
+    },
+    {
+      "id": "TASK-020",
+      "name": "Analyze operating system distribution",
+      "description": "Navigate to the Operating Systems page to review the distribution of operating systems across scanned hosts for asset inventory and vulnerability correlation.",
+      "page": "/operatingsystems",
+      "steps": [
+        "Navigate to the Operating Systems page",
+        "Read the OS listing table",
+        "Identify operating system types and versions",
+        "Review the number of hosts per OS",
+        "Identify outdated or unsupported operating systems",
+        "Correlate OS versions with known vulnerabilities"
+      ],
+      "targetElement": "operating systems table",
+      "completionIndicator": "OS distribution displayed with host counts and version information",
+      "tks": [
+        "K0674",
+        "K0848",
+        "K0924",
+        "S0600"
+      ]
+    },
+    {
+      "id": "TASK-021",
+      "name": "Review and configure scan configurations",
+      "description": "Navigate to the Scan Configs page to review available NVT families and configure which vulnerability tests are included in scans.",
+      "page": "/scanconfigs",
+      "steps": [
+        "Navigate to the Scan Configs page",
+        "Review the scan config table columns: Name, Family (Total/Trend), NVTs (Total/Trend), Actions",
+        "Click a configuration Name to view NVT family details",
+        "Identify enabled and disabled NVT families",
+        "Check the total NVT count and Family count per configuration",
+        "Review available configs: Base, Discovery, Full and fast, Host Discovery, Log4Shell, System Discovery"
+      ],
+      "targetElement": "scan config table with Name, Family Total/Trend, NVTs Total/Trend, Actions columns",
+      "completionIndicator": "Scan configuration details visible showing NVT families and test coverage",
+      "tks": [
+        "K0682",
+        "K0691",
+        "K0924",
+        "S0544",
+        "S0600"
+      ]
+    },
+    {
+      "id": "TASK-022",
+      "name": "Manage alert configurations",
+      "description": "Navigate to the Alerts page to review and configure alert rules that trigger notifications based on scan results or severity thresholds.",
+      "page": "/alerts",
+      "steps": [
+        "Navigate to the Alerts page",
+        "Review existing alert configurations",
+        "Identify alert conditions and thresholds",
+        "Check alert delivery methods (email, HTTP, etc.)",
+        "Verify alert associations with scan tasks",
+        "Assess alert coverage for critical vulnerability detection"
+      ],
+      "targetElement": "alerts table and alert configuration details",
+      "completionIndicator": "Alert configurations displayed with conditions, thresholds, and delivery methods visible",
+      "tks": [
+        "K0848",
+        "K0924",
+        "S0600",
+        "S0645"
+      ]
+    },
+    {
+      "id": "TASK-023",
+      "name": "Configure scan schedules",
+      "description": "Navigate to the Schedules page to review and configure recurring scan schedules for continuous vulnerability monitoring.",
+      "page": "/schedules",
+      "steps": [
+        "Navigate to the Schedules page",
+        "Review existing scan schedules",
+        "Identify schedule frequency and timing",
+        "Check which tasks are associated with schedules",
+        "Verify schedule coverage for critical assets",
+        "Ensure regular scanning cadence is maintained"
+      ],
+      "targetElement": "schedules table with frequency and task associations",
+      "completionIndicator": "Scan schedules displayed with frequency, timing, and task associations visible",
+      "tks": [
+        "K0848",
+        "K0924",
+        "S0600",
+        "S0645"
+      ]
+    },
+    {
+      "id": "TASK-024",
+      "name": "Manage user accounts and access",
+      "description": "Navigate to the Users page to review user accounts, their roles, and access levels for security administration and access control verification.",
+      "page": "/users",
+      "steps": [
+        "Navigate to the Users page",
+        "Read the users table columns: Name, Roles, Groups, Host Access, Authentication Type, Actions",
+        "Review user Roles column to identify administrative and standard roles",
+        "Identify administrative accounts (e.g., Super Admin role) and standard accounts",
+        "Check Host Access column for access restrictions (Allow all, Deny all, etc.)",
+        "Verify user access aligns with principle of least privilege using Roles and Host Access columns"
+      ],
+      "targetElement": "users table with Name, Roles, Groups, Host Access, Authentication Type, Actions columns",
+      "completionIndicator": "User account list displayed with roles, permissions, and access information",
+      "tks": [
+        "K0680",
+        "K0685",
+        "K0716",
+        "K0742",
+        "K0924",
+        "S0600"
+      ]
+    },
+    {
+      "id": "TASK-025",
+      "name": "Check NVT feed update status",
+      "description": "Navigate to the Feed Status page to verify that vulnerability test feeds are current and the scanner has the latest NVT definitions.",
+      "page": "/feedstatus",
+      "steps": [
+        "Navigate to the Feed Status page",
+        "Read the feed status table columns: Type, Content, Origin, Version, Status",
+        "Review all four feed types: NVT, SCAP, CERT, GVMD_DATA",
+        "Check the Version column for update timestamps (e.g., 20260220T1707)",
+        "Verify each feed's Status column shows Current or identify stale feeds",
+        "Determine if a manual feed update is needed for any feed type"
+      ],
+      "targetElement": "feed status table with Type, Content, Origin, Version, Status columns for NVT, SCAP, CERT, GVMD_DATA feeds",
+      "completionIndicator": "Feed status table displayed showing all four feed types with version timestamps and current/stale status",
+      "tks": [
+        "K0682",
+        "K0848",
+        "K0924",
+        "S0600",
+        "S0645"
+      ]
+    },
+    {
+      "id": "TASK-026",
+      "name": "Review and manage remediation tickets",
+      "description": "Navigate to the Remediation Tickets page to review open tickets tracking vulnerability remediation progress, assigned users, and ticket status across the organization.",
+      "page": "/tickets",
+      "steps": [
+        "Navigate to the Remediation Tickets page under Resilience",
+        "Review the Tickets by Status dashboard widget for open/fixed/closed distribution",
+        "Review the Tickets by Assigned User widget to identify workload distribution",
+        "Review the Tickets by Creation Time chart for remediation trends",
+        "Locate the Filter textbox and enter powerfilter expression to narrow results (e.g., status=open)",
+        "Click a ticket to review its details including associated vulnerability and assigned user",
+        "Assess overall remediation progress based on ticket statuses"
+      ],
+      "targetElement": "tickets page with Filter textbox, dashboard widgets (Tickets by Status, Tickets by Assigned User, Tickets by Creation Time), and New Icon button",
+      "completionIndicator": "Tickets page displays with dashboard widgets showing status distribution and ticket listing",
+      "tks": [
+        "K0675",
+        "K0682",
+        "K0924",
+        "S0600",
+        "S0614"
+      ]
+    },
+    {
+      "id": "TASK-027",
+      "name": "Review and manage compliance policies",
+      "description": "Navigate to the Compliance Policies page to review available compliance policy configurations used for security compliance auditing against standards like IT-Grundschutz and EulerOS.",
+      "page": "/policies",
+      "steps": [
+        "Navigate to the Compliance Policies page under Resilience",
+        "Review the policies table columns: Name, Actions",
+        "Identify available compliance policies (e.g., EulerOS Linux Security Configuration, IT-Grundschutz Kompendium)",
+        "Click a policy Name to review its NVT family configuration details",
+        "Use the Clone Icon button to create a customized copy of a built-in policy",
+        "Use the New Icon button to create a new audit from a selected policy",
+        "Use the Filter textbox to search policies by name"
+      ],
+      "targetElement": "policies table with Name and Actions columns, New Icon button, Upload Icon button, and per-row Clone Icon, New Icon, Export Icon action buttons",
+      "completionIndicator": "Policies table displays listing available compliance configurations with action buttons",
+      "tks": [
+        "K0675",
+        "K0682",
+        "K0691",
+        "K0924",
+        "S0544",
+        "S0600"
+      ]
+    },
+    {
+      "id": "TASK-028",
+      "name": "Configure and run compliance audits",
+      "description": "Navigate to the Compliance Audits page to create, configure, and manage compliance audit tasks that evaluate systems against defined compliance policies.",
+      "page": "/audits",
+      "steps": [
+        "Navigate to the Compliance Audits page under Resilience",
+        "Click the New Icon button to create a new compliance audit",
+        "Select a compliance policy to use for the audit",
+        "Select the target systems to audit",
+        "Configure audit schedule if needed",
+        "Review existing audits in the list (if any)",
+        "Use the Filter textbox to search audits by name or status"
+      ],
+      "targetElement": "audits page with New Icon button, Filter textbox, and audit task listing",
+      "completionIndicator": "Audits page displays with New Icon button and audit listing ready for compliance task management",
+      "tks": [
+        "K0675",
+        "K0682",
+        "K0924",
+        "S0544",
+        "S0600"
+      ]
+    },
+    {
+      "id": "TASK-029",
+      "name": "Browse and search NVT vulnerability test database",
+      "description": "Navigate to the NVTs page to browse the Network Vulnerability Test database, search for specific vulnerability tests, and review their details including severity, family, and associated CVEs.",
+      "page": "/nvts",
+      "steps": [
+        "Navigate to the NVTs page under Security Information",
+        "Review the NVTs table columns: Name, Family, Created, Modified, CVE, Solution Type, Severity, QoD, EPSS (Score, Percentile)",
+        "Locate the Filter textbox and enter powerfilter expression to search for specific NVTs (e.g., by name or CVE)",
+        "Click a Family link to filter NVTs by vulnerability family (e.g., Debian Local Security Checks)",
+        "Sort NVTs by clicking column header buttons (Name, Family, Created, Modified, Severity, QoD, EPSS Score/Percentile)",
+        "Click an NVT Name to view its detailed description, solution, and affected systems",
+        "Review CVE links in the CVE column to cross-reference with the CVE database"
+      ],
+      "targetElement": "NVTs table with Name, Family, Created, Modified, CVE, Solution Type, Severity, QoD, EPSS columns, Filter textbox, and pagination controls",
+      "completionIndicator": "NVTs table displays with vulnerability test entries showing severity, family, and CVE references",
+      "tks": [
+        "K0682",
+        "K0688",
+        "K0691",
+        "K0723",
+        "K0924",
+        "S0544",
+        "S0600"
+      ]
+    },
+    {
+      "id": "TASK-030",
+      "name": "Analyze NVT coverage by family and severity",
+      "description": "Use the NVTs page dashboard widgets to analyze the distribution of vulnerability tests across severity classes and NVT families for security coverage assessment.",
+      "page": "/nvts",
+      "steps": [
+        "Navigate to the NVTs page under Security Information",
+        "Review the NVTs by Severity Class donut chart showing Log, Low, Medium, High, Critical distribution",
+        "Identify the total NVT count and breakdown per severity class",
+        "Review the NVTs by Creation Time line chart for test creation trends over time",
+        "Review the NVTs by Family chart to identify which vulnerability families have the most tests",
+        "Click a severity class in the chart legend to filter NVTs to that severity level",
+        "Assess test coverage adequacy across vulnerability families"
+      ],
+      "targetElement": "NVTs dashboard widgets: NVTs by Severity Class, NVTs by Creation Time, NVTs by Family charts",
+      "completionIndicator": "Dashboard widgets display NVT distribution across severity classes and families with trend data",
+      "tks": [
+        "K0682",
+        "K0688",
+        "K0924",
+        "S0544",
+        "S0600",
+        "S0904"
+      ]
+    },
+    {
+      "id": "TASK-031",
+      "name": "Search and review CVE database entries",
+      "description": "Navigate to the CVEs page to search the CVE vulnerability database, review CVE details including descriptions, CVSS scores, and publication dates for vulnerability intelligence.",
+      "page": "/cves",
+      "steps": [
+        "Navigate to the CVEs page under Security Information",
+        "Review the CVEs table columns: Name, Description, Published, CVSS Base Vector, Severity, EPSS (Score, Percentile)",
+        "Locate the Filter textbox and enter a CVE identifier (e.g., CVE-2025-9994) to search for specific vulnerabilities",
+        "Sort CVEs by clicking column header buttons (Name, Description, Published, CVSS Base Vector, Severity, EPSS Score/Percentile)",
+        "Click a CVSS Base Vector link to open the CVSS Calculator with that vector pre-loaded",
+        "Review CVE descriptions for impact assessment",
+        "Apply the filter using the Refresh CCW Icon button"
+      ],
+      "targetElement": "CVEs table with Name, Description, Published, CVSS Base Vector, Severity, EPSS columns, Filter textbox, and pagination controls",
+      "completionIndicator": "CVEs table displays with vulnerability entries showing CVSS scores, descriptions, and publication dates",
+      "tks": [
+        "K0682",
+        "K0688",
+        "K0723",
+        "K0924",
+        "S0544",
+        "S0614",
+        "S0688"
+      ]
+    },
+    {
+      "id": "TASK-032",
+      "name": "Analyze CVE severity distribution and trends",
+      "description": "Use the CVEs page dashboard widgets to analyze the distribution of CVE severities and creation trends over time for vulnerability landscape awareness.",
+      "page": "/cves",
+      "steps": [
+        "Navigate to the CVEs page under Security Information",
+        "Review the CVEs by Severity Class donut chart showing N/A, Log, Low, Medium, High, Critical distribution",
+        "Identify the total CVE count and breakdown per severity class",
+        "Review the CVEs by Creation Time line chart for vulnerability disclosure trends over time",
+        "Review the CVEs by CVSS bar chart for score distribution across the severity spectrum",
+        "Click a severity class in the chart legend to filter CVEs to that severity level",
+        "Assess the current vulnerability landscape and identify emerging trends"
+      ],
+      "targetElement": "CVEs dashboard widgets: CVEs by Severity Class, CVEs by Creation Time, CVEs by CVSS charts",
+      "completionIndicator": "Dashboard widgets display CVE distribution across severity classes with historical trend data",
+      "tks": [
+        "K0682",
+        "K0688",
+        "K0848",
+        "K0924",
+        "S0544",
+        "S0600",
+        "S0904"
+      ]
+    },
+    {
+      "id": "TASK-033",
+      "name": "Review TLS certificate inventory and expiration status",
+      "description": "Navigate to the TLS Certificates page to review discovered TLS certificates, their validity periods, and expiration status for cryptographic asset management.",
+      "page": "/tlscertificates",
+      "steps": [
+        "Navigate to the TLS Certificates page under Assets",
+        "Review the TLS Certificates by Status dashboard widget for valid/expired/unknown distribution",
+        "Review the TLS Certificates by Modification Time chart for discovery trends",
+        "Review the certificates table columns: Subject DN, Serial, Activates, Expires, Last seen, Actions",
+        "Identify certificates nearing expiration by reviewing the Expires column",
+        "Use the Filter textbox to search certificates by subject DN or serial number",
+        "Use the Download Icon button to download a certificate for inspection"
+      ],
+      "targetElement": "TLS certificates table with Subject DN, Serial, Activates, Expires, Last seen, Actions columns, Filter textbox, and dashboard widgets",
+      "completionIndicator": "TLS certificates table displays with certificate validity periods and status distribution visible",
+      "tks": [
+        "K0018",
+        "K0674",
+        "K0698",
+        "K0848",
+        "K0924",
+        "S0600"
+      ]
+    },
+    {
+      "id": "TASK-034",
+      "name": "Calculate and interpret CVSS vulnerability severity scores",
+      "description": "Use the CVSS Calculator page to calculate vulnerability severity scores using CVSSv2, CVSSv3, and CVSSv4 metrics, interpret base vectors, and understand severity classifications.",
+      "page": "/cvsscalculator",
+      "steps": [
+        "Navigate to the CVSS Calculator page under Help",
+        "Review the CVSSv2 Base Score Calculator section with Access Vector, Access Complexity, Authentication, Confidentiality, Integrity, Availability metric selectors",
+        "Modify CVSSv2 metric values using the dropdown selectors and observe the resulting Base Vector and Severity score",
+        "Review the CVSSv3 Base Score Calculator section with Attack Vector, Attack Complexity, Privileges Required, User Interaction, Scope, Confidentiality, Integrity, Availability metric selectors",
+        "Enter a CVSS v3.1 vector string in the Vector textbox and review the calculated severity",
+        "Review the CVSSv4 Score Calculator section with Base Metrics, Supplemental Metrics, Environmental, and Threat Metrics subsections",
+        "Compare severity scores across CVSS versions for the same vulnerability characteristics"
+      ],
+      "targetElement": "CVSS Calculator page with CVSSv2, CVSSv3, and CVSSv4 calculator sections, each with metric dropdowns, vector textbox, and severity results",
+      "completionIndicator": "CVSS Calculator displays with all three version calculators showing metric selectors, vector strings, and calculated severity scores",
+      "tks": [
+        "K0682",
+        "K0688",
+        "K0924",
+        "S0544"
+      ]
+    }
+  ],
+  "unmappableTks": {
+    "description": "TKS items that cannot be assessed through OpenVAS/Greenbone Security Assistant's web UI. These require organizational knowledge, different tools, or activities outside vulnerability scanning and management. K0723 and K0018 were reclassified to tasks in US-014 (K0723 → TASK-029/TASK-031 via NVTs/CVEs vulnerability data sources; K0018 → TASK-033 via TLS certificate encryption).",
+    "categories": {
+      "legal-regulatory-policy": {
+        "description": "Legal, regulatory, or organizational policy knowledge not assessable via tool UI",
+        "tks": [
+          "K0676",
+          "K0677",
+          "K0701",
+          "K0709",
+          "K0747",
+          "K0756",
+          "K0892",
+          "K0917",
+          "K0918",
+          "K0919",
+          "K0934"
+        ]
+      },
+      "non-vulnerability-domain": {
+        "description": "Knowledge or skills in domains outside vulnerability scanning and management",
+        "tks": [
+          "K0068",
+          "K0689",
+          "K0692",
+          "K0707",
+          "K0724",
+          "K0743",
+          "K0757",
+          "K0760",
+          "K0772",
+          "K0781",
+          "K0784",
+          "K0793",
+          "K0797",
+          "K0805",
+          "K0811",
+          "K0813",
+          "K0815",
+          "K0831",
+          "K0844",
+          "K0849",
+          "K0857",
+          "K0898",
+          "K0915",
+          "K0937",
+          "K0939",
+          "K0942",
+          "K0948",
+          "K0950",
+          "K0956",
+          "K1108",
+          "K1176"
+        ]
+      },
+      "requires-different-tools": {
+        "description": "Skills or abilities requiring tools or activities OpenVAS does not provide",
+        "tks": [
+          "S0077",
+          "S0080",
+          "S0156",
+          "S0446",
+          "S0547",
+          "S0552",
+          "S0566",
+          "S0572",
+          "S0574",
+          "S0578",
+          "S0591",
+          "S0592",
+          "S0593",
+          "S0597",
+          "S0615",
+          "S0627",
+          "S0642",
+          "S0643",
+          "S0651",
+          "S0667",
+          "S0712",
+          "S0719",
+          "S0804"
+        ]
+      }
+    }
+  }
+}

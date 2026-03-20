@@ -1,0 +1,84 @@
+{
+  "role": "RootWebArea",
+  "name": "Example Domain",
+  "focused": true,
+  "children": [
+    {
+      "role": "none",
+      "name": "",
+      "children": [
+        {
+          "role": "none",
+          "name": "",
+          "children": [
+            {
+              "role": "none",
+              "name": "",
+              "children": [
+                {
+                  "role": "heading",
+                  "name": "Example Domain",
+                  "level": 1,
+                  "children": [
+                    {
+                      "role": "StaticText",
+                      "name": "Example Domain",
+                      "children": [
+                        {
+                          "role": "InlineTextBox",
+                          "name": "Example Domain"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "role": "paragraph",
+                  "name": "",
+                  "children": [
+                    {
+                      "role": "StaticText",
+                      "name": "This domain is for use in documentation examples without needing permission. Avoid use in operations.",
+                      "children": [
+                        {
+                          "role": "InlineTextBox",
+                          "name": "This domain is for use in documentation examples without needing permission. Avoid use in "
+                        },
+                        {
+                          "role": "InlineTextBox",
+                          "name": "operations."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "role": "paragraph",
+                  "name": "",
+                  "children": [
+                    {
+                      "role": "link",
+                      "name": "Learn more",
+                      "children": [
+                        {
+                          "role": "StaticText",
+                          "name": "Learn more",
+                          "children": [
+                            {
+                              "role": "InlineTextBox",
+                              "name": "Learn more"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

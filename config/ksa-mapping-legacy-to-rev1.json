@@ -1,0 +1,2835 @@
+{
+  "_meta": {
+    "description": "Mapping from legacy NICE SP 800-181 (2017) TKS IDs to Rev 1 equivalents",
+    "generated": "2026-02-20T20:05:07.352Z",
+    "legacyCount": 135,
+    "types": {
+      "direct": "Legacy ID exists in Rev 1 and is used in PD work roles",
+      "removed-from-pd": "Legacy ID exists in Rev 1 but is NOT in any PD work role; mapped to alternative",
+      "ability-to-skill": "Legacy A* (ability) mapped to closest S* (skill) in Rev 1 PD roles",
+      "renamed": "Legacy ID does not exist in Rev 1; mapped by description similarity"
+    },
+    "summary": {
+      "direct": 5,
+      "removed-from-pd": 0,
+      "ability-to-skill": 10,
+      "renamed": 120,
+      "total": 135
+    }
+  },
+  "mappings": {
+    "A0001": {
+      "type": "ability-to-skill",
+      "legacyDescription": "Ability to identify systemic security issues based on the analysis of vulnerability and configuration data",
+      "rev1Ids": [
+        "S0544"
+      ],
+      "rev1Description": "Skill in recognizing vulnerabilities",
+      "confidence": 0.9,
+      "overrideReason": "Identifying security issues from vuln data maps to recognizing vulnerabilities",
+      "alternatives": [
+        {
+          "id": "S0854",
+          "description": "Skill in performing data analysis",
+          "confidence": 0.19
+        },
+        {
+          "id": "S0688",
+          "description": "Skill in performing network data analysis",
+          "confidence": 0.19
+        }
+      ]
+    },
+    "A0010": {
+      "type": "ability-to-skill",
+      "legacyDescription": "Ability to analyze malware",
+      "rev1Ids": [
+        "S0651"
+      ],
+      "rev1Description": "Skill in performing malware analysis",
+      "confidence": 0.6,
+      "alternatives": [
+        {
+          "id": "S0884",
+          "description": "Skill in performing static malware analysis",
+          "confidence": 0.59
+        },
+        {
+          "id": "S0867",
+          "description": "Skill in performing malicious activity analysis",
+          "confidence": 0.53
+        }
+      ]
+    },
+    "A0015": {
+      "type": "ability-to-skill",
+      "legacyDescription": "Ability to conduct vulnerability scans and recognize vulnerabilities in security systems",
+      "rev1Ids": [
+        "S0544"
+      ],
+      "rev1Description": "Skill in recognizing vulnerabilities",
+      "confidence": 0.9,
+      "overrideReason": "Conducting vuln scans maps to recognizing vulnerabilities",
+      "alternatives": [
+        {
+          "id": "S0543",
+          "description": "Skill in scanning for vulnerabilities",
+          "confidence": 0.36
+        },
+        {
+          "id": "K0683",
+          "description": "Knowledge of cybersecurity vulnerabilities",
+          "confidence": 0.25
+        }
+      ]
+    },
+    "A0044": {
+      "type": "ability-to-skill",
+      "legacyDescription": "Ability to apply programming language structures (e.g., source code review) and logic",
+      "rev1Ids": [
+        "S0597"
+      ],
+      "rev1Description": "Skill in writing code in a currently supported programming language",
+      "confidence": 0.31,
+      "alternatives": [
+        {
+          "id": "K0068",
+          "description": "Knowledge of programming language structures and logic",
+          "confidence": 0.3
+        },
+        {
+          "id": "S0623",
+          "description": "Skill in performing source code analysis",
+          "confidence": 0.21
+        }
+      ]
+    },
+    "A0066": {
+      "type": "ability-to-skill",
+      "legacyDescription": "Ability to accurately and completely source all data used in intelligence, assessment and/or planning products",
+      "rev1Ids": [
+        "S0712"
+      ],
+      "rev1Description": "Skill in evaluating data source quality",
+      "confidence": 0.9,
+      "overrideReason": "Sourcing intelligence data maps to evaluating data source quality",
+      "alternatives": [
+        {
+          "id": "S0436",
+          "description": "Skill in creating target intelligence products",
+          "confidence": 0.19
+        },
+        {
+          "id": "S0748",
+          "description": "Skill in querying data",
+          "confidence": 0.1
+        }
+      ]
+    },
+    "A0120": {
+      "type": "ability-to-skill",
+      "legacyDescription": "Ability to share meaningful insights about the context of an organization's threat environment",
+      "rev1Ids": [
+        "S0804"
+      ],
+      "rev1Description": "Skill in assessing an organization's threat environment",
+      "confidence": 0.36,
+      "alternatives": [
+        {
+          "id": "S0492",
+          "description": "Skill in performing threat environment analysis",
+          "confidence": 0.24
+        },
+        {
+          "id": "S0588",
+          "description": "Skill in performing threat modeling",
+          "confidence": 0.12
+        }
+      ]
+    },
+    "A0121": {
+      "type": "ability-to-skill",
+      "legacyDescription": "Ability to design incident response for cloud service models",
+      "rev1Ids": [
+        "S0574"
+      ],
+      "rev1Description": "Skill in developing security system controls",
+      "confidence": 0.9,
+      "overrideReason": "Designing incident response maps to developing security system controls",
+      "alternatives": [
+        {
+          "id": "K0898",
+          "description": "Knowledge of cloud service models and frameworks",
+          "confidence": 0.29
+        },
+        {
+          "id": "K0724",
+          "description": "Knowledge of incident response principles and practices",
+          "confidence": 0.19
+        }
+      ]
+    },
+    "A0123": {
+      "type": "ability-to-skill",
+      "legacyDescription": "Ability to apply cybersecurity and privacy principles to organizational requirements",
+      "rev1Ids": [
+        "S0667"
+      ],
+      "rev1Description": "Skill in assessing security controls",
+      "confidence": 0.9,
+      "overrideReason": "Applying security principles maps to assessing security controls",
+      "alternatives": [
+        {
+          "id": "S0673",
+          "description": "Skill in translating operational requirements into security controls",
+          "confidence": 0.26
+        },
+        {
+          "id": "K0680",
+          "description": "Knowledge of cybersecurity principles and practices",
+          "confidence": 0.19
+        }
+      ]
+    },
+    "A0128": {
+      "type": "ability-to-skill",
+      "legacyDescription": "Ability to apply techniques for detecting host and network-based intrusions using intrusion detection technologies",
+      "rev1Ids": [
+        "S0572"
+      ],
+      "rev1Description": "Skill in detecting host- and network-based intrusions",
+      "confidence": 0.9,
+      "overrideReason": "Detecting intrusions maps directly to skill",
+      "alternatives": [
+        {
+          "id": "K0732",
+          "description": "Knowledge of intrusion detection tools and techniques",
+          "confidence": 0.34
+        },
+        {
+          "id": "K0950",
+          "description": "Knowledge of Intrusion Detection System (IDS) tools and techniques",
+          "confidence": 0.33
+        }
+      ]
+    },
+    "A0159": {
+      "type": "ability-to-skill",
+      "legacyDescription": "Ability to interpret the information collected by network tools (e.g., Nslookup, Ping, and Traceroute)",
+      "rev1Ids": [
+        "S0572"
+      ],
+      "rev1Description": "Skill in detecting host- and network-based intrusions",
+      "confidence": 0.9,
+      "overrideReason": "Interpreting network tool output maps to detecting intrusions",
+      "alternatives": [
+        {
+          "id": "K1108",
+          "description": "Knowledge of traceroute tools and techniques",
+          "confidence": 0.15
+        },
+        {
+          "id": "K0924",
+          "description": "Knowledge of network analysis tools and techniques",
+          "confidence": 0.15
+        }
+      ]
+    },
+    "K0001": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of computer networking concepts and protocols, and network security methodologies",
+      "rev1Ids": [
+        "K0674"
+      ],
+      "rev1Description": "Knowledge of computer networking protocols",
+      "confidence": 0.63,
+      "alternatives": [
+        {
+          "id": "K0983",
+          "description": "Knowledge of computer networking principles and practices",
+          "confidence": 0.48
+        },
+        {
+          "id": "K1014",
+          "description": "Knowledge of network security principles and practices",
+          "confidence": 0.48
+        }
+      ]
+    },
+    "K0002": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of risk management processes (e.g., methods for assessing and mitigating risk)",
+      "rev1Ids": [
+        "K0675"
+      ],
+      "rev1Description": "Knowledge of risk management processes",
+      "confidence": 0.57,
+      "alternatives": [
+        {
+          "id": "K0815",
+          "description": "Knowledge of intelligence collection management processes",
+          "confidence": 0.41
+        },
+        {
+          "id": "K0721",
+          "description": "Knowledge of risk management principles and practices",
+          "confidence": 0.41
+        }
+      ]
+    },
+    "K0003": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of laws, regulations, policies, and ethics as they relate to cybersecurity and privacy",
+      "rev1Ids": [
+        "K0676"
+      ],
+      "rev1Description": "Knowledge of cybersecurity laws and regulations",
+      "confidence": 0.5,
+      "alternatives": [
+        {
+          "id": "K0678",
+          "description": "Knowledge of privacy laws and regulations",
+          "confidence": 0.5
+        },
+        {
+          "id": "K0677",
+          "description": "Knowledge of cybersecurity policies and procedures",
+          "confidence": 0.37
+        }
+      ]
+    },
+    "K0005": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of cyber threats and vulnerabilities",
+      "rev1Ids": [
+        "K0682"
+      ],
+      "rev1Description": "Knowledge of cybersecurity threats",
+      "confidence": 0.48,
+      "alternatives": [
+        {
+          "id": "K0683",
+          "description": "Knowledge of cybersecurity vulnerabilities",
+          "confidence": 0.48
+        },
+        {
+          "id": "K0751",
+          "description": "Knowledge of system threats",
+          "confidence": 0.48
+        }
+      ]
+    },
+    "K0006": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of specific operational impacts of cybersecurity lapses",
+      "rev1Ids": [
+        "K0680"
+      ],
+      "rev1Description": "Knowledge of cybersecurity principles and practices",
+      "confidence": 0.9,
+      "overrideReason": "Operational impacts of lapses map to cybersecurity principles and practices",
+      "alternatives": [
+        {
+          "id": "K0682",
+          "description": "Knowledge of cybersecurity threats",
+          "confidence": 0.32
+        },
+        {
+          "id": "K0683",
+          "description": "Knowledge of cybersecurity vulnerabilities",
+          "confidence": 0.32
+        }
+      ]
+    },
+    "K0007": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of authentication, authorization, and access control methods",
+      "rev1Ids": [
+        "K0685"
+      ],
+      "rev1Description": "Knowledge of access control principles and practices",
+      "confidence": 0.48,
+      "alternatives": [
+        {
+          "id": "K0686",
+          "description": "Knowledge of authentication and authorization tools and techniques",
+          "confidence": 0.48
+        },
+        {
+          "id": "K0746",
+          "description": "Knowledge of policy-based access controls",
+          "confidence": 0.48
+        }
+      ]
+    },
+    "K0009": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of application vulnerabilities",
+      "rev1Ids": [
+        "K0688"
+      ],
+      "rev1Description": "Knowledge of common application vulnerabilities",
+      "confidence": 0.95,
+      "alternatives": [
+        {
+          "id": "K0683",
+          "description": "Knowledge of cybersecurity vulnerabilities",
+          "confidence": 0.63
+        },
+        {
+          "id": "K0752",
+          "description": "Knowledge of system vulnerabilities",
+          "confidence": 0.63
+        }
+      ]
+    },
+    "K0013": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of cyber defense and vulnerability assessment tools and their capabilities",
+      "rev1Ids": [
+        "K0691"
+      ],
+      "rev1Description": "Knowledge of cyber defense tools and techniques",
+      "confidence": 0.56,
+      "alternatives": [
+        {
+          "id": "K0692",
+          "description": "Knowledge of vulnerability assessment tools and techniques",
+          "confidence": 0.56
+        },
+        {
+          "id": "K1131",
+          "description": "Knowledge of cyber defense monitoring tools",
+          "confidence": 0.56
+        }
+      ]
+    },
+    "K0015": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of computer algorithms",
+      "rev1Ids": [
+        "K0018"
+      ],
+      "rev1Description": "Knowledge of encryption algorithms",
+      "confidence": 0.63,
+      "alternatives": [
+        {
+          "id": "K0787",
+          "description": "Knowledge of computer peripherals",
+          "confidence": 0.63
+        },
+        {
+          "id": "K0674",
+          "description": "Knowledge of computer networking protocols",
+          "confidence": 0.61
+        }
+      ]
+    },
+    "K0018": {
+      "type": "direct",
+      "legacyDescription": "Knowledge of encryption algorithms",
+      "rev1Ids": [
+        "K0018"
+      ],
+      "rev1Description": "Knowledge of encryption algorithms",
+      "confidence": 1
+    },
+    "K0019": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of cryptography and cryptographic key management concepts",
+      "rev1Ids": [
+        "K0698"
+      ],
+      "rev1Description": "Knowledge of cryptographic key management principles and practices",
+      "confidence": 0.79,
+      "alternatives": [
+        {
+          "id": "K0018",
+          "description": "Knowledge of encryption algorithms",
+          "confidence": 0.48
+        },
+        {
+          "id": "K0859",
+          "description": "Knowledge of encryption tools and techniques",
+          "confidence": 0.47
+        }
+      ]
+    },
+    "K0021": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of data backup and recovery",
+      "rev1Ids": [
+        "K0701"
+      ],
+      "rev1Description": "Knowledge of data backup and recovery policies and procedures",
+      "confidence": 0.93,
+      "alternatives": [
+        {
+          "id": "K0637",
+          "description": "Knowledge of data repositories",
+          "confidence": 0.48
+        },
+        {
+          "id": "K0723",
+          "description": "Knowledge of vulnerability data sources",
+          "confidence": 0.47
+        }
+      ]
+    },
+    "K0024": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of database systems",
+      "rev1Ids": [
+        "K0707"
+      ],
+      "rev1Description": "Knowledge of database systems and software",
+      "confidence": 0.95,
+      "alternatives": [
+        {
+          "id": "K0751",
+          "description": "Knowledge of system threats",
+          "confidence": 0.61
+        },
+        {
+          "id": "K0752",
+          "description": "Knowledge of system vulnerabilities",
+          "confidence": 0.61
+        }
+      ]
+    },
+    "K0026": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of business continuity and disaster recovery continuity of operations plans",
+      "rev1Ids": [
+        "K0709"
+      ],
+      "rev1Description": "Knowledge of business continuity and disaster recovery (BCDR) policies and procedures",
+      "confidence": 0.67,
+      "alternatives": [
+        {
+          "id": "K1255",
+          "description": "Knowledge of insider threat hub operations",
+          "confidence": 0.27
+        },
+        {
+          "id": "K0990",
+          "description": "Knowledge of cyber operations principles and practices",
+          "confidence": 0.27
+        }
+      ]
+    },
+    "K0033": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of host/network access control mechanisms (e.g., access control list, capabilities lists)",
+      "rev1Ids": [
+        "K0716"
+      ],
+      "rev1Description": "Knowledge of host access control (HAC) systems and software",
+      "confidence": 0.42,
+      "alternatives": [
+        {
+          "id": "K0717",
+          "description": "Knowledge of network access control (NAC) systems and software",
+          "confidence": 0.42
+        },
+        {
+          "id": "K0685",
+          "description": "Knowledge of access control principles and practices",
+          "confidence": 0.32
+        }
+      ]
+    },
+    "K0034": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of network services and protocols interactions that provide network communications",
+      "rev1Ids": [
+        "K0674"
+      ],
+      "rev1Description": "Knowledge of computer networking protocols",
+      "confidence": 0.41,
+      "alternatives": [
+        {
+          "id": "K0718",
+          "description": "Knowledge of network communications principles and practices",
+          "confidence": 0.41
+        },
+        {
+          "id": "K0792",
+          "description": "Knowledge of network configurations",
+          "confidence": 0.28
+        }
+      ]
+    },
+    "K0040": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of vulnerability information dissemination sources (e.g., alerts, advisories, errata, and bulletins)",
+      "rev1Ids": [
+        "K0723"
+      ],
+      "rev1Description": "Knowledge of vulnerability data sources",
+      "confidence": 0.9,
+      "overrideReason": "Direct concept match: vulnerability data sources",
+      "alternatives": [
+        {
+          "id": "K0683",
+          "description": "Knowledge of cybersecurity vulnerabilities",
+          "confidence": 0.21
+        },
+        {
+          "id": "K0752",
+          "description": "Knowledge of system vulnerabilities",
+          "confidence": 0.21
+        }
+      ]
+    },
+    "K0041": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of incident categories, incident responses, and timelines for responses",
+      "rev1Ids": [
+        "K0724"
+      ],
+      "rev1Description": "Knowledge of incident response principles and practices",
+      "confidence": 0.37,
+      "alternatives": [
+        {
+          "id": "K0725",
+          "description": "Knowledge of incident response tools and techniques",
+          "confidence": 0.37
+        },
+        {
+          "id": "K0726",
+          "description": "Knowledge of incident handling tools and techniques",
+          "confidence": 0.37
+        }
+      ]
+    },
+    "K0042": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of incident response and handling methodologies",
+      "rev1Ids": [
+        "K0724"
+      ],
+      "rev1Description": "Knowledge of incident response principles and practices",
+      "confidence": 0.57,
+      "alternatives": [
+        {
+          "id": "K0725",
+          "description": "Knowledge of incident response tools and techniques",
+          "confidence": 0.57
+        },
+        {
+          "id": "K0726",
+          "description": "Knowledge of incident handling tools and techniques",
+          "confidence": 0.57
+        }
+      ]
+    },
+    "K0044": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of cybersecurity and privacy principles and organizational requirements",
+      "rev1Ids": [
+        "K0680"
+      ],
+      "rev1Description": "Knowledge of cybersecurity principles and practices",
+      "confidence": 0.49,
+      "alternatives": [
+        {
+          "id": "K0681",
+          "description": "Knowledge of privacy principles and practices",
+          "confidence": 0.49
+        },
+        {
+          "id": "K1180",
+          "description": "Knowledge of organizational cybersecurity goals and objectives",
+          "confidence": 0.48
+        }
+      ]
+    },
+    "K0046": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of intrusion detection methodologies and techniques for detecting host and network-based intrusions",
+      "rev1Ids": [
+        "K0732"
+      ],
+      "rev1Description": "Knowledge of intrusion detection tools and techniques",
+      "confidence": 0.65,
+      "alternatives": [
+        {
+          "id": "K0950",
+          "description": "Knowledge of Intrusion Detection System (IDS) tools and techniques",
+          "confidence": 0.63
+        },
+        {
+          "id": "S0572",
+          "description": "Skill in detecting host- and network-based intrusions",
+          "confidence": 0.46
+        }
+      ]
+    },
+    "K0049": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of information technology (IT) security principles and methods",
+      "rev1Ids": [
+        "K0736"
+      ],
+      "rev1Description": "Knowledge of information technology (IT) security principles and practices",
+      "confidence": 0.81,
+      "alternatives": [
+        {
+          "id": "K0778",
+          "description": "Knowledge of enterprise information technology (IT) architecture principles and practices",
+          "confidence": 0.62
+        },
+        {
+          "id": "K0680",
+          "description": "Knowledge of cybersecurity principles and practices",
+          "confidence": 0.48
+        }
+      ]
+    },
+    "K0056": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of network access, identity, and access management (e.g., public key infrastructure, Oauth, OpenID, SAML, SPML)",
+      "rev1Ids": [
+        "K0742"
+      ],
+      "rev1Description": "Knowledge of identity and access management (IAM) principles and practices",
+      "confidence": 0.9,
+      "overrideReason": "Direct concept match: IAM principles",
+      "alternatives": [
+        {
+          "id": "K0689",
+          "description": "Knowledge of network infrastructure principles and practices",
+          "confidence": 0.24
+        },
+        {
+          "id": "K0698",
+          "description": "Knowledge of cryptographic key management principles and practices",
+          "confidence": 0.24
+        }
+      ]
+    },
+    "K0058": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of network traffic analysis methods",
+      "rev1Ids": [
+        "K0924"
+      ],
+      "rev1Description": "Knowledge of network analysis tools and techniques",
+      "confidence": 0.57,
+      "alternatives": [
+        {
+          "id": "S0874",
+          "description": "Skill in performing network traffic analysis",
+          "confidence": 0.4
+        },
+        {
+          "id": "S0875",
+          "description": "Skill in performing network traffic packet analysis",
+          "confidence": 0.39
+        }
+      ]
+    },
+    "K0059": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of new and emerging information technology (IT) and cybersecurity technologies",
+      "rev1Ids": [
+        "K0743"
+      ],
+      "rev1Description": "Knowledge of new and emerging technologies",
+      "confidence": 0.57,
+      "alternatives": [
+        {
+          "id": "K0818",
+          "description": "Knowledge of new and emerging cybersecurity risks",
+          "confidence": 0.56
+        },
+        {
+          "id": "K0736",
+          "description": "Knowledge of information technology (IT) security principles and practices",
+          "confidence": 0.54
+        }
+      ]
+    },
+    "K0060": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of operating systems",
+      "rev1Ids": [
+        "K0744"
+      ],
+      "rev1Description": "Knowledge of operating system (OS) systems and software",
+      "confidence": 0.92,
+      "alternatives": [
+        {
+          "id": "K0923",
+          "description": "Knowledge of operating system structures and internals",
+          "confidence": 0.9
+        },
+        {
+          "id": "K0707",
+          "description": "Knowledge of database systems and software",
+          "confidence": 0.61
+        }
+      ]
+    },
+    "K0061": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of how traffic flows across the network (e.g., Transmission Control Protocol [TCP] and Internet Protocol [IP], Open System Interconnection Model [OSI], Information Technology Infrastructure Library, current version [ITIL])",
+      "rev1Ids": [
+        "K0674"
+      ],
+      "rev1Description": "Knowledge of computer networking protocols",
+      "confidence": 0.9,
+      "overrideReason": "Network traffic flow maps to computer networking protocols",
+      "alternatives": [
+        {
+          "id": "K0891",
+          "description": "Knowledge of the Open Systems Interconnect (OSI) reference model",
+          "confidence": 0.22
+        },
+        {
+          "id": "K0717",
+          "description": "Knowledge of network access control (NAC) systems and software",
+          "confidence": 0.18
+        }
+      ]
+    },
+    "K0062": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of packet-level analysis",
+      "rev1Ids": [
+        "K0939"
+      ],
+      "rev1Description": "Knowledge of packet-level analysis tools and techniques",
+      "confidence": 0.92,
+      "alternatives": [
+        {
+          "id": "K0924",
+          "description": "Knowledge of network analysis tools and techniques",
+          "confidence": 0.6
+        },
+        {
+          "id": "K1193",
+          "description": "Knowledge of packet analysis tools and techniques",
+          "confidence": 0.6
+        }
+      ]
+    },
+    "K0065": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of policy-based and risk adaptive access controls",
+      "rev1Ids": [
+        "K0747"
+      ],
+      "rev1Description": "Knowledge of Risk Adaptive (Adaptable) Access Controls (RAdAC)",
+      "confidence": 0.79,
+      "alternatives": [
+        {
+          "id": "K0746",
+          "description": "Knowledge of policy-based access controls",
+          "confidence": 0.67
+        },
+        {
+          "id": "K0685",
+          "description": "Knowledge of access control principles and practices",
+          "confidence": 0.47
+        }
+      ]
+    },
+    "K0068": {
+      "type": "direct",
+      "legacyDescription": "Knowledge of programming language structures and logic",
+      "rev1Ids": [
+        "K0068"
+      ],
+      "rev1Description": "Knowledge of programming language structures and logic",
+      "confidence": 1
+    },
+    "K0070": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of system and application security threats and vulnerabilities (e.g., buffer overflow, mobile code, cross-site scripting, Procedural Language/Structured Query Language [PL/SQL] and injections, race conditions, covert channel, replay, return-oriented attacks, malicious code)",
+      "rev1Ids": [
+        "K0688"
+      ],
+      "rev1Description": "Knowledge of common application vulnerabilities",
+      "confidence": 0.9,
+      "overrideReason": "Application security threats map to common application vulnerabilities",
+      "alternatives": [
+        {
+          "id": "K0751",
+          "description": "Knowledge of system threats",
+          "confidence": 0.12
+        },
+        {
+          "id": "K0752",
+          "description": "Knowledge of system vulnerabilities",
+          "confidence": 0.12
+        }
+      ]
+    },
+    "K0074": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of key concepts in security management (e.g., Release Management, Patch Management)",
+      "rev1Ids": [
+        "K0756"
+      ],
+      "rev1Description": "Knowledge of security management principles and practices",
+      "confidence": 0.41,
+      "alternatives": [
+        {
+          "id": "K0698",
+          "description": "Knowledge of cryptographic key management principles and practices",
+          "confidence": 0.4
+        },
+        {
+          "id": "K1269",
+          "description": "Knowledge of security information and event management (SIEM) tools and techniques",
+          "confidence": 0.39
+        }
+      ]
+    },
+    "K0075": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of security system design tools, methods, and techniques",
+      "rev1Ids": [
+        "K0757"
+      ],
+      "rev1Description": "Knowledge of system design tools and techniques",
+      "confidence": 0.71,
+      "alternatives": [
+        {
+          "id": "K1244",
+          "description": "Knowledge of cybersecurity tools and techniques",
+          "confidence": 0.56
+        },
+        {
+          "id": "K0772",
+          "description": "Knowledge of systems testing and evaluation tools and techniques",
+          "confidence": 0.54
+        }
+      ]
+    },
+    "K0089": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of systems diagnostic tools and fault identification techniques",
+      "rev1Ids": [
+        "K0760"
+      ],
+      "rev1Description": "Knowledge of server diagnostic tools and techniques",
+      "confidence": 0.56,
+      "alternatives": [
+        {
+          "id": "K0757",
+          "description": "Knowledge of system design tools and techniques",
+          "confidence": 0.55
+        },
+        {
+          "id": "K0772",
+          "description": "Knowledge of systems testing and evaluation tools and techniques",
+          "confidence": 0.55
+        }
+      ]
+    },
+    "K0093": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of telecommunications concepts (e.g., Communications channel, Systems Link Budgeting, Spectral efficiency, Multiplexing)",
+      "rev1Ids": [
+        "K0689"
+      ],
+      "rev1Description": "Knowledge of network infrastructure principles and practices",
+      "confidence": 0.9,
+      "overrideReason": "Telecommunications concepts map to network infrastructure",
+      "alternatives": [
+        {
+          "id": "K0707",
+          "description": "Knowledge of database systems and software",
+          "confidence": 0.18
+        },
+        {
+          "id": "K0751",
+          "description": "Knowledge of system threats",
+          "confidence": 0.18
+        }
+      ]
+    },
+    "K0098": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of the cyber defense Service Provider reporting structure and processes within one's own organization",
+      "rev1Ids": [
+        "K0691"
+      ],
+      "rev1Description": "Knowledge of cyber defense tools and techniques",
+      "confidence": 0.29,
+      "alternatives": [
+        {
+          "id": "K0892",
+          "description": "Knowledge of cyber defense laws and regulations",
+          "confidence": 0.29
+        },
+        {
+          "id": "K1131",
+          "description": "Knowledge of cyber defense monitoring tools",
+          "confidence": 0.29
+        }
+      ]
+    },
+    "K0104": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of Virtual Private Network (VPN) security",
+      "rev1Ids": [
+        "K0781"
+      ],
+      "rev1Description": "Knowledge of virtual private network (VPN) systems and software",
+      "confidence": 0.79,
+      "alternatives": [
+        {
+          "id": "K1014",
+          "description": "Knowledge of network security principles and practices",
+          "confidence": 0.48
+        },
+        {
+          "id": "K0792",
+          "description": "Knowledge of network configurations",
+          "confidence": 0.32
+        }
+      ]
+    },
+    "K0106": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of what constitutes a network attack and a network attack's relationship to both threats and vulnerabilities",
+      "rev1Ids": [
+        "K0783"
+      ],
+      "rev1Description": "Knowledge of network attack characteristics",
+      "confidence": 0.9,
+      "overrideReason": "Direct concept match: network attack characteristics",
+      "alternatives": [
+        {
+          "id": "K0831",
+          "description": "Knowledge of network attack vectors",
+          "confidence": 0.42
+        },
+        {
+          "id": "K0682",
+          "description": "Knowledge of cybersecurity threats",
+          "confidence": 0.28
+        }
+      ]
+    },
+    "K0107": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of Insider Threat investigations, reporting, investigative tools and laws/regulations",
+      "rev1Ids": [
+        "K0784"
+      ],
+      "rev1Description": "Knowledge of insider threat laws and regulations",
+      "confidence": 0.56,
+      "alternatives": [
+        {
+          "id": "K0785",
+          "description": "Knowledge of insider threat tools and techniques",
+          "confidence": 0.44
+        },
+        {
+          "id": "K0676",
+          "description": "Knowledge of cybersecurity laws and regulations",
+          "confidence": 0.33
+        }
+      ]
+    },
+    "K0110": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of adversarial tactics, techniques, and procedures",
+      "rev1Ids": [
+        "K0789"
+      ],
+      "rev1Description": "Knowledge of adversarial tactics tools and techniques",
+      "confidence": 0.77,
+      "alternatives": [
+        {
+          "id": "K0790",
+          "description": "Knowledge of adversarial tactics policies and procedures",
+          "confidence": 0.77
+        },
+        {
+          "id": "K0788",
+          "description": "Knowledge of adversarial tactics principles and practices",
+          "confidence": 0.57
+        }
+      ]
+    },
+    "K0111": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of network tools (e.g., ping, traceroute, nslookup)",
+      "rev1Ids": [
+        "K1108"
+      ],
+      "rev1Description": "Knowledge of traceroute tools and techniques",
+      "confidence": 0.49,
+      "alternatives": [
+        {
+          "id": "K0924",
+          "description": "Knowledge of network analysis tools and techniques",
+          "confidence": 0.48
+        },
+        {
+          "id": "K1175",
+          "description": "Knowledge of network monitoring tools and techniques",
+          "confidence": 0.48
+        }
+      ]
+    },
+    "K0112": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of defense-in-depth principles and network security architecture",
+      "rev1Ids": [
+        "K0915"
+      ],
+      "rev1Description": "Knowledge of network architecture principles and practices",
+      "confidence": 0.65,
+      "alternatives": [
+        {
+          "id": "K1014",
+          "description": "Knowledge of network security principles and practices",
+          "confidence": 0.65
+        },
+        {
+          "id": "K0710",
+          "description": "Knowledge of enterprise cybersecurity architecture principles and practices",
+          "confidence": 0.62
+        }
+      ]
+    },
+    "K0113": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of different types of network communication (e.g., LAN, WAN, MAN, WLAN, WWAN)",
+      "rev1Ids": [
+        "K0689"
+      ],
+      "rev1Description": "Knowledge of network infrastructure principles and practices",
+      "confidence": 0.9,
+      "overrideReason": "Network communication types map to network infrastructure",
+      "alternatives": [
+        {
+          "id": "K0792",
+          "description": "Knowledge of network configurations",
+          "confidence": 0.2
+        },
+        {
+          "id": "K1176",
+          "description": "Knowledge of network topologies",
+          "confidence": 0.2
+        }
+      ]
+    },
+    "K0116": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of file extensions (e.g., .dll, .bat, .zip, .pcap, .gzip)",
+      "rev1Ids": [
+        "K0793"
+      ],
+      "rev1Description": "Knowledge of file extensions",
+      "confidence": 0.9,
+      "overrideReason": "Direct concept match: file extensions",
+      "alternatives": [
+        {
+          "id": "K0808",
+          "description": "Knowledge of system file characteristics",
+          "confidence": 0.24
+        },
+        {
+          "id": "K0794",
+          "description": "Knowledge of file system implementation principles and practices",
+          "confidence": 0.23
+        }
+      ]
+    },
+    "K0135": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of web filtering technologies",
+      "rev1Ids": [
+        "K0811"
+      ],
+      "rev1Description": "Knowledge of web filtering systems and software",
+      "confidence": 0.7,
+      "alternatives": [
+        {
+          "id": "K0743",
+          "description": "Knowledge of new and emerging technologies",
+          "confidence": 0.47
+        },
+        {
+          "id": "K1079",
+          "description": "Knowledge of web application security risks",
+          "confidence": 0.46
+        }
+      ]
+    },
+    "K0139": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of interpreted and compiled computer languages",
+      "rev1Ids": [
+        "K0813"
+      ],
+      "rev1Description": "Knowledge of interpreted and compiled programming language characteristics",
+      "confidence": 0.55,
+      "alternatives": [
+        {
+          "id": "K0787",
+          "description": "Knowledge of computer peripherals",
+          "confidence": 0.39
+        },
+        {
+          "id": "K0674",
+          "description": "Knowledge of computer networking protocols",
+          "confidence": 0.38
+        }
+      ]
+    },
+    "K0142": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of collection management processes, capabilities, and limitations",
+      "rev1Ids": [
+        "K0815"
+      ],
+      "rev1Description": "Knowledge of intelligence collection management processes",
+      "confidence": 0.65,
+      "alternatives": [
+        {
+          "id": "K0675",
+          "description": "Knowledge of risk management processes",
+          "confidence": 0.49
+        },
+        {
+          "id": "K1005",
+          "description": "Knowledge of intelligence collection capabilities and applications",
+          "confidence": 0.48
+        }
+      ]
+    },
+    "K0143": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of front-end collection systems, including traffic collection, filtering, and selection",
+      "rev1Ids": [
+        "K0816"
+      ],
+      "rev1Description": "Knowledge of front-end intelligence collection systems and software",
+      "confidence": 0.48,
+      "alternatives": [
+        {
+          "id": "K0811",
+          "description": "Knowledge of web filtering systems and software",
+          "confidence": 0.36
+        },
+        {
+          "id": "K0707",
+          "description": "Knowledge of database systems and software",
+          "confidence": 0.24
+        }
+      ]
+    },
+    "K0157": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of cyber defense and information security policies, procedures, and regulations",
+      "rev1Ids": [
+        "K0677"
+      ],
+      "rev1Description": "Knowledge of cybersecurity policies and procedures",
+      "confidence": 0.49,
+      "alternatives": [
+        {
+          "id": "K0892",
+          "description": "Knowledge of cyber defense laws and regulations",
+          "confidence": 0.49
+        },
+        {
+          "id": "K1129",
+          "description": "Knowledge of cyber defense auditing laws and regulations",
+          "confidence": 0.48
+        }
+      ]
+    },
+    "K0160": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of the common attack vectors on the network layer",
+      "rev1Ids": [
+        "K0831"
+      ],
+      "rev1Description": "Knowledge of network attack vectors",
+      "confidence": 0.67,
+      "alternatives": [
+        {
+          "id": "K0783",
+          "description": "Knowledge of network attack characteristics",
+          "confidence": 0.49
+        },
+        {
+          "id": "K0792",
+          "description": "Knowledge of network configurations",
+          "confidence": 0.32
+        }
+      ]
+    },
+    "K0161": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of different classes of attacks (e.g., passive, active, insider, close-in, distribution attacks)",
+      "rev1Ids": [
+        "K0684"
+      ],
+      "rev1Description": "Knowledge of cybersecurity threat characteristics",
+      "confidence": 0.9,
+      "overrideReason": "Attack classes map to cybersecurity threat characteristics",
+      "alternatives": [
+        {
+          "id": "K1261",
+          "description": "Knowledge of known insider attacks",
+          "confidence": 0.33
+        },
+        {
+          "id": "K1258",
+          "description": "Knowledge of insider threat tactics",
+          "confidence": 0.21
+        }
+      ]
+    },
+    "K0162": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of cyber attackers (e.g., script kiddies, insider threat, non-nation state sponsored, and nation state sponsored)",
+      "rev1Ids": [
+        "K0684"
+      ],
+      "rev1Description": "Knowledge of cybersecurity threat characteristics",
+      "confidence": 0.9,
+      "overrideReason": "Types of cyber attackers map to cybersecurity threat characteristics",
+      "alternatives": [
+        {
+          "id": "K1258",
+          "description": "Knowledge of insider threat tactics",
+          "confidence": 0.27
+        },
+        {
+          "id": "K1259",
+          "description": "Knowledge of insider threat targets",
+          "confidence": 0.27
+        }
+      ]
+    },
+    "K0167": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of system administration, network, and operating system hardening techniques",
+      "rev1Ids": [
+        "K0849"
+      ],
+      "rev1Description": "Knowledge of network systems management tools and techniques",
+      "confidence": 0.54,
+      "alternatives": [
+        {
+          "id": "K0837",
+          "description": "Knowledge of hardening tools and techniques",
+          "confidence": 0.42
+        },
+        {
+          "id": "K0744",
+          "description": "Knowledge of operating system (OS) systems and software",
+          "confidence": 0.41
+        }
+      ]
+    },
+    "K0168": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of applicable laws, statutes (e.g., in Titles 10, 18, 32, 50 in U.S. Code), Presidential Directives, executive branch guidelines, and/or administrative/criminal legal guidelines and procedures",
+      "rev1Ids": [
+        "K0676"
+      ],
+      "rev1Description": "Knowledge of cybersecurity laws and regulations",
+      "confidence": 0.9,
+      "overrideReason": "Laws and statutes map to cybersecurity laws and regulations",
+      "alternatives": [
+        {
+          "id": "K0678",
+          "description": "Knowledge of privacy laws and regulations",
+          "confidence": 0.2
+        },
+        {
+          "id": "K0962",
+          "description": "Knowledge of targeting laws and regulations",
+          "confidence": 0.2
+        }
+      ]
+    },
+    "K0177": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of cyber attack stages (e.g., reconnaissance, scanning, enumeration, gaining access, escalation of privileges, maintaining access, network exploitation, covering tracks)",
+      "rev1Ids": [
+        "K0844"
+      ],
+      "rev1Description": "Knowledge of cyber attack stages",
+      "confidence": 0.9,
+      "overrideReason": "Direct concept match: cyber attack stages",
+      "alternatives": [
+        {
+          "id": "K0783",
+          "description": "Knowledge of network attack characteristics",
+          "confidence": 0.19
+        },
+        {
+          "id": "K0831",
+          "description": "Knowledge of network attack vectors",
+          "confidence": 0.19
+        }
+      ]
+    },
+    "K0179": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of network security architecture concepts including topology, protocols, components, and principles",
+      "rev1Ids": [
+        "K0915"
+      ],
+      "rev1Description": "Knowledge of network architecture principles and practices",
+      "confidence": 0.39,
+      "alternatives": [
+        {
+          "id": "K1014",
+          "description": "Knowledge of network security principles and practices",
+          "confidence": 0.39
+        },
+        {
+          "id": "K0710",
+          "description": "Knowledge of enterprise cybersecurity architecture principles and practices",
+          "confidence": 0.38
+        }
+      ]
+    },
+    "K0180": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of network systems management principles, models, methods (e.g., end-to-end systems performance monitoring), and tools",
+      "rev1Ids": [
+        "K0848"
+      ],
+      "rev1Description": "Knowledge of network systems management principles and practices",
+      "confidence": 0.45,
+      "alternatives": [
+        {
+          "id": "K0849",
+          "description": "Knowledge of network systems management tools and techniques",
+          "confidence": 0.45
+        },
+        {
+          "id": "K1175",
+          "description": "Knowledge of network monitoring tools and techniques",
+          "confidence": 0.36
+        }
+      ]
+    },
+    "K0190": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of encryption methodologies",
+      "rev1Ids": [
+        "K0018"
+      ],
+      "rev1Description": "Knowledge of encryption algorithms",
+      "confidence": 0.63,
+      "alternatives": [
+        {
+          "id": "K0859",
+          "description": "Knowledge of encryption tools and techniques",
+          "confidence": 0.61
+        },
+        {
+          "id": "K0697",
+          "description": "Knowledge of encryption algorithm capabilities and applications",
+          "confidence": 0.6
+        }
+      ]
+    },
+    "K0191": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of signature implementation impact for alerts, BR/BPC, heuristics, and anomaly detection",
+      "rev1Ids": [
+        "K0732"
+      ],
+      "rev1Description": "Knowledge of intrusion detection tools and techniques",
+      "confidence": 0.9,
+      "overrideReason": "Signature/detection knowledge maps to intrusion detection tools",
+      "alternatives": [
+        {
+          "id": "K0860",
+          "description": "Knowledge of malware signature principles and practices",
+          "confidence": 0.21
+        },
+        {
+          "id": "K0794",
+          "description": "Knowledge of file system implementation principles and practices",
+          "confidence": 0.21
+        }
+      ]
+    },
+    "K0192": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of Windows/Unix ports and services",
+      "rev1Ids": [
+        "K0744"
+      ],
+      "rev1Description": "Knowledge of operating system (OS) systems and software",
+      "confidence": 0.9,
+      "overrideReason": "Ports and services relate to operating system knowledge",
+      "alternatives": [
+        {
+          "id": "K0635",
+          "description": "Knowledge of decryption",
+          "confidence": 0.19
+        },
+        {
+          "id": "K0480",
+          "description": "Knowledge of malware",
+          "confidence": 0.19
+        }
+      ]
+    },
+    "K0203": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of security models (e.g., Bell-LaPadula model, Biba integrity model, Clark-Wilson integrity model)",
+      "rev1Ids": [
+        "K0685"
+      ],
+      "rev1Description": "Knowledge of access control principles and practices",
+      "confidence": 0.9,
+      "overrideReason": "Security models relate to access control principles",
+      "alternatives": [
+        {
+          "id": "K0879",
+          "description": "Knowledge of industry cybersecurity models and frameworks",
+          "confidence": 0.35
+        },
+        {
+          "id": "K0682",
+          "description": "Knowledge of cybersecurity threats",
+          "confidence": 0.24
+        }
+      ]
+    },
+    "K0205": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of basic system, network, and OS hardening techniques",
+      "rev1Ids": [
+        "K0849"
+      ],
+      "rev1Description": "Knowledge of network systems management tools and techniques",
+      "confidence": 0.62,
+      "alternatives": [
+        {
+          "id": "K0837",
+          "description": "Knowledge of hardening tools and techniques",
+          "confidence": 0.49
+        },
+        {
+          "id": "K0757",
+          "description": "Knowledge of system design tools and techniques",
+          "confidence": 0.48
+        }
+      ]
+    },
+    "K0206": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of ethical hacking principles and techniques",
+      "rev1Ids": [
+        "K0797"
+      ],
+      "rev1Description": "Knowledge of ethical hacking tools and techniques",
+      "confidence": 0.77,
+      "alternatives": [
+        {
+          "id": "K0882",
+          "description": "Knowledge of ethical hacking principles and practices",
+          "confidence": 0.77
+        },
+        {
+          "id": "K0680",
+          "description": "Knowledge of cybersecurity principles and practices",
+          "confidence": 0.38
+        }
+      ]
+    },
+    "K0210": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of data backup and recovery procedures",
+      "rev1Ids": [
+        "K0701"
+      ],
+      "rev1Description": "Knowledge of data backup and recovery policies and procedures",
+      "confidence": 0.97,
+      "alternatives": [
+        {
+          "id": "K0934",
+          "description": "Knowledge of data classification policies and procedures",
+          "confidence": 0.57
+        },
+        {
+          "id": "K0709",
+          "description": "Knowledge of business continuity and disaster recovery (BCDR) policies and procedures",
+          "confidence": 0.54
+        }
+      ]
+    },
+    "K0221": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of OSI model and underlying network protocols (e.g., TCP/IP)",
+      "rev1Ids": [
+        "K0674"
+      ],
+      "rev1Description": "Knowledge of computer networking protocols",
+      "confidence": 0.41,
+      "alternatives": [
+        {
+          "id": "K0891",
+          "description": "Knowledge of the Open Systems Interconnect (OSI) reference model",
+          "confidence": 0.4
+        },
+        {
+          "id": "K0792",
+          "description": "Knowledge of network configurations",
+          "confidence": 0.28
+        }
+      ]
+    },
+    "K0222": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of relevant laws, legal authorities, restrictions, and regulations pertaining to cyber defense activities",
+      "rev1Ids": [
+        "K0892"
+      ],
+      "rev1Description": "Knowledge of cyber defense laws and regulations",
+      "confidence": 0.55,
+      "alternatives": [
+        {
+          "id": "K1129",
+          "description": "Knowledge of cyber defense auditing laws and regulations",
+          "confidence": 0.54
+        },
+        {
+          "id": "K0676",
+          "description": "Knowledge of cybersecurity laws and regulations",
+          "confidence": 0.36
+        }
+      ]
+    },
+    "K0224": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of system administration concepts for operating systems such as but not limited to Unix/Linux, IOS, Android, and Windows operating systems",
+      "rev1Ids": [
+        "K0744"
+      ],
+      "rev1Description": "Knowledge of operating system (OS) systems and software",
+      "confidence": 0.9,
+      "overrideReason": "System admin for OS maps to OS systems and software",
+      "alternatives": [
+        {
+          "id": "K0770",
+          "description": "Knowledge of system administration principles and practices",
+          "confidence": 0.32
+        },
+        {
+          "id": "K0923",
+          "description": "Knowledge of operating system structures and internals",
+          "confidence": 0.32
+        }
+      ]
+    },
+    "K0230": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of cloud service models and how those models can limit incident response",
+      "rev1Ids": [
+        "K0898"
+      ],
+      "rev1Description": "Knowledge of cloud service models and frameworks",
+      "confidence": 0.56,
+      "alternatives": [
+        {
+          "id": "K0724",
+          "description": "Knowledge of incident response principles and practices",
+          "confidence": 0.41
+        },
+        {
+          "id": "K0725",
+          "description": "Knowledge of incident response tools and techniques",
+          "confidence": 0.41
+        }
+      ]
+    },
+    "K0258": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of test procedures, test results, and test documentation",
+      "rev1Ids": [
+        "K0692"
+      ],
+      "rev1Description": "Knowledge of vulnerability assessment tools and techniques",
+      "confidence": 0.9,
+      "overrideReason": "Test procedures relate to vulnerability assessment tools and techniques",
+      "alternatives": [
+        {
+          "id": "K0677",
+          "description": "Knowledge of cybersecurity policies and procedures",
+          "confidence": 0.38
+        },
+        {
+          "id": "K0679",
+          "description": "Knowledge of privacy policies and procedures",
+          "confidence": 0.38
+        }
+      ]
+    },
+    "K0259": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of malware analysis concepts and methodologies",
+      "rev1Ids": [
+        "K0857"
+      ],
+      "rev1Description": "Knowledge of malware analysis tools and techniques",
+      "confidence": 0.57,
+      "alternatives": [
+        {
+          "id": "K0916",
+          "description": "Knowledge of malware analysis principles and practices",
+          "confidence": 0.57
+        },
+        {
+          "id": "K0480",
+          "description": "Knowledge of malware",
+          "confidence": 0.4
+        }
+      ]
+    },
+    "K0260": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of Personally Identifiable Information (PII) data security standards",
+      "rev1Ids": [
+        "K0917"
+      ],
+      "rev1Description": "Knowledge of Personally Identifiable Information (PII) data security standards and best practices",
+      "confidence": 0.96,
+      "alternatives": [
+        {
+          "id": "K0919",
+          "description": "Knowledge of Personal Health Information (PHI) data security standards and best practices",
+          "confidence": 0.58
+        },
+        {
+          "id": "K0918",
+          "description": "Knowledge of Payment Card Industry (PCI) data security standards and best practices",
+          "confidence": 0.46
+        }
+      ]
+    },
+    "K0261": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of Payment Card Industry (PCI) data security standards",
+      "rev1Ids": [
+        "K0918"
+      ],
+      "rev1Description": "Knowledge of Payment Card Industry (PCI) data security standards and best practices",
+      "confidence": 0.96,
+      "alternatives": [
+        {
+          "id": "K0917",
+          "description": "Knowledge of Personally Identifiable Information (PII) data security standards and best practices",
+          "confidence": 0.46
+        },
+        {
+          "id": "K0919",
+          "description": "Knowledge of Personal Health Information (PHI) data security standards and best practices",
+          "confidence": 0.46
+        }
+      ]
+    },
+    "K0262": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of Personal Health Information (PHI) data security standards",
+      "rev1Ids": [
+        "K0919"
+      ],
+      "rev1Description": "Knowledge of Personal Health Information (PHI) data security standards and best practices",
+      "confidence": 0.96,
+      "alternatives": [
+        {
+          "id": "K0917",
+          "description": "Knowledge of Personally Identifiable Information (PII) data security standards and best practices",
+          "confidence": 0.58
+        },
+        {
+          "id": "K0918",
+          "description": "Knowledge of Payment Card Industry (PCI) data security standards and best practices",
+          "confidence": 0.46
+        }
+      ]
+    },
+    "K0265": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of infrastructure supporting information technology (IT) for safety, performance, and reliability",
+      "rev1Ids": [
+        "K0689"
+      ],
+      "rev1Description": "Knowledge of network infrastructure principles and practices",
+      "confidence": 0.9,
+      "overrideReason": "IT infrastructure maps to network infrastructure principles",
+      "alternatives": [
+        {
+          "id": "K0736",
+          "description": "Knowledge of information technology (IT) security principles and practices",
+          "confidence": 0.35
+        },
+        {
+          "id": "K0778",
+          "description": "Knowledge of enterprise information technology (IT) architecture principles and practices",
+          "confidence": 0.35
+        }
+      ]
+    },
+    "K0274": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of transmission records (e.g., Bluetooth, Radio Frequency Identification (RFID), Infrared Networking (IR), Wireless Fidelity (Wi-Fi). paging, cellular, satellite dishes, Voice over Internet Protocol (VoIP)), and their associative vulnerabilities",
+      "rev1Ids": [
+        "K0689"
+      ],
+      "rev1Description": "Knowledge of network infrastructure principles and practices",
+      "confidence": 0.9,
+      "overrideReason": "Wireless/transmission technologies map to network infrastructure",
+      "alternatives": [
+        {
+          "id": "K0674",
+          "description": "Knowledge of computer networking protocols",
+          "confidence": 0.12
+        },
+        {
+          "id": "K0683",
+          "description": "Knowledge of cybersecurity vulnerabilities",
+          "confidence": 0.08
+        }
+      ]
+    },
+    "K0287": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of an organization's information classification program and procedures for information compromise",
+      "rev1Ids": [
+        "K0934"
+      ],
+      "rev1Description": "Knowledge of data classification policies and procedures",
+      "confidence": 0.41,
+      "alternatives": [
+        {
+          "id": "K0677",
+          "description": "Knowledge of cybersecurity policies and procedures",
+          "confidence": 0.27
+        },
+        {
+          "id": "K0679",
+          "description": "Knowledge of privacy policies and procedures",
+          "confidence": 0.27
+        }
+      ]
+    },
+    "K0290": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of systems security testing and evaluation methods",
+      "rev1Ids": [
+        "K0772"
+      ],
+      "rev1Description": "Knowledge of systems testing and evaluation tools and techniques",
+      "confidence": 0.63,
+      "alternatives": [
+        {
+          "id": "K0731",
+          "description": "Knowledge of systems security engineering (SSE) principles and practices",
+          "confidence": 0.46
+        },
+        {
+          "id": "K0682",
+          "description": "Knowledge of cybersecurity threats",
+          "confidence": 0.32
+        }
+      ]
+    },
+    "K0297": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of countermeasure design for identified security risks",
+      "rev1Ids": [
+        "K0937"
+      ],
+      "rev1Description": "Knowledge of countermeasure design principles and practices",
+      "confidence": 0.48,
+      "alternatives": [
+        {
+          "id": "K1079",
+          "description": "Knowledge of web application security risks",
+          "confidence": 0.48
+        },
+        {
+          "id": "K0818",
+          "description": "Knowledge of new and emerging cybersecurity risks",
+          "confidence": 0.47
+        }
+      ]
+    },
+    "K0300": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of network mapping and recreating network topologies",
+      "rev1Ids": [
+        "K1176"
+      ],
+      "rev1Description": "Knowledge of network topologies",
+      "confidence": 0.6,
+      "alternatives": [
+        {
+          "id": "K0938",
+          "description": "Knowledge of network mapping principles and practices",
+          "confidence": 0.57
+        },
+        {
+          "id": "S0490",
+          "description": "Skill in recreating network topologies",
+          "confidence": 0.41
+        }
+      ]
+    },
+    "K0301": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of packet-level analysis using appropriate tools (e.g., Wireshark, tcpdump)",
+      "rev1Ids": [
+        "K0939"
+      ],
+      "rev1Description": "Knowledge of packet-level analysis tools and techniques",
+      "confidence": 0.56,
+      "alternatives": [
+        {
+          "id": "K0924",
+          "description": "Knowledge of network analysis tools and techniques",
+          "confidence": 0.41
+        },
+        {
+          "id": "K1193",
+          "description": "Knowledge of packet analysis tools and techniques",
+          "confidence": 0.41
+        }
+      ]
+    },
+    "K0303": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of the use of sub-netting tools",
+      "rev1Ids": [
+        "K0805"
+      ],
+      "rev1Description": "Knowledge of command-line tools and techniques",
+      "confidence": 0.61,
+      "alternatives": [
+        {
+          "id": "K0837",
+          "description": "Knowledge of hardening tools and techniques",
+          "confidence": 0.61
+        },
+        {
+          "id": "K0859",
+          "description": "Knowledge of encryption tools and techniques",
+          "confidence": 0.61
+        }
+      ]
+    },
+    "K0308": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of cryptology",
+      "rev1Ids": [
+        "K0942"
+      ],
+      "rev1Description": "Knowledge of cryptology principles and practices",
+      "confidence": 0.9,
+      "alternatives": [
+        {
+          "id": "K0635",
+          "description": "Knowledge of decryption",
+          "confidence": 0.47
+        },
+        {
+          "id": "K0480",
+          "description": "Knowledge of malware",
+          "confidence": 0.47
+        }
+      ]
+    },
+    "K0318": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of operating system command-line tools",
+      "rev1Ids": [
+        "K0805"
+      ],
+      "rev1Description": "Knowledge of command-line tools and techniques",
+      "confidence": 0.58,
+      "alternatives": [
+        {
+          "id": "K0744",
+          "description": "Knowledge of operating system (OS) systems and software",
+          "confidence": 0.57
+        },
+        {
+          "id": "K0757",
+          "description": "Knowledge of system design tools and techniques",
+          "confidence": 0.57
+        }
+      ]
+    },
+    "K0322": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of embedded systems",
+      "rev1Ids": [
+        "K0948"
+      ],
+      "rev1Description": "Knowledge of embedded systems and software",
+      "confidence": 0.95,
+      "alternatives": [
+        {
+          "id": "K0707",
+          "description": "Knowledge of database systems and software",
+          "confidence": 0.61
+        },
+        {
+          "id": "K0751",
+          "description": "Knowledge of system threats",
+          "confidence": 0.61
+        }
+      ]
+    },
+    "K0324": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of Intrusion Detection System (IDS)/Intrusion Prevention System (IPS) tools and applications",
+      "rev1Ids": [
+        "K0950"
+      ],
+      "rev1Description": "Knowledge of Intrusion Detection System (IDS) tools and techniques",
+      "confidence": 0.65,
+      "alternatives": [
+        {
+          "id": "K0951",
+          "description": "Knowledge of Intrusion Prevention System (IPS) tools and techniques",
+          "confidence": 0.65
+        },
+        {
+          "id": "K0732",
+          "description": "Knowledge of intrusion detection tools and techniques",
+          "confidence": 0.44
+        }
+      ]
+    },
+    "K0332": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of network protocols such as TCP/IP, Dynamic Host Configuration, Domain Name System (DNS), and directory services",
+      "rev1Ids": [
+        "K0674"
+      ],
+      "rev1Description": "Knowledge of computer networking protocols",
+      "confidence": 0.9,
+      "overrideReason": "Network protocols map to computer networking protocols",
+      "alternatives": [
+        {
+          "id": "K0792",
+          "description": "Knowledge of network configurations",
+          "confidence": 0.23
+        },
+        {
+          "id": "K0848",
+          "description": "Knowledge of network systems management principles and practices",
+          "confidence": 0.22
+        }
+      ]
+    },
+    "K0339": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of how to use network analysis tools to identify vulnerabilities",
+      "rev1Ids": [
+        "K0924"
+      ],
+      "rev1Description": "Knowledge of network analysis tools and techniques",
+      "confidence": 0.65,
+      "alternatives": [
+        {
+          "id": "K0939",
+          "description": "Knowledge of packet-level analysis tools and techniques",
+          "confidence": 0.48
+        },
+        {
+          "id": "K1193",
+          "description": "Knowledge of packet analysis tools and techniques",
+          "confidence": 0.48
+        }
+      ]
+    },
+    "K0342": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of penetration testing principles, tools, and techniques",
+      "rev1Ids": [
+        "K0956"
+      ],
+      "rev1Description": "Knowledge of penetration testing tools and techniques",
+      "confidence": 0.83,
+      "alternatives": [
+        {
+          "id": "K0955",
+          "description": "Knowledge of penetration testing principles and practices",
+          "confidence": 0.65
+        },
+        {
+          "id": "K0772",
+          "description": "Knowledge of systems testing and evaluation tools and techniques",
+          "confidence": 0.63
+        }
+      ]
+    },
+    "K0344": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of an organization's threat environment",
+      "rev1Ids": [
+        "S0804"
+      ],
+      "rev1Description": "Skill in assessing an organization's threat environment",
+      "confidence": 0.49,
+      "alternatives": [
+        {
+          "id": "K1066",
+          "description": "Knowledge of threat behaviors",
+          "confidence": 0.48
+        },
+        {
+          "id": "K0682",
+          "description": "Knowledge of cybersecurity threats",
+          "confidence": 0.47
+        }
+      ]
+    },
+    "K0565": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of the common networking and routing protocols (e.g., TCP/IP), services (e.g., web, mail, DNS), and how they interact to provide network communications",
+      "rev1Ids": [
+        "K0674"
+      ],
+      "rev1Description": "Knowledge of computer networking protocols",
+      "confidence": 0.9,
+      "overrideReason": "Networking/routing protocols map to computer networking protocols",
+      "alternatives": [
+        {
+          "id": "K0718",
+          "description": "Knowledge of network communications principles and practices",
+          "confidence": 0.28
+        },
+        {
+          "id": "K1049",
+          "description": "Knowledge of routing protocols",
+          "confidence": 0.21
+        }
+      ]
+    },
+    "K0624": {
+      "type": "renamed",
+      "legacyDescription": "Knowledge of Application Security Risks (e.g., Open Web Application Security Project Top 10 list)",
+      "rev1Ids": [
+        "K1079"
+      ],
+      "rev1Description": "Knowledge of web application security risks",
+      "confidence": 0.56,
+      "alternatives": [
+        {
+          "id": "K0984",
+          "description": "Knowledge of web security principles and practices",
+          "confidence": 0.32
+        },
+        {
+          "id": "K0818",
+          "description": "Knowledge of new and emerging cybersecurity risks",
+          "confidence": 0.32
+        }
+      ]
+    },
+    "S0001": {
+      "type": "renamed",
+      "legacyDescription": "Skill in conducting vulnerability scans and recognizing vulnerabilities in security systems",
+      "rev1Ids": [
+        "S0544"
+      ],
+      "rev1Description": "Skill in recognizing vulnerabilities",
+      "confidence": 0.9,
+      "overrideReason": "Vulnerability scanning maps to recognizing vulnerabilities",
+      "alternatives": [
+        {
+          "id": "S0543",
+          "description": "Skill in scanning for vulnerabilities",
+          "confidence": 0.49
+        },
+        {
+          "id": "S0614",
+          "description": "Skill in categorizing types of vulnerabilities",
+          "confidence": 0.36
+        }
+      ]
+    },
+    "S0003": {
+      "type": "renamed",
+      "legacyDescription": "Skill of identifying, capturing, containing, and reporting malware",
+      "rev1Ids": [
+        "S0547"
+      ],
+      "rev1Description": "Skill in identifying malware",
+      "confidence": 0.5,
+      "alternatives": [
+        {
+          "id": "S0548",
+          "description": "Skill in capturing malware",
+          "confidence": 0.5
+        },
+        {
+          "id": "S0549",
+          "description": "Skill in containing malware",
+          "confidence": 0.5
+        }
+      ]
+    },
+    "S0007": {
+      "type": "renamed",
+      "legacyDescription": "Skill in applying host/network access controls (e.g., access control list)",
+      "rev1Ids": [
+        "S0552"
+      ],
+      "rev1Description": "Skill in applying host access controls",
+      "confidence": 0.75,
+      "alternatives": [
+        {
+          "id": "S0553",
+          "description": "Skill in applying network access controls",
+          "confidence": 0.75
+        },
+        {
+          "id": "S0667",
+          "description": "Skill in assessing security controls",
+          "confidence": 0.36
+        }
+      ]
+    },
+    "S0020": {
+      "type": "renamed",
+      "legacyDescription": "Skill in developing and deploying signatures",
+      "rev1Ids": [
+        "S0566"
+      ],
+      "rev1Description": "Skill in developing signatures",
+      "confidence": 0.75,
+      "alternatives": [
+        {
+          "id": "S0567",
+          "description": "Skill in deploying signatures",
+          "confidence": 0.75
+        },
+        {
+          "id": "S0627",
+          "description": "Skill in reading signatures",
+          "confidence": 0.48
+        }
+      ]
+    },
+    "S0025": {
+      "type": "renamed",
+      "legacyDescription": "Skill in detecting host and network based intrusions via intrusion detection technologies (e.g., Snort)",
+      "rev1Ids": [
+        "S0572"
+      ],
+      "rev1Description": "Skill in detecting host- and network-based intrusions",
+      "confidence": 0.9,
+      "overrideReason": "Detecting intrusions maps directly",
+      "alternatives": [
+        {
+          "id": "S0505",
+          "description": "Skill in performing intrusion data analysis",
+          "confidence": 0.26
+        },
+        {
+          "id": "S0642",
+          "description": "Skill in identifying evidence of past intrusions",
+          "confidence": 0.26
+        }
+      ]
+    },
+    "S0027": {
+      "type": "renamed",
+      "legacyDescription": "Skill in determining how a security system should work (including its resilience and dependability capabilities) and how changes in conditions, operations, or the environment will affect these outcomes",
+      "rev1Ids": [
+        "S0574"
+      ],
+      "rev1Description": "Skill in developing security system controls",
+      "confidence": 0.9,
+      "overrideReason": "Designing security system behavior maps to developing security system controls",
+      "alternatives": [
+        {
+          "id": "S0509",
+          "description": "Skill in evaluating security products",
+          "confidence": 0.13
+        },
+        {
+          "id": "S0578",
+          "description": "Skill in evaluating security designs",
+          "confidence": 0.13
+        }
+      ]
+    },
+    "S0036": {
+      "type": "renamed",
+      "legacyDescription": "Skill in evaluating the adequacy of security designs",
+      "rev1Ids": [
+        "S0578"
+      ],
+      "rev1Description": "Skill in evaluating security designs",
+      "confidence": 0.8,
+      "alternatives": [
+        {
+          "id": "S0509",
+          "description": "Skill in evaluating security products",
+          "confidence": 0.58
+        },
+        {
+          "id": "S0667",
+          "description": "Skill in assessing security controls",
+          "confidence": 0.38
+        }
+      ]
+    },
+    "S0044": {
+      "type": "renamed",
+      "legacyDescription": "Skill in mimicking threat behaviors",
+      "rev1Ids": [
+        "S0446"
+      ],
+      "rev1Description": "Skill in mimicking threat actors",
+      "confidence": 0.72,
+      "alternatives": [
+        {
+          "id": "S0588",
+          "description": "Skill in performing threat modeling",
+          "confidence": 0.47
+        },
+        {
+          "id": "S0890",
+          "description": "Skill in performing threat analysis",
+          "confidence": 0.47
+        }
+      ]
+    },
+    "S0047": {
+      "type": "renamed",
+      "legacyDescription": "Skill in preserving evidence integrity according to standard operating procedures or national standards",
+      "rev1Ids": [
+        "S0589"
+      ],
+      "rev1Description": "Skill in preserving digital evidence integrity",
+      "confidence": 0.39,
+      "alternatives": [
+        {
+          "id": "S0605",
+          "description": "Skill in storing digital evidence",
+          "confidence": 0.19
+        },
+        {
+          "id": "S0607",
+          "description": "Skill in collecting digital evidence",
+          "confidence": 0.19
+        }
+      ]
+    },
+    "S0051": {
+      "type": "renamed",
+      "legacyDescription": "Skill in the use of penetration testing tools and techniques",
+      "rev1Ids": [
+        "K0956"
+      ],
+      "rev1Description": "Knowledge of penetration testing tools and techniques",
+      "confidence": 0.54,
+      "alternatives": [
+        {
+          "id": "K0772",
+          "description": "Knowledge of systems testing and evaluation tools and techniques",
+          "confidence": 0.39
+        },
+        {
+          "id": "S0898",
+          "description": "Skill in testing hardware",
+          "confidence": 0.39
+        }
+      ]
+    },
+    "S0052": {
+      "type": "renamed",
+      "legacyDescription": "Skill in the use of social engineering techniques (e.g., phishing, baiting, tailgating, etc.)",
+      "rev1Ids": [
+        "S0591"
+      ],
+      "rev1Description": "Skill in performing social engineering",
+      "confidence": 0.42,
+      "alternatives": [
+        {
+          "id": "K1087",
+          "description": "Knowledge of social engineering tools and techniques",
+          "confidence": 0.29
+        },
+        {
+          "id": "S0643",
+          "description": "Skill in applying hardening techniques",
+          "confidence": 0.27
+        }
+      ]
+    },
+    "S0053": {
+      "type": "renamed",
+      "legacyDescription": "Skill in tuning sensors",
+      "rev1Ids": [
+        "S0592"
+      ],
+      "rev1Description": "Skill in tuning network sensors",
+      "confidence": 0.95,
+      "alternatives": [
+        {
+          "id": "S0543",
+          "description": "Skill in scanning for vulnerabilities",
+          "confidence": 0.31
+        },
+        {
+          "id": "S0544",
+          "description": "Skill in recognizing vulnerabilities",
+          "confidence": 0.31
+        }
+      ]
+    },
+    "S0054": {
+      "type": "renamed",
+      "legacyDescription": "Skill in using incident handling methodologies",
+      "rev1Ids": [
+        "S0593"
+      ],
+      "rev1Description": "Skill in handling incidents",
+      "confidence": 0.72,
+      "alternatives": [
+        {
+          "id": "S0863",
+          "description": "Skill in performing incident analysis",
+          "confidence": 0.47
+        },
+        {
+          "id": "S0805",
+          "description": "Skill in designing incident responses",
+          "confidence": 0.47
+        }
+      ]
+    },
+    "S0057": {
+      "type": "renamed",
+      "legacyDescription": "Skill in using protocol analyzers",
+      "rev1Ids": [
+        "S0572"
+      ],
+      "rev1Description": "Skill in detecting host- and network-based intrusions",
+      "confidence": 0.9,
+      "overrideReason": "Using protocol analyzers relates to detecting intrusions",
+      "alternatives": [
+        {
+          "id": "S0543",
+          "description": "Skill in scanning for vulnerabilities",
+          "confidence": 0.31
+        },
+        {
+          "id": "S0544",
+          "description": "Skill in recognizing vulnerabilities",
+          "confidence": 0.31
+        }
+      ]
+    },
+    "S0059": {
+      "type": "renamed",
+      "legacyDescription": "Skill in using Virtual Private Network (VPN) devices and encryption",
+      "rev1Ids": [
+        "K0781"
+      ],
+      "rev1Description": "Knowledge of virtual private network (VPN) systems and software",
+      "confidence": 0.38,
+      "alternatives": [
+        {
+          "id": "S0755",
+          "description": "Skill in reconstructing a network",
+          "confidence": 0.28
+        },
+        {
+          "id": "S0490",
+          "description": "Skill in recreating network topologies",
+          "confidence": 0.27
+        }
+      ]
+    },
+    "S0063": {
+      "type": "renamed",
+      "legacyDescription": "Skill in collecting data from a variety of cyber defense resources",
+      "rev1Ids": [
+        "S0600"
+      ],
+      "rev1Description": "Skill in collecting relevant data from a variety of sources",
+      "confidence": 0.55,
+      "alternatives": [
+        {
+          "id": "S0442",
+          "description": "Skill in collecting network data",
+          "confidence": 0.42
+        },
+        {
+          "id": "S0645",
+          "description": "Skill in troubleshooting cyber defense infrastructure anomalies",
+          "confidence": 0.4
+        }
+      ]
+    },
+    "S0077": {
+      "type": "direct",
+      "legacyDescription": "",
+      "rev1Ids": [
+        "S0077"
+      ],
+      "rev1Description": "Skill in securing network communications",
+      "confidence": 1
+    },
+    "S0078": {
+      "type": "renamed",
+      "legacyDescription": "Skill in recognizing and categorizing types of vulnerabilities and associated attacks",
+      "rev1Ids": [
+        "S0614"
+      ],
+      "rev1Description": "Skill in categorizing types of vulnerabilities",
+      "confidence": 0.57,
+      "alternatives": [
+        {
+          "id": "S0544",
+          "description": "Skill in recognizing vulnerabilities",
+          "confidence": 0.43
+        },
+        {
+          "id": "S0543",
+          "description": "Skill in scanning for vulnerabilities",
+          "confidence": 0.28
+        }
+      ]
+    },
+    "S0079": {
+      "type": "renamed",
+      "legacyDescription": "Skill in protecting a network against malware (e.g., NIPS, anti-malware, restrict/prevent external devices, spam filters)",
+      "rev1Ids": [
+        "S0615"
+      ],
+      "rev1Description": "Skill in protecting a network against malware",
+      "confidence": 0.38,
+      "alternatives": [
+        {
+          "id": "S0755",
+          "description": "Skill in reconstructing a network",
+          "confidence": 0.15
+        },
+        {
+          "id": "S0547",
+          "description": "Skill in identifying malware",
+          "confidence": 0.15
+        }
+      ]
+    },
+    "S0080": {
+      "type": "direct",
+      "legacyDescription": "",
+      "rev1Ids": [
+        "S0080"
+      ],
+      "rev1Description": "Skill in performing damage assessments",
+      "confidence": 1
+    },
+    "S0081": {
+      "type": "renamed",
+      "legacyDescription": "Skill in using network analysis tools to identify vulnerabilities",
+      "rev1Ids": [
+        "S0688"
+      ],
+      "rev1Description": "Skill in performing network data analysis",
+      "confidence": 0.48,
+      "alternatives": [
+        {
+          "id": "S0874",
+          "description": "Skill in performing network traffic analysis",
+          "confidence": 0.48
+        },
+        {
+          "id": "S0872",
+          "description": "Skill in performing network data flow analysis",
+          "confidence": 0.47
+        }
+      ]
+    },
+    "S0096": {
+      "type": "renamed",
+      "legacyDescription": "Skill in reading and interpreting signatures (e.g., snort)",
+      "rev1Ids": [
+        "S0627"
+      ],
+      "rev1Description": "Skill in reading signatures",
+      "confidence": 0.6,
+      "alternatives": [
+        {
+          "id": "S0566",
+          "description": "Skill in developing signatures",
+          "confidence": 0.39
+        },
+        {
+          "id": "S0567",
+          "description": "Skill in deploying signatures",
+          "confidence": 0.39
+        }
+      ]
+    },
+    "S0120": {
+      "type": "renamed",
+      "legacyDescription": "Skill in reviewing logs to identify evidence of past intrusions",
+      "rev1Ids": [
+        "S0642"
+      ],
+      "rev1Description": "Skill in identifying evidence of past intrusions",
+      "confidence": 0.56,
+      "alternatives": [
+        {
+          "id": "S0641",
+          "description": "Skill in reviewing logs",
+          "confidence": 0.43
+        },
+        {
+          "id": "S0605",
+          "description": "Skill in storing digital evidence",
+          "confidence": 0.27
+        }
+      ]
+    },
+    "S0121": {
+      "type": "renamed",
+      "legacyDescription": "Skill in system, network, and OS hardening techniques (e.g., remove unnecessary services, password policies, network segmentation, enable logging, least privilege, etc.)",
+      "rev1Ids": [
+        "S0643"
+      ],
+      "rev1Description": "Skill in applying hardening techniques",
+      "confidence": 0.9,
+      "overrideReason": "Direct concept match: hardening techniques",
+      "alternatives": [
+        {
+          "id": "K0849",
+          "description": "Knowledge of network systems management tools and techniques",
+          "confidence": 0.13
+        },
+        {
+          "id": "S0755",
+          "description": "Skill in reconstructing a network",
+          "confidence": 0.13
+        }
+      ]
+    },
+    "S0124": {
+      "type": "renamed",
+      "legacyDescription": "Skill in troubleshooting and diagnosing cyber defense infrastructure anomalies and work through resolution",
+      "rev1Ids": [
+        "S0645"
+      ],
+      "rev1Description": "Skill in troubleshooting cyber defense infrastructure anomalies",
+      "confidence": 0.67,
+      "alternatives": [
+        {
+          "id": "S0809",
+          "description": "Skill in utilizing cyber defense service provider information",
+          "confidence": 0.31
+        },
+        {
+          "id": "S0575",
+          "description": "Skill in developing network infrastructure contingency and recovery plans",
+          "confidence": 0.21
+        }
+      ]
+    },
+    "S0137": {
+      "type": "renamed",
+      "legacyDescription": "Skill in conducting application vulnerability assessments",
+      "rev1Ids": [
+        "S0544"
+      ],
+      "rev1Description": "Skill in recognizing vulnerabilities",
+      "confidence": 0.9,
+      "overrideReason": "Application vuln assessments map to recognizing vulnerabilities",
+      "alternatives": [
+        {
+          "id": "S0656",
+          "description": "Skill in assessing application vulnerabilities",
+          "confidence": 0.75
+        },
+        {
+          "id": "S0543",
+          "description": "Skill in scanning for vulnerabilities",
+          "confidence": 0.38
+        }
+      ]
+    },
+    "S0147": {
+      "type": "renamed",
+      "legacyDescription": "Skill in assessing security controls based on cybersecurity principles and tenets (e.g., CIS CSC, NIST SP 800-53, Cybersecurity Framework, etc.)",
+      "rev1Ids": [
+        "S0667"
+      ],
+      "rev1Description": "Skill in assessing security controls",
+      "confidence": 0.9,
+      "overrideReason": "Direct concept match: assessing security controls",
+      "alternatives": [
+        {
+          "id": "S0574",
+          "description": "Skill in developing security system controls",
+          "confidence": 0.3
+        },
+        {
+          "id": "S0673",
+          "description": "Skill in translating operational requirements into security controls",
+          "confidence": 0.3
+        }
+      ]
+    },
+    "S0156": {
+      "type": "direct",
+      "legacyDescription": "",
+      "rev1Ids": [
+        "S0156"
+      ],
+      "rev1Description": "Skill in performing packet-level analysis",
+      "confidence": 1
+    },
+    "S0167": {
+      "type": "renamed",
+      "legacyDescription": "Skill in recognizing vulnerabilities in security systems (e.g., vulnerability and compliance scanning)",
+      "rev1Ids": [
+        "S0544"
+      ],
+      "rev1Description": "Skill in recognizing vulnerabilities",
+      "confidence": 0.9,
+      "overrideReason": "Recognizing vulnerabilities maps directly",
+      "alternatives": [
+        {
+          "id": "S0543",
+          "description": "Skill in scanning for vulnerabilities",
+          "confidence": 0.5
+        },
+        {
+          "id": "S0614",
+          "description": "Skill in categorizing types of vulnerabilities",
+          "confidence": 0.36
+        }
+      ]
+    },
+    "S0169": {
+      "type": "renamed",
+      "legacyDescription": "Skill in conducting trend analysis",
+      "rev1Ids": [
+        "S0892"
+      ],
+      "rev1Description": "Skill in performing trend analysis",
+      "confidence": 0.72,
+      "alternatives": [
+        {
+          "id": "S0156",
+          "description": "Skill in performing packet-level analysis",
+          "confidence": 0.47
+        },
+        {
+          "id": "S0651",
+          "description": "Skill in performing malware analysis",
+          "confidence": 0.47
+        }
+      ]
+    },
+    "S0171": {
+      "type": "renamed",
+      "legacyDescription": "Skill in performing damage assessments",
+      "rev1Ids": [
+        "S0080"
+      ],
+      "rev1Description": "Skill in performing damage assessments",
+      "confidence": 1,
+      "alternatives": [
+        {
+          "id": "S0686",
+          "description": "Skill in performing risk assessments",
+          "confidence": 0.72
+        },
+        {
+          "id": "S0156",
+          "description": "Skill in performing packet-level analysis",
+          "confidence": 0.47
+        }
+      ]
+    },
+    "S0365": {
+      "type": "renamed",
+      "legacyDescription": "Skill in identifying gaps in technical delivery capabilities",
+      "rev1Ids": [
+        "S0719"
+      ],
+      "rev1Description": "Skill in identifying intelligence gaps",
+      "confidence": 0.49,
+      "alternatives": [
+        {
+          "id": "S0906",
+          "description": "Skill in identifying insider risk security gaps",
+          "confidence": 0.47
+        },
+        {
+          "id": "S0547",
+          "description": "Skill in identifying malware",
+          "confidence": 0.32
+        }
+      ]
+    },
+    "S0367": {
+      "type": "renamed",
+      "legacyDescription": "Skill in applying cybersecurity and privacy principles to organizational requirements (100-150 and target)",
+      "rev1Ids": [
+        "S0667"
+      ],
+      "rev1Description": "Skill in assessing security controls",
+      "confidence": 0.9,
+      "overrideReason": "Applying security principles maps to assessing security controls",
+      "alternatives": [
+        {
+          "id": "S0673",
+          "description": "Skill in translating operational requirements into security controls",
+          "confidence": 0.31
+        },
+        {
+          "id": "S0643",
+          "description": "Skill in applying hardening techniques",
+          "confidence": 0.21
+        }
+      ]
+    },
+    "S0370": {
+      "type": "renamed",
+      "legacyDescription": "Skill in using sub-netting tools",
+      "rev1Ids": [
+        "S0904"
+      ],
+      "rev1Description": "Skill in correlating data from multiple tools",
+      "confidence": 0.6,
+      "alternatives": [
+        {
+          "id": "S0543",
+          "description": "Skill in scanning for vulnerabilities",
+          "confidence": 0.31
+        },
+        {
+          "id": "S0544",
+          "description": "Skill in recognizing vulnerabilities",
+          "confidence": 0.31
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,952 @@
+{
+  "source": "Arkime UI workflows mapped to NICE PROTECTION and DEFENSE TKS items (Rev 1)",
+  "tool": "arkime",
+  "tasks": [
+    {
+      "id": "TASK-001",
+      "name": "View and filter network sessions",
+      "description": "Navigate to Sessions page, apply search filters (e.g., by protocol, IP, or time range) to identify specific network sessions for investigation.",
+      "page": "/sessions",
+      "steps": [
+        "Navigate to Sessions page",
+        "Locate the search/filter input",
+        "Enter a search expression (e.g., ip.src == 10.0.0.1)",
+        "Submit the search query",
+        "Read the filtered session results table",
+        "Identify column headers (Start Time, Stop Time, Src IP / Country, Src Port, Dst IP / Country, Dst Port, Packets, Databytes / Bytes, Arkime Node, Info)"
+      ],
+      "targetElement": "search input field",
+      "completionIndicator": "Session results table updates with filtered data",
+      "tks": [
+        "K0674",
+        "K0924",
+        "K0939",
+        "S0156",
+        "S0572",
+        "S0600"
+      ]
+    },
+    {
+      "id": "TASK-002",
+      "name": "Inspect individual session details",
+      "description": "Select a session from the Sessions list to expand its detail view, examining metadata, packet info, and associated fields.",
+      "page": "/sessions",
+      "steps": [
+        "Navigate to Sessions page",
+        "Identify a session row in the results table",
+        "Activate the session row to expand details",
+        "Read session metadata (timestamps, IPs, ports, protocols)",
+        "Navigate through detail tabs or sections",
+        "Identify and read packet-level fields"
+      ],
+      "targetElement": "session row in results table",
+      "completionIndicator": "Session detail panel expands showing metadata fields",
+      "tks": [
+        "K0674",
+        "K0924",
+        "K0939",
+        "S0156",
+        "S0572"
+      ]
+    },
+    {
+      "id": "TASK-003",
+      "name": "Analyze session packet content",
+      "description": "Open a session and view its packet payload/hex dump to analyze communication content for indicators of compromise.",
+      "page": "/sessions",
+      "steps": [
+        "Navigate to Sessions page",
+        "Select and expand a session",
+        "Locate the packet content or hex dump section",
+        "Read packet payload data",
+        "Identify patterns or anomalies in content"
+      ],
+      "targetElement": "packet content or hex dump view",
+      "completionIndicator": "Packet payload or hex dump is visible and readable",
+      "tks": [
+        "K0793",
+        "K0924",
+        "K0939",
+        "S0156",
+        "S0572"
+      ]
+    },
+    {
+      "id": "TASK-004",
+      "name": "Export session data",
+      "description": "Export session data from the Sessions page for offline analysis or evidence preservation. Per-session export uses expanded row links (Download PCAP, Source Raw, Destination Raw). Bulk export uses the Actions menu (Export PCAP, Export CSV, Export Intersection).",
+      "page": "/sessions",
+      "steps": [
+        "Navigate to Sessions page",
+        "Apply desired search filters",
+        "For single session: expand the session row and use Download PCAP, Source Raw, or Destination Raw links",
+        "For bulk export: open the Actions dropdown menu",
+        "Select export format (Export PCAP, Export CSV, or Export Intersection)",
+        "Confirm export initiation"
+      ],
+      "targetElement": "per-session export links (expanded row) and Actions dropdown menu",
+      "completionIndicator": "File download initiates or export confirmation appears",
+      "tks": [
+        "K0924",
+        "K0939",
+        "S0156",
+        "S0589",
+        "S0600"
+      ]
+    },
+    {
+      "id": "TASK-005",
+      "name": "Browse SPI View field distributions",
+      "description": "Navigate to SPI View to examine field value distributions (e.g., top source IPs, protocols, countries) for traffic analysis patterns.",
+      "page": "/spiview",
+      "steps": [
+        "Navigate to SPI View page",
+        "Identify available field categories",
+        "Select a field category to expand",
+        "Read the field value distribution list",
+        "Identify top values and counts",
+        "Compare distributions across fields"
+      ],
+      "targetElement": "field category expandable sections",
+      "completionIndicator": "Field distribution data is displayed with values and counts",
+      "tks": [
+        "K0815",
+        "K0816",
+        "K0924",
+        "K1176",
+        "S0600",
+        "S0892",
+        "S0904"
+      ]
+    },
+    {
+      "id": "TASK-006",
+      "name": "Filter SPI View by specific criteria",
+      "description": "Apply search expressions in SPI View to narrow field distributions to a specific subset of traffic for focused analysis.",
+      "page": "/spiview",
+      "steps": [
+        "Navigate to SPI View page",
+        "Locate the search input",
+        "Enter a search expression",
+        "Submit the query",
+        "Verify filtered distributions update",
+        "Read updated field value counts"
+      ],
+      "targetElement": "search input field on SPI View",
+      "completionIndicator": "Field distributions update to reflect filtered traffic subset",
+      "tks": [
+        "K0816",
+        "K0924",
+        "S0600",
+        "S0892"
+      ]
+    },
+    {
+      "id": "TASK-007",
+      "name": "View network connection graphs",
+      "description": "Navigate to Connections page to view network relationship visualizations showing communication between hosts.",
+      "page": "/connections",
+      "steps": [
+        "Navigate to Connections page",
+        "Wait for connection graph to render",
+        "Identify nodes (hosts) in the graph",
+        "Identify edges (connections) between hosts",
+        "Read node labels (IP addresses, hostnames)",
+        "Determine connection volume or frequency"
+      ],
+      "targetElement": "connection graph visualization (canvas/SVG)",
+      "completionIndicator": "Connection graph renders showing network relationships",
+      "tks": [
+        "K0674",
+        "K0689",
+        "K0915",
+        "K0924",
+        "K1176",
+        "S0600",
+        "S0904"
+      ]
+    },
+    {
+      "id": "TASK-008",
+      "name": "Filter connections by source or destination",
+      "description": "Apply filters on the Connections page to focus the graph on specific source or destination networks. Use the Src/Dst field type selectors to change graph axes and the search expression bar for criteria.",
+      "page": "/connections",
+      "steps": [
+        "Navigate to Connections page",
+        "Change the Src field type selector (e.g., Src IP, Src Port)",
+        "Change the Dst field type selector (e.g., Dst IP, Dst Port)",
+        "Enter search expression to filter by specific criteria",
+        "Adjust Min. Connections and Node/Link Weight controls",
+        "Verify graph updates to show filtered connections"
+      ],
+      "targetElement": "Src/Dst field type selectors, search input, and connection control dropdowns",
+      "completionIndicator": "Graph updates to display filtered connection subset",
+      "tks": [
+        "K0674",
+        "K0924",
+        "K1176",
+        "S0600",
+        "S0904"
+      ]
+    },
+    {
+      "id": "TASK-009",
+      "name": "Review captured PCAP files",
+      "description": "Navigate to Files page to review the list of ingested PCAP files, their names, sizes, timestamps, and lock status.",
+      "page": "/files",
+      "steps": [
+        "Navigate to Files page",
+        "Read the files table column headers (File #, Node, Name, Locked, First Date, File Size)",
+        "Identify file names and paths",
+        "Read file sizes",
+        "Check first packet date timestamps",
+        "Verify file lock status",
+        "Use the file search input to find specific files by name"
+      ],
+      "targetElement": "files listing table and file search input",
+      "completionIndicator": "Files table displays with file metadata columns populated",
+      "tks": [
+        "K0793",
+        "K0815",
+        "K0939",
+        "S0600"
+      ]
+    },
+    {
+      "id": "TASK-010",
+      "name": "Monitor system statistics",
+      "description": "Navigate to Stats page to monitor Arkime system health across 8 tabs: Capture Graphs, Capture Stats, ES Nodes, ES Indices, ES Tasks, ES Shards, ES Recovery, and ES Admin.",
+      "page": "/stats",
+      "steps": [
+        "Navigate to Stats page",
+        "On Capture Graphs tab: select graph type (Packets/Sec, Bytes/Sec, CPU, Memory, etc.) and review node performance graphs",
+        "Switch to Capture Stats tab: read per-node statistics (Sessions, Free Space, CPU, Memory, Packet Q, Disk Q, ES Q, Packet/s, Bytes/s, Packet Drops/s)",
+        "Switch to ES Nodes tab: check Elasticsearch cluster health and node status",
+        "Identify any error or warning indicators across tabs",
+        "Monitor queue and drop statistics for packet loss"
+      ],
+      "targetElement": "stats tab navigation and statistics display tables/graphs",
+      "completionIndicator": "System statistics are displayed with current values across capture and ES tabs",
+      "tks": [
+        "K0674",
+        "K0848",
+        "S0645"
+      ]
+    },
+    {
+      "id": "TASK-011",
+      "name": "Detect potential intrusion via session analysis",
+      "description": "Use Sessions page filters and packet inspection to identify potential intrusion indicators (unusual ports, suspicious payloads, known bad IPs).",
+      "page": "/sessions",
+      "steps": [
+        "Navigate to Sessions page",
+        "Filter for suspicious criteria (unusual ports, external IPs, specific protocols)",
+        "Review matching sessions",
+        "Expand session details for suspicious entries",
+        "Inspect packet payloads for known attack signatures",
+        "Cross-reference source IPs with known threat indicators"
+      ],
+      "targetElement": "search input and session detail panels",
+      "completionIndicator": "Suspicious sessions identified and details reviewed",
+      "tks": [
+        "K0684",
+        "K0688",
+        "K0732",
+        "K0783",
+        "K0789",
+        "K0831",
+        "K0844",
+        "K0924",
+        "S0572",
+        "S0614"
+      ]
+    },
+    {
+      "id": "TASK-012",
+      "name": "Perform traffic trend analysis",
+      "description": "Use SPI Graph timeline view and time-based filters to identify changes in traffic patterns over time, detecting anomalies or trends.",
+      "page": "/spigraph",
+      "steps": [
+        "Navigate to SPI Graph page",
+        "Select the field to analyze (e.g., Protocols, Src IP, Dst Port)",
+        "Set graph type to timeline/map for temporal visualization",
+        "Set time range for analysis period",
+        "Examine distribution changes over time",
+        "Compare current patterns to baseline for anomaly detection"
+      ],
+      "targetElement": "SPI Graph field selector, graph type selector, and timeline visualization",
+      "completionIndicator": "Traffic patterns over time are visible in timeline graph format for comparison",
+      "tks": [
+        "K0816",
+        "K0848",
+        "K0924",
+        "S0600",
+        "S0892",
+        "S0904"
+      ]
+    },
+    {
+      "id": "TASK-013",
+      "name": "Investigate network topology via connections",
+      "description": "Use the Connections page to map network topology, identifying key communication paths and potential lateral movement between hosts.",
+      "page": "/connections",
+      "steps": [
+        "Navigate to Connections page",
+        "Set appropriate time range",
+        "Identify high-degree nodes (frequently communicating hosts)",
+        "Trace communication paths between internal hosts",
+        "Identify unexpected external connections",
+        "Determine potential lateral movement patterns"
+      ],
+      "targetElement": "connection graph and node details",
+      "completionIndicator": "Network topology relationships are mapped from connection data",
+      "tks": [
+        "K0674",
+        "K0689",
+        "K0831",
+        "K0915",
+        "K0924",
+        "K1176",
+        "S0572",
+        "S0600"
+      ]
+    },
+    {
+      "id": "TASK-014",
+      "name": "Authenticate and establish session",
+      "description": "Authenticate to Arkime via HTTP Digest Authentication to establish an authorized session before performing analysis tasks. Arkime uses browser-native digest auth rather than a web form.",
+      "page": "/sessions",
+      "steps": [
+        "Navigate to Arkime URL",
+        "Respond to browser HTTP Digest Authentication dialog",
+        "Enter username credentials in the browser auth dialog",
+        "Enter password credentials in the browser auth dialog",
+        "Submit the authentication dialog",
+        "Verify successful authentication by confirming page content loads"
+      ],
+      "targetElement": "browser HTTP Digest Authentication dialog",
+      "completionIndicator": "Arkime main interface loads with session data visible after successful digest auth",
+      "tks": [
+        "K0685",
+        "K0742"
+      ]
+    },
+    {
+      "id": "TASK-015",
+      "name": "Configure session time range",
+      "description": "Adjust the global time range selector to focus analysis on a specific time window (e.g., during a suspected incident).",
+      "page": "/sessions",
+      "steps": [
+        "Locate the time range selector control",
+        "Open the time range picker",
+        "Set the start date/time",
+        "Set the end date/time",
+        "Apply the time range",
+        "Verify session list updates to reflect new time window"
+      ],
+      "targetElement": "time range selector",
+      "completionIndicator": "Session list updates to display only sessions within the specified time range",
+      "tks": [
+        "K0724",
+        "K0924",
+        "S0593",
+        "S0600"
+      ]
+    },
+    {
+      "id": "TASK-016",
+      "name": "Sort and paginate session results",
+      "description": "Sort session results by various columns (time, bytes, packets) and navigate through paginated results to find relevant sessions.",
+      "page": "/sessions",
+      "steps": [
+        "Navigate to Sessions page with active results",
+        "Locate column headers in results table",
+        "Activate a column header to sort",
+        "Verify sort order changes",
+        "Locate pagination controls",
+        "Navigate to next/previous page of results"
+      ],
+      "targetElement": "table column headers and pagination controls",
+      "completionIndicator": "Results reorder by selected column and pagination navigates correctly",
+      "tks": [
+        "K0924",
+        "S0600"
+      ]
+    },
+    {
+      "id": "TASK-017",
+      "name": "Collect evidence from multiple sessions",
+      "description": "Apply investigation-specific filters to narrow results to sessions of interest, then use the Actions menu bulk export to collect filtered session data as evidence.",
+      "page": "/sessions",
+      "steps": [
+        "Navigate to Sessions page",
+        "Apply investigation-specific search filters to narrow results",
+        "Verify filtered session results match investigation scope",
+        "Open the Actions dropdown menu",
+        "Select Export PCAP or Export CSV for bulk export of all filtered results",
+        "Confirm export covers the required evidence set"
+      ],
+      "targetElement": "search input and Actions dropdown menu (Export PCAP, Export CSV)",
+      "completionIndicator": "Filtered sessions exported as evidence via Actions menu bulk export",
+      "tks": [
+        "K0724",
+        "K0924",
+        "S0589",
+        "S0593",
+        "S0600",
+        "S0712"
+      ]
+    },
+    {
+      "id": "TASK-018",
+      "name": "Identify encrypted traffic patterns",
+      "description": "Use session filters and SPI View to identify encrypted traffic (TLS/SSL) and analyze certificate information or JA3 hashes.",
+      "page": "/sessions",
+      "steps": [
+        "Navigate to Sessions page",
+        "Filter for TLS/SSL traffic",
+        "Review certificate fields in session details",
+        "Identify JA3/JA3S fingerprints if available",
+        "Cross-reference with known malicious fingerprints",
+        "Switch to SPI View for certificate distribution analysis"
+      ],
+      "targetElement": "search input and certificate detail fields",
+      "completionIndicator": "Encrypted traffic sessions identified with certificate/fingerprint data visible",
+      "tks": [
+        "K0018",
+        "K0698",
+        "K0924",
+        "S0572",
+        "S0614"
+      ]
+    },
+    {
+      "id": "TASK-019",
+      "name": "Review DNS query patterns",
+      "description": "Filter sessions for DNS traffic and analyze query patterns to detect data exfiltration, DGA domains, or DNS tunneling.",
+      "page": "/sessions",
+      "steps": [
+        "Navigate to Sessions page",
+        "Filter for DNS protocol traffic (port 53 or dns-related fields)",
+        "Review DNS query and response details",
+        "Identify unusual domain patterns",
+        "Check for high-frequency queries to suspicious domains",
+        "Look for abnormally large DNS responses indicating tunneling"
+      ],
+      "targetElement": "search input and DNS-specific session fields",
+      "completionIndicator": "DNS sessions filtered and query/response data visible for analysis",
+      "tks": [
+        "K0674",
+        "K0924",
+        "S0572",
+        "S0614",
+        "S0627"
+      ]
+    },
+    {
+      "id": "TASK-020",
+      "name": "Compare traffic across multiple nodes",
+      "description": "Use the Stats page to compare capture statistics across multiple Arkime nodes to identify imbalanced traffic distribution or node issues.",
+      "page": "/stats",
+      "steps": [
+        "Navigate to Stats page",
+        "Locate the node-level statistics section",
+        "Read statistics for each capture node",
+        "Compare packet rates across nodes",
+        "Identify nodes with high drop rates",
+        "Check for any offline or degraded nodes"
+      ],
+      "targetElement": "node statistics table",
+      "completionIndicator": "Per-node statistics visible for comparison",
+      "tks": [
+        "K0674",
+        "K0848",
+        "S0645"
+      ]
+    },
+    {
+      "id": "TASK-021",
+      "name": "Analyze port and service distributions",
+      "description": "Use SPI View to examine port and protocol distributions, identifying standard and non-standard services running on the network to build a network service inventory.",
+      "page": "/spiview",
+      "steps": [
+        "Navigate to SPI View page",
+        "Locate the port/protocol field categories",
+        "Expand destination port distributions",
+        "Identify standard service ports (80, 443, 22, 53, etc.)",
+        "Identify non-standard or unexpected ports",
+        "Cross-reference port usage with protocol fields"
+      ],
+      "targetElement": "port and protocol field distribution sections",
+      "completionIndicator": "Port and protocol distributions visible with service identification data",
+      "tks": [
+        "K0674",
+        "K0744",
+        "K0924",
+        "S0600"
+      ]
+    },
+    {
+      "id": "TASK-022",
+      "name": "Investigate web application traffic for security indicators",
+      "description": "Filter sessions for HTTP/HTTPS traffic and analyze request patterns, response codes, and parameters to identify potential web application security issues.",
+      "page": "/sessions",
+      "steps": [
+        "Navigate to Sessions page",
+        "Filter for HTTP or HTTPS traffic",
+        "Examine HTTP request methods in session details",
+        "Check for unusual response status codes (4xx, 5xx patterns)",
+        "Look for suspicious query parameters or payloads",
+        "Identify potential injection or cross-site scripting indicators in URLs"
+      ],
+      "targetElement": "search input and HTTP session detail fields",
+      "completionIndicator": "HTTP sessions filtered with request and response details visible for security analysis",
+      "tks": [
+        "K0688",
+        "K0736",
+        "K0924",
+        "K1079",
+        "S0614"
+      ]
+    },
+    {
+      "id": "TASK-023",
+      "name": "Review authentication and access control patterns",
+      "description": "Analyze authentication-related traffic (SSH, RDP, LDAP, Kerberos) to verify access control patterns and identify unauthorized access attempts.",
+      "page": "/sessions",
+      "steps": [
+        "Navigate to Sessions page",
+        "Filter for authentication protocols (SSH, RDP, LDAP)",
+        "Review source and destination IPs for auth traffic",
+        "Identify failed authentication indicators",
+        "Check for brute-force patterns (high-frequency auth attempts)",
+        "Verify access patterns align with expected organizational controls"
+      ],
+      "targetElement": "search input and authentication protocol session fields",
+      "completionIndicator": "Authentication traffic filtered with access pattern data visible for review",
+      "tks": [
+        "K0680",
+        "K0685",
+        "K0716",
+        "K0742",
+        "K0924",
+        "S0667"
+      ]
+    },
+    {
+      "id": "TASK-024",
+      "name": "Assess capture infrastructure capabilities",
+      "description": "Use the Stats page to evaluate Arkime's capture and analysis capabilities, including packet processing rates, coverage completeness, and system health.",
+      "page": "/stats",
+      "steps": [
+        "Navigate to Stats page",
+        "Review capture node configurations and capabilities",
+        "Check packet processing rates and throughput",
+        "Verify capture coverage completeness across network segments",
+        "Identify any packet drops or processing bottlenecks",
+        "Evaluate query response performance"
+      ],
+      "targetElement": "infrastructure statistics tables and health indicators",
+      "completionIndicator": "Infrastructure capabilities displayed with processing rate and coverage data",
+      "tks": [
+        "K0691",
+        "K0848",
+        "K0924",
+        "S0574",
+        "S0645"
+      ]
+    },
+    {
+      "id": "TASK-025",
+      "name": "Detect anomalous protocol usage patterns",
+      "description": "Use SPI View to identify unusual or unauthorized protocol usage by comparing observed protocol distributions against expected baselines.",
+      "page": "/spiview",
+      "steps": [
+        "Navigate to SPI View page",
+        "Examine protocol distribution fields",
+        "Compare observed protocols against expected baseline",
+        "Identify unusual or deprecated protocols in use",
+        "Check for protocol tunneling indicators",
+        "Flag deviations from normal protocol patterns"
+      ],
+      "targetElement": "protocol and service field distributions",
+      "completionIndicator": "Protocol distributions visible with anomalous patterns identifiable through comparison",
+      "tks": [
+        "K0682",
+        "K0924",
+        "K0950",
+        "S0667",
+        "S0904"
+      ]
+    },
+    {
+      "id": "TASK-026",
+      "name": "Hunt for indicators of compromise in captured traffic",
+      "description": "Search captured network traffic for known indicators of compromise (IoCs) including suspicious domains, beaconing patterns, and command-and-control communication signatures.",
+      "page": "/sessions",
+      "steps": [
+        "Navigate to Sessions page",
+        "Search for known malicious IP addresses or domains",
+        "Filter for beaconing behavior (regular-interval connections)",
+        "Look for data exfiltration indicators (large outbound transfers)",
+        "Identify command-and-control communication patterns",
+        "Check for known malware traffic signatures"
+      ],
+      "targetElement": "search input with IoC-focused query expressions",
+      "completionIndicator": "Suspicious traffic patterns identified matching known indicator of compromise signatures",
+      "tks": [
+        "K0684",
+        "K0732",
+        "K0789",
+        "K0844",
+        "K0924",
+        "S0544",
+        "S0572"
+      ]
+    },
+    {
+      "id": "TASK-027",
+      "name": "Verify network security controls through traffic analysis",
+      "description": "Analyze network traffic to verify that security controls are functioning correctly, including encryption compliance, network segmentation, and firewall rule effectiveness.",
+      "page": "/sessions",
+      "steps": [
+        "Navigate to Sessions page",
+        "Filter for unencrypted traffic on sensitive ports",
+        "Verify encrypted traffic compliance for internal services",
+        "Check for traffic crossing network segment boundaries",
+        "Validate firewall rule effectiveness by examining blocked vs allowed traffic",
+        "Identify security control gaps in traffic patterns"
+      ],
+      "targetElement": "search input filtering for policy-violating traffic patterns",
+      "completionIndicator": "Security control compliance verified through traffic pattern analysis",
+      "tks": [
+        "K0680",
+        "K0736",
+        "K0924",
+        "S0544",
+        "S0667"
+      ]
+    },
+    {
+      "id": "TASK-028",
+      "name": "Visualize field distributions over time using SPI Graph",
+      "description": "Navigate to SPI Graph to view graphical distributions of selected fields (e.g., protocols, IPs, ports) over time using timeline, donut, table, or treemap views.",
+      "page": "/spigraph",
+      "steps": [
+        "Navigate to SPI Graph page",
+        "Select the field to graph via the SPI Graph field selector",
+        "Choose the graph type (timeline/map, donut, table, or treemap)",
+        "Set the time range for the analysis period",
+        "Set the maximum elements to display",
+        "Read the rendered visualization for distribution patterns"
+      ],
+      "targetElement": "SPI Graph field selector and graph type selector",
+      "completionIndicator": "Graph visualization renders showing field distribution data",
+      "tks": ["K0816", "K0924", "S0600", "S0892", "S0904"]
+    },
+    {
+      "id": "TASK-029",
+      "name": "Compare protocol distributions graphically for anomaly detection",
+      "description": "Use SPI Graph timeline view to compare protocol or service distributions across time windows, identifying anomalous spikes or deviations from baseline patterns.",
+      "page": "/spigraph",
+      "steps": [
+        "Navigate to SPI Graph page",
+        "Select Protocols as the graph field",
+        "Set graph type to timeline/map for temporal comparison",
+        "Set an appropriate time range",
+        "Identify protocol distribution trends over time",
+        "Flag anomalous spikes or drops compared to baseline"
+      ],
+      "targetElement": "SPI Graph field selector, graph type selector, and timeline visualization",
+      "completionIndicator": "Protocol distribution timeline is visible showing temporal patterns",
+      "tks": ["K0682", "K0816", "K0924", "K0950", "S0892", "S0904"]
+    },
+    {
+      "id": "TASK-030",
+      "name": "Create and execute a packet payload search job",
+      "description": "Use the Hunt page to create a packet search job that scans raw packet payloads for specific strings, patterns, or indicators of compromise.",
+      "page": "/hunt",
+      "steps": [
+        "Navigate to Hunt page",
+        "Click the Create a packet search job button",
+        "Enter search text or pattern for the payload search",
+        "Set the time range for the search scope",
+        "Configure search parameters (source/destination/both)",
+        "Submit the hunt job",
+        "Monitor job progress until completion",
+        "Review matched session count"
+      ],
+      "targetElement": "Create a packet search job button and job configuration form",
+      "completionIndicator": "Hunt job completes and displays matched session count",
+      "tks": ["K0684", "K0789", "K0924", "K0939", "S0547", "S0566", "S0572"]
+    },
+    {
+      "id": "TASK-031",
+      "name": "Review hunt job results for threat indicators",
+      "description": "Review completed hunt job results in the Hunt Job History table, examining matched sessions for indicators of compromise or malicious content in packet payloads.",
+      "page": "/hunt",
+      "steps": [
+        "Navigate to Hunt page",
+        "Locate the Hunt Job History table",
+        "Identify completed hunt jobs by status",
+        "Read the match count for each job",
+        "Click on a hunt job to view matched sessions",
+        "Analyze matched sessions for threat indicators"
+      ],
+      "targetElement": "Hunt Job History table and job result details",
+      "completionIndicator": "Hunt job results displayed with matched session data accessible for analysis",
+      "tks": ["K0684", "K0732", "K0844", "K0924", "S0572", "S0614"]
+    },
+    {
+      "id": "TASK-032",
+      "name": "Use connection baseline comparison for anomaly detection",
+      "description": "Configure the Connections page baseline comparison feature to overlay historical connection patterns against current data, identifying new or unexpected communication paths that may indicate compromise.",
+      "page": "/connections",
+      "steps": [
+        "Navigate to Connections page",
+        "Set the Baseline selector to an appropriate comparison range (e.g., 2x query range, 24 hours)",
+        "Set Node/Link Weight to Sessions or Bytes for volume comparison",
+        "Adjust Min. Connections to filter noise",
+        "Compare current connection graph against baseline overlay",
+        "Identify new connections not present in baseline"
+      ],
+      "targetElement": "Baseline selector, Node/Link Weight selector, and connection graph with baseline overlay",
+      "completionIndicator": "Connection graph displays with baseline comparison showing new vs established connections",
+      "tks": ["K0674", "K0689", "K0924", "K1176", "S0572", "S0904"]
+    },
+    {
+      "id": "TASK-033",
+      "name": "Review query history for audit trail",
+      "description": "Navigate to the History page to review past queries executed against Arkime, providing an audit trail of analyst activity including timestamps, user IDs, API endpoints called, and query expressions used.",
+      "page": "/history",
+      "steps": [
+        "Navigate to History page",
+        "Set the time range dropdown to an appropriate window (e.g., Last 24 hours, Last week)",
+        "Review the history table columns: Time, Time Range, User ID, Query Time, Method, API, Expression, View",
+        "Sort by Time column to view chronological query activity",
+        "Sort by User ID to group queries by analyst",
+        "Use the search textbox to search for specific queries by API endpoint or expression",
+        "Expand a row using the toggle button to view additional details",
+        "Click 'Open query' links to re-execute historical queries on their original pages"
+      ],
+      "targetElement": "history table with sortable columns (Time, Time Range, User ID, Query Time, Method, API, Expression, View) and search textbox",
+      "completionIndicator": "History table displays past queries with timestamps, user IDs, and API endpoints",
+      "tks": ["K0724", "S0593", "S0600"]
+    },
+    {
+      "id": "TASK-034",
+      "name": "Filter and search query history",
+      "description": "Use the History page search and filter controls to find specific past queries, enabling investigation of analyst activity during specific time windows or involving specific search expressions.",
+      "page": "/history",
+      "steps": [
+        "Navigate to History page",
+        "Use the search textbox ('Search for history in the table below') to filter by API endpoint or expression",
+        "Adjust the time range dropdown to narrow to the investigation window",
+        "Set custom start and end times using the date/time input fields",
+        "Toggle the 'ALL' checkbox in User ID column header to show all users' queries",
+        "Sort by Query Time column to identify slow or resource-intensive queries",
+        "Adjust pagination (10, 50, 100, 200, 500, 1000 per page) to view more results"
+      ],
+      "targetElement": "search textbox, time range dropdown, start/end time inputs, and ALL users checkbox",
+      "completionIndicator": "History table filters to show matching query records within the specified time window",
+      "tks": ["K0724", "K0924", "S0593", "S0600"]
+    },
+    {
+      "id": "TASK-035",
+      "name": "Configure user preferences and session defaults",
+      "description": "Navigate to the Settings page to configure personal preferences including timezone format, session detail format, default sort order, SPI Graph defaults, connection field defaults, and timeline data filters.",
+      "page": "/settings",
+      "steps": [
+        "Navigate to Settings page",
+        "On the General tab, configure Timezone Format (Local, Local + Timezone, or UTC)",
+        "Set Session Detail Format (Natural, ASCII, UTF-8, Hex)",
+        "Set Number of Packets and Show Packet Info preferences",
+        "Configure Sort Sessions By field and direction (ascending/descending)",
+        "Set Default SPI Graph field using the autocomplete textbox",
+        "Set Connections Src and Connections Dst default fields",
+        "Configure Timeline Data Filters (up to 4 metrics)",
+        "Optionally set tags to hide from sessions"
+      ],
+      "targetElement": "Settings tablist with General tab containing radio groups, combobox, and autocomplete textboxes",
+      "completionIndicator": "General settings saved with updated timezone, sort, and default field preferences",
+      "tks": ["K0848", "K0924", "S0600"]
+    },
+    {
+      "id": "TASK-036",
+      "name": "Manage custom column and field layouts",
+      "description": "Use the Settings page Column Layout, Info Field Layout, and SPI View Layout tabs to review and manage custom display configurations for session tables and SPI View fields.",
+      "page": "/settings",
+      "steps": [
+        "Navigate to Settings page",
+        "Switch to the Column Layout tab to review custom session table column layouts",
+        "Review the default column layout (Start Time, Stop Time, Src Port, Dst Port, Packets, Arkime Node)",
+        "Switch to the Info Field Layout tab to review custom info field layouts",
+        "Review the default info fields (Protocols, Tags, URI, Sender, Receiver, Subject, Filenames, Host, Alt Name, Channel)",
+        "Switch to the SPI View Layout tab to review SPI View field configurations",
+        "Review the default SPI View fields (Dst IP, Protocols, Src IP with counts)"
+      ],
+      "targetElement": "Column Layout, Info Field Layout, and SPI View Layout tabs with layout tables",
+      "completionIndicator": "Layout configurations displayed with default and custom layout details",
+      "tks": ["K0924", "K0939", "S0600"]
+    },
+    {
+      "id": "TASK-037",
+      "name": "Manage views and shortcuts for efficient querying",
+      "description": "Use the Settings page Views and Shortcuts tabs to create and manage saved search views and query shortcuts that streamline repetitive investigation workflows.",
+      "page": "/settings",
+      "steps": [
+        "Navigate to Settings page",
+        "Switch to the Views tab",
+        "Click 'New View' button to create a saved view with a base query expression",
+        "Use the search textbox to filter existing views",
+        "Toggle 'See ALL Views' checkbox to view shared views from other users",
+        "Switch to the Shortcuts tab",
+        "Click 'New Shortcut' button to create a reusable value list (e.g., $MY_IPS)",
+        "Review shortcut table columns: Name, Description, Value(s), Type, Creator",
+        "Toggle 'See ALL Shortcuts' checkbox to view shared shortcuts"
+      ],
+      "targetElement": "Views tab with New View button and Shortcuts tab with New Shortcut button, search textboxes, and ALL checkboxes",
+      "completionIndicator": "Views and shortcuts lists displayed with create/search/filter controls accessible",
+      "tks": ["K0924", "S0572", "S0600"]
+    },
+    {
+      "id": "TASK-038",
+      "name": "Configure periodic queries for automated monitoring",
+      "description": "Use the Settings page Periodic Queries tab to create automated queries that run on a schedule, enabling continuous monitoring of network traffic for specific patterns or indicators.",
+      "page": "/settings",
+      "steps": [
+        "Navigate to Settings page",
+        "Switch to the Periodic Queries tab",
+        "Click 'New Periodic Query' button to create an automated query",
+        "Define the search expression for the periodic query",
+        "Configure the action to take on matching sessions",
+        "Toggle 'See ALL Periodic Queries' checkbox to view all users' periodic queries",
+        "Review existing periodic queries and their execution status"
+      ],
+      "targetElement": "Periodic Queries tab with New Periodic Query button and See ALL checkbox",
+      "completionIndicator": "Periodic queries list displayed with creation and management controls",
+      "tks": ["K0684", "K0924", "S0572", "S0600"]
+    },
+    {
+      "id": "TASK-039",
+      "name": "Change user password",
+      "description": "Use the Settings page Password tab to change the current user's password, maintaining account security.",
+      "page": "/settings",
+      "steps": [
+        "Navigate to Settings page",
+        "Switch to the Password tab",
+        "Enter the current password in the 'Current Password' textbox",
+        "Enter the new password in the 'New Password' textbox",
+        "Confirm the new password in the confirmation textbox",
+        "Click the 'Change Password' button",
+        "Verify password change confirmation"
+      ],
+      "targetElement": "Password tab with Current Password, New Password, and confirmation textboxes and Change Password button",
+      "completionIndicator": "Password change confirmation displayed after successful update",
+      "tks": ["K0680", "K0685", "K0742"]
+    },
+    {
+      "id": "TASK-040",
+      "name": "Manage user accounts and roles",
+      "description": "Navigate to the Users page to view, create, and manage user accounts and roles, controlling who has access to Arkime and what permissions they have.",
+      "page": "/users",
+      "steps": [
+        "Navigate to Users page",
+        "Review the users/roles table columns: ID, Name, Enabled, Web Enabled, Header Auth Enabled, Roles, Last Used, Action",
+        "Use the search textbox to search for users by name, ID, or role",
+        "Sort by column headers (ID, Name, Enabled, Web Enabled, Header Auth Enabled, Last Used) to organize the user list",
+        "Click '+ User' button to create a new user account",
+        "Click '+ Role' button to create a new role",
+        "Review user Enabled and Web Enabled status to verify active accounts"
+      ],
+      "targetElement": "users/roles table with sortable columns and + User / + Role buttons",
+      "completionIndicator": "User accounts and roles table displayed with management controls accessible",
+      "tks": ["K0680", "K0685", "K0716", "K0742"]
+    },
+    {
+      "id": "TASK-041",
+      "name": "Audit user access and activity",
+      "description": "Use the Users page to review user account status and last activity timestamps, and cross-reference with the History page to audit individual user query activity for security oversight.",
+      "page": "/users",
+      "steps": [
+        "Navigate to Users page",
+        "Review the Last Used column to identify inactive or recently active accounts",
+        "Sort by Last Used to find accounts with no recent activity",
+        "Check Enabled and Web Enabled columns to verify account access status",
+        "Review Header Auth Enabled to verify authentication configuration",
+        "Use the export/download button to export user data",
+        "Cross-reference user IDs with History page to audit specific analyst activity"
+      ],
+      "targetElement": "users/roles table with Last Used column, Enabled/Web Enabled status columns, and export button",
+      "completionIndicator": "User access status and activity data visible for security audit review",
+      "tks": ["K0680", "K0716", "K0724", "K0742", "S0593"]
+    }
+  ],
+  "unmappableTks": {
+    "description": "TKS items from PD roles that cannot be assessed through Arkime's web UI accessibility audit. Each TKS appears in exactly one category. S0547 and S0566 were previously here but are now mapped to TASK-030 (Hunt page payload search). K0723 was recategorized from legal-regulatory-policy to non-network-domain in US-014 (vulnerability data sources are outside Arkime's network analysis scope, not a legal/regulatory issue).",
+    "categories": {
+      "legal-regulatory-policy": {
+        "description": "Legal, regulatory, or organizational policy knowledge that exists outside any tool UI. These TKS items require understanding of laws, compliance frameworks, organizational governance, and incident reporting procedures that cannot be observed or assessed through network traffic analysis interfaces.",
+        "tks": [
+          "K0675",
+          "K0676",
+          "K0677",
+          "K0709",
+          "K0747",
+          "K0756",
+          "K0892",
+          "K0917",
+          "K0918",
+          "K0919",
+          "K0934"
+        ]
+      },
+      "non-network-domain": {
+        "description": "Knowledge or skills in cybersecurity domains outside network traffic analysis, such as host-based forensics, malware reverse engineering, programming, operating system internals, and hardware. Arkime operates exclusively on captured network packets and cannot assess competencies in these non-network domains.",
+        "tks": [
+          "K0068",
+          "K0692",
+          "K0701",
+          "K0723",
+          "K0707",
+          "K0743",
+          "K0757",
+          "K0760",
+          "K0772",
+          "K0781",
+          "K0784",
+          "K0797",
+          "K0805",
+          "K0811",
+          "K0813",
+          "K0849",
+          "K0857",
+          "K0898",
+          "K0937",
+          "K0942",
+          "K0948",
+          "K0956",
+          "K1108",
+          "S0804"
+        ]
+      },
+      "requires-different-tools": {
+        "description": "Skills requiring active defensive tools, IDS/IPS configuration, SIEM correlation, vulnerability scanning, or penetration testing capabilities that Arkime does not provide. Arkime is a passive network traffic capture and analysis tool — it does not perform active scanning, signature-based detection, or automated response.",
+        "tks": [
+          "S0077",
+          "S0080",
+          "S0446",
+          "S0552",
+          "S0578",
+          "S0591",
+          "S0592",
+          "S0597",
+          "S0615",
+          "S0643",
+          "S0651",
+          "S0719"
+        ]
+      }
+    }
+  }
+}

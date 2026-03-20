@@ -1,0 +1,4890 @@
+{
+  "source": "NIST SP 800-181 Rev. 1 — Workforce Framework for Cybersecurity (NICE Framework) v2.1.0",
+  "category": "PROTECTION and DEFENSE (PD)",
+  "roles": [
+    {
+      "id": "PD-WRL-001",
+      "title": "Defensive Cybersecurity",
+      "description": "Responsible for analyzing data collected from various cybersecurity defense tools to mitigate risks.",
+      "tks": [
+        {
+          "id": "T0020",
+          "type": "task",
+          "description": "Develop content for cyber defense tools"
+        },
+        {
+          "id": "T0164",
+          "type": "task",
+          "description": "Perform cyber defense trend analysis and reporting"
+        },
+        {
+          "id": "T0292",
+          "type": "task",
+          "description": "Recommend computing environment vulnerability corrections"
+        },
+        {
+          "id": "T0299",
+          "type": "task",
+          "description": "Identify network mapping and OS fingerprinting activities"
+        },
+        {
+          "id": "T1084",
+          "type": "task",
+          "description": "Identify anomalous network activity"
+        },
+        {
+          "id": "T1085",
+          "type": "task",
+          "description": "Identify potential threats to network resources"
+        },
+        {
+          "id": "T1112",
+          "type": "task",
+          "description": "Validate network alerts"
+        },
+        {
+          "id": "T1119",
+          "type": "task",
+          "description": "Recommend vulnerability remediation strategies"
+        },
+        {
+          "id": "T1176",
+          "type": "task",
+          "description": "Determine if cybersecurity-enabled products reduce identified risk"
+        },
+        {
+          "id": "T1241",
+          "type": "task",
+          "description": "Document cybersecurity incidents"
+        },
+        {
+          "id": "T1242",
+          "type": "task",
+          "description": "Escalate incidents with ongoing and immediate impact"
+        },
+        {
+          "id": "T1254",
+          "type": "task",
+          "description": "Determine the effectiveness of an observed attack"
+        },
+        {
+          "id": "T1266",
+          "type": "task",
+          "description": "Recommend risk mitigation strategies"
+        },
+        {
+          "id": "T1278",
+          "type": "task",
+          "description": "Recommend system modifications"
+        },
+        {
+          "id": "T1290",
+          "type": "task",
+          "description": "Communicate daily network event and activity reports"
+        },
+        {
+          "id": "T1299",
+          "type": "task",
+          "description": "Determine causes of network alerts"
+        },
+        {
+          "id": "T1347",
+          "type": "task",
+          "description": "Detect cybersecurity attacks and intrusions"
+        },
+        {
+          "id": "T1348",
+          "type": "task",
+          "description": "Distinguish between benign and malicious attacks"
+        },
+        {
+          "id": "T1349",
+          "type": "task",
+          "description": "Communicate cybersecurity attack alerts"
+        },
+        {
+          "id": "T1350",
+          "type": "task",
+          "description": "Perform continuous monitoring of system activity"
+        },
+        {
+          "id": "T1351",
+          "type": "task",
+          "description": "Determine impact of malicious activity on systems"
+        },
+        {
+          "id": "T1384",
+          "type": "task",
+          "description": "Establish intrusion set procedures"
+        },
+        {
+          "id": "T1386",
+          "type": "task",
+          "description": "Analyze network traffic anomalies"
+        },
+        {
+          "id": "T1387",
+          "type": "task",
+          "description": "Validate intrusion detection system alerts"
+        },
+        {
+          "id": "T1388",
+          "type": "task",
+          "description": "Isolate malware"
+        },
+        {
+          "id": "T1389",
+          "type": "task",
+          "description": "Remove malware"
+        },
+        {
+          "id": "T1390",
+          "type": "task",
+          "description": "Identify network device applications and operating systems"
+        },
+        {
+          "id": "T1391",
+          "type": "task",
+          "description": "Reconstruct malicious attacks"
+        },
+        {
+          "id": "T1406",
+          "type": "task",
+          "description": "Construct cyber defense network tool signatures"
+        },
+        {
+          "id": "T1428",
+          "type": "task",
+          "description": "Notify designated managers of suspected incidents"
+        },
+        {
+          "id": "T1539",
+          "type": "task",
+          "description": "Analyze organizational cybersecurity posture trends"
+        },
+        {
+          "id": "T1540",
+          "type": "task",
+          "description": "Develop organizational cybersecurity posture trend reports"
+        },
+        {
+          "id": "T1541",
+          "type": "task",
+          "description": "Develop system security posture trend reports"
+        },
+        {
+          "id": "T1548",
+          "type": "task",
+          "description": "Determine adequacy of access controls"
+        },
+        {
+          "id": "T1582",
+          "type": "task",
+          "description": "Maintain currency of cyber defense threat conditions"
+        },
+        {
+          "id": "T1583",
+          "type": "task",
+          "description": "Determine effectiveness of system implementation and testing"
+        },
+        {
+          "id": "T1603",
+          "type": "task",
+          "description": "Recommend threat and vulnerability risk mitigation strategies"
+        },
+        {
+          "id": "T1615",
+          "type": "task",
+          "description": "Advise stakeholders on vulnerability compliance"
+        },
+        {
+          "id": "T1616",
+          "type": "task",
+          "description": "Resolve computer security incidents"
+        },
+        {
+          "id": "T1618",
+          "type": "task",
+          "description": "Advise stakeholders on disaster recovery and continuity plans"
+        },
+        {
+          "id": "K0018",
+          "type": "knowledge",
+          "description": "Knowledge of encryption algorithms"
+        },
+        {
+          "id": "K0068",
+          "type": "knowledge",
+          "description": "Knowledge of programming language structures and logic"
+        },
+        {
+          "id": "K0674",
+          "type": "knowledge",
+          "description": "Knowledge of computer networking protocols"
+        },
+        {
+          "id": "K0675",
+          "type": "knowledge",
+          "description": "Knowledge of risk management processes"
+        },
+        {
+          "id": "K0676",
+          "type": "knowledge",
+          "description": "Knowledge of cybersecurity laws and regulations"
+        },
+        {
+          "id": "K0677",
+          "type": "knowledge",
+          "description": "Knowledge of cybersecurity policies and procedures"
+        },
+        {
+          "id": "K0678",
+          "type": "knowledge",
+          "description": "Knowledge of privacy laws and regulations"
+        },
+        {
+          "id": "K0679",
+          "type": "knowledge",
+          "description": "Knowledge of privacy policies and procedures"
+        },
+        {
+          "id": "K0680",
+          "type": "knowledge",
+          "description": "Knowledge of cybersecurity principles and practices"
+        },
+        {
+          "id": "K0681",
+          "type": "knowledge",
+          "description": "Knowledge of privacy principles and practices"
+        },
+        {
+          "id": "K0682",
+          "type": "knowledge",
+          "description": "Knowledge of cybersecurity threats"
+        },
+        {
+          "id": "K0683",
+          "type": "knowledge",
+          "description": "Knowledge of cybersecurity vulnerabilities"
+        },
+        {
+          "id": "K0684",
+          "type": "knowledge",
+          "description": "Knowledge of cybersecurity threat characteristics"
+        },
+        {
+          "id": "K0685",
+          "type": "knowledge",
+          "description": "Knowledge of access control principles and practices"
+        },
+        {
+          "id": "K0686",
+          "type": "knowledge",
+          "description": "Knowledge of authentication and authorization tools and techniques"
+        },
+        {
+          "id": "K0689",
+          "type": "knowledge",
+          "description": "Knowledge of network infrastructure principles and practices"
+        },
+        {
+          "id": "K0691",
+          "type": "knowledge",
+          "description": "Knowledge of cyber defense tools and techniques"
+        },
+        {
+          "id": "K0692",
+          "type": "knowledge",
+          "description": "Knowledge of vulnerability assessment tools and techniques"
+        },
+        {
+          "id": "K0694",
+          "type": "knowledge",
+          "description": "Knowledge of computer algorithm capabilities and applications"
+        },
+        {
+          "id": "K0698",
+          "type": "knowledge",
+          "description": "Knowledge of cryptographic key management principles and practices"
+        },
+        {
+          "id": "K0707",
+          "type": "knowledge",
+          "description": "Knowledge of database systems and software"
+        },
+        {
+          "id": "K0710",
+          "type": "knowledge",
+          "description": "Knowledge of enterprise cybersecurity architecture principles and practices"
+        },
+        {
+          "id": "K0716",
+          "type": "knowledge",
+          "description": "Knowledge of host access control (HAC) systems and software"
+        },
+        {
+          "id": "K0717",
+          "type": "knowledge",
+          "description": "Knowledge of network access control (NAC) systems and software"
+        },
+        {
+          "id": "K0718",
+          "type": "knowledge",
+          "description": "Knowledge of network communications principles and practices"
+        },
+        {
+          "id": "K0723",
+          "type": "knowledge",
+          "description": "Knowledge of vulnerability data sources"
+        },
+        {
+          "id": "K0724",
+          "type": "knowledge",
+          "description": "Knowledge of incident response principles and practices"
+        },
+        {
+          "id": "K0725",
+          "type": "knowledge",
+          "description": "Knowledge of incident response tools and techniques"
+        },
+        {
+          "id": "K0726",
+          "type": "knowledge",
+          "description": "Knowledge of incident handling tools and techniques"
+        },
+        {
+          "id": "K0728",
+          "type": "knowledge",
+          "description": "Knowledge of Confidentiality, Integrity and Availability (CIA) principles and practices"
+        },
+        {
+          "id": "K0729",
+          "type": "knowledge",
+          "description": "Knowledge of non-repudiation principles and practices"
+        },
+        {
+          "id": "K0730",
+          "type": "knowledge",
+          "description": "Knowledge of cyber safety principles and practices"
+        },
+        {
+          "id": "K0731",
+          "type": "knowledge",
+          "description": "Knowledge of systems security engineering (SSE) principles and practices"
+        },
+        {
+          "id": "K0732",
+          "type": "knowledge",
+          "description": "Knowledge of intrusion detection tools and techniques"
+        },
+        {
+          "id": "K0736",
+          "type": "knowledge",
+          "description": "Knowledge of information technology (IT) security principles and practices"
+        },
+        {
+          "id": "K0742",
+          "type": "knowledge",
+          "description": "Knowledge of identity and access management (IAM) principles and practices"
+        },
+        {
+          "id": "K0743",
+          "type": "knowledge",
+          "description": "Knowledge of new and emerging technologies"
+        },
+        {
+          "id": "K0744",
+          "type": "knowledge",
+          "description": "Knowledge of operating system (OS) systems and software"
+        },
+        {
+          "id": "K0746",
+          "type": "knowledge",
+          "description": "Knowledge of policy-based access controls"
+        },
+        {
+          "id": "K0747",
+          "type": "knowledge",
+          "description": "Knowledge of Risk Adaptive (Adaptable) Access Controls (RAdAC)"
+        },
+        {
+          "id": "K0749",
+          "type": "knowledge",
+          "description": "Knowledge of process engineering principles and practices"
+        },
+        {
+          "id": "K0751",
+          "type": "knowledge",
+          "description": "Knowledge of system threats"
+        },
+        {
+          "id": "K0752",
+          "type": "knowledge",
+          "description": "Knowledge of system vulnerabilities"
+        },
+        {
+          "id": "K0756",
+          "type": "knowledge",
+          "description": "Knowledge of security management principles and practices"
+        },
+        {
+          "id": "K0757",
+          "type": "knowledge",
+          "description": "Knowledge of system design tools and techniques"
+        },
+        {
+          "id": "K0758",
+          "type": "knowledge",
+          "description": "Knowledge of server administration principles and practices"
+        },
+        {
+          "id": "K0759",
+          "type": "knowledge",
+          "description": "Knowledge of client and server architecture"
+        },
+        {
+          "id": "K0765",
+          "type": "knowledge",
+          "description": "Knowledge of software engineering principles and practices"
+        },
+        {
+          "id": "K0766",
+          "type": "knowledge",
+          "description": "Knowledge of data asset management principles and practices"
+        },
+        {
+          "id": "K0770",
+          "type": "knowledge",
+          "description": "Knowledge of system administration principles and practices"
+        },
+        {
+          "id": "K0772",
+          "type": "knowledge",
+          "description": "Knowledge of systems testing and evaluation tools and techniques"
+        },
+        {
+          "id": "K0773",
+          "type": "knowledge",
+          "description": "Knowledge of telecommunications principles and practices"
+        },
+        {
+          "id": "K0778",
+          "type": "knowledge",
+          "description": "Knowledge of enterprise information technology (IT) architecture principles and practices"
+        },
+        {
+          "id": "K0779",
+          "type": "knowledge",
+          "description": "Knowledge of systems engineering processes"
+        },
+        {
+          "id": "K0781",
+          "type": "knowledge",
+          "description": "Knowledge of virtual private network (VPN) systems and software"
+        },
+        {
+          "id": "K0783",
+          "type": "knowledge",
+          "description": "Knowledge of network attack characteristics"
+        },
+        {
+          "id": "K0784",
+          "type": "knowledge",
+          "description": "Knowledge of insider threat laws and regulations"
+        },
+        {
+          "id": "K0785",
+          "type": "knowledge",
+          "description": "Knowledge of insider threat tools and techniques"
+        },
+        {
+          "id": "K0788",
+          "type": "knowledge",
+          "description": "Knowledge of adversarial tactics principles and practices"
+        },
+        {
+          "id": "K0789",
+          "type": "knowledge",
+          "description": "Knowledge of adversarial tactics tools and techniques"
+        },
+        {
+          "id": "K0790",
+          "type": "knowledge",
+          "description": "Knowledge of adversarial tactics policies and procedures"
+        },
+        {
+          "id": "K0791",
+          "type": "knowledge",
+          "description": "Knowledge of defense-in-depth principles and practices"
+        },
+        {
+          "id": "K0792",
+          "type": "knowledge",
+          "description": "Knowledge of network configurations"
+        },
+        {
+          "id": "K0793",
+          "type": "knowledge",
+          "description": "Knowledge of file extensions"
+        },
+        {
+          "id": "K0805",
+          "type": "knowledge",
+          "description": "Knowledge of command-line tools and techniques"
+        },
+        {
+          "id": "K0812",
+          "type": "knowledge",
+          "description": "Knowledge of digital communication systems and software"
+        },
+        {
+          "id": "K0813",
+          "type": "knowledge",
+          "description": "Knowledge of interpreted and compiled programming language characteristics"
+        },
+        {
+          "id": "K0815",
+          "type": "knowledge",
+          "description": "Knowledge of intelligence collection management processes"
+        },
+        {
+          "id": "K0816",
+          "type": "knowledge",
+          "description": "Knowledge of front-end intelligence collection systems and software"
+        },
+        {
+          "id": "K0829",
+          "type": "knowledge",
+          "description": "Knowledge of account creation policies and procedures"
+        },
+        {
+          "id": "K0830",
+          "type": "knowledge",
+          "description": "Knowledge of password policies and procedures"
+        },
+        {
+          "id": "K0831",
+          "type": "knowledge",
+          "description": "Knowledge of network attack vectors"
+        },
+        {
+          "id": "K0832",
+          "type": "knowledge",
+          "description": "Knowledge of cyberattack characteristics"
+        },
+        {
+          "id": "K0833",
+          "type": "knowledge",
+          "description": "Knowledge of cyberattack actor characteristics"
+        },
+        {
+          "id": "K0837",
+          "type": "knowledge",
+          "description": "Knowledge of hardening tools and techniques"
+        },
+        {
+          "id": "K0840",
+          "type": "knowledge",
+          "description": "Knowledge of hardware reverse engineering tools and techniques"
+        },
+        {
+          "id": "K0842",
+          "type": "knowledge",
+          "description": "Knowledge of software reverse engineering tools and techniques"
+        },
+        {
+          "id": "K0844",
+          "type": "knowledge",
+          "description": "Knowledge of cyber attack stages"
+        },
+        {
+          "id": "K0845",
+          "type": "knowledge",
+          "description": "Knowledge of cyber intrusion activity phases"
+        },
+        {
+          "id": "K0848",
+          "type": "knowledge",
+          "description": "Knowledge of network systems management principles and practices"
+        },
+        {
+          "id": "K0849",
+          "type": "knowledge",
+          "description": "Knowledge of network systems management tools and techniques"
+        },
+        {
+          "id": "K0851",
+          "type": "knowledge",
+          "description": "Knowledge of reverse engineering principles and practices"
+        },
+        {
+          "id": "K0859",
+          "type": "knowledge",
+          "description": "Knowledge of encryption tools and techniques"
+        },
+        {
+          "id": "K0860",
+          "type": "knowledge",
+          "description": "Knowledge of malware signature principles and practices"
+        },
+        {
+          "id": "K0861",
+          "type": "knowledge",
+          "description": "Knowledge of network port capabilities and applications"
+        },
+        {
+          "id": "K0870",
+          "type": "knowledge",
+          "description": "Knowledge of enterprise architecture (EA) reference models and frameworks"
+        },
+        {
+          "id": "K0871",
+          "type": "knowledge",
+          "description": "Knowledge of enterprise architecture (EA) principles and practices"
+        },
+        {
+          "id": "K0877",
+          "type": "knowledge",
+          "description": "Knowledge of application firewall principles and practices"
+        },
+        {
+          "id": "K0878",
+          "type": "knowledge",
+          "description": "Knowledge of network firewall principles and practices"
+        },
+        {
+          "id": "K0879",
+          "type": "knowledge",
+          "description": "Knowledge of industry cybersecurity models and frameworks"
+        },
+        {
+          "id": "K0880",
+          "type": "knowledge",
+          "description": "Knowledge of access control models and frameworks"
+        },
+        {
+          "id": "K0891",
+          "type": "knowledge",
+          "description": "Knowledge of the Open Systems Interconnect (OSI) reference model"
+        },
+        {
+          "id": "K0892",
+          "type": "knowledge",
+          "description": "Knowledge of cyber defense laws and regulations"
+        },
+        {
+          "id": "K0915",
+          "type": "knowledge",
+          "description": "Knowledge of network architecture principles and practices"
+        },
+        {
+          "id": "K0917",
+          "type": "knowledge",
+          "description": "Knowledge of Personally Identifiable Information (PII) data security standards and best practices"
+        },
+        {
+          "id": "K0918",
+          "type": "knowledge",
+          "description": "Knowledge of Payment Card Industry (PCI) data security standards and best practices"
+        },
+        {
+          "id": "K0919",
+          "type": "knowledge",
+          "description": "Knowledge of Personal Health Information (PHI) data security standards and best practices"
+        },
+        {
+          "id": "K0924",
+          "type": "knowledge",
+          "description": "Knowledge of network analysis tools and techniques"
+        },
+        {
+          "id": "K0928",
+          "type": "knowledge",
+          "description": "Knowledge of systems engineering principles and practices"
+        },
+        {
+          "id": "K0937",
+          "type": "knowledge",
+          "description": "Knowledge of countermeasure design principles and practices"
+        },
+        {
+          "id": "K0938",
+          "type": "knowledge",
+          "description": "Knowledge of network mapping principles and practices"
+        },
+        {
+          "id": "K0939",
+          "type": "knowledge",
+          "description": "Knowledge of packet-level analysis tools and techniques"
+        },
+        {
+          "id": "K0940",
+          "type": "knowledge",
+          "description": "Knowledge of subnet tools and techniques"
+        },
+        {
+          "id": "K0942",
+          "type": "knowledge",
+          "description": "Knowledge of cryptology principles and practices"
+        },
+        {
+          "id": "K0947",
+          "type": "knowledge",
+          "description": "Knowledge of computer engineering principles and practices"
+        },
+        {
+          "id": "K0948",
+          "type": "knowledge",
+          "description": "Knowledge of embedded systems and software"
+        },
+        {
+          "id": "K0950",
+          "type": "knowledge",
+          "description": "Knowledge of Intrusion Detection System (IDS) tools and techniques"
+        },
+        {
+          "id": "K0951",
+          "type": "knowledge",
+          "description": "Knowledge of Intrusion Prevention System (IPS) tools and techniques"
+        },
+        {
+          "id": "K0955",
+          "type": "knowledge",
+          "description": "Knowledge of penetration testing principles and practices"
+        },
+        {
+          "id": "K0956",
+          "type": "knowledge",
+          "description": "Knowledge of penetration testing tools and techniques"
+        },
+        {
+          "id": "K0962",
+          "type": "knowledge",
+          "description": "Knowledge of targeting laws and regulations"
+        },
+        {
+          "id": "K0963",
+          "type": "knowledge",
+          "description": "Knowledge of exploitation laws and regulations"
+        },
+        {
+          "id": "K0969",
+          "type": "knowledge",
+          "description": "Knowledge of cyber-attack tools and techniques"
+        },
+        {
+          "id": "K0983",
+          "type": "knowledge",
+          "description": "Knowledge of computer networking principles and practices"
+        },
+        {
+          "id": "K1014",
+          "type": "knowledge",
+          "description": "Knowledge of network security principles and practices"
+        },
+        {
+          "id": "K1079",
+          "type": "knowledge",
+          "description": "Knowledge of web application security risks"
+        },
+        {
+          "id": "K1089",
+          "type": "knowledge",
+          "description": "Knowledge of protocol analyzer tools and techniques"
+        },
+        {
+          "id": "K1108",
+          "type": "knowledge",
+          "description": "Knowledge of traceroute tools and techniques"
+        },
+        {
+          "id": "K1131",
+          "type": "knowledge",
+          "description": "Knowledge of cyber defense monitoring tools"
+        },
+        {
+          "id": "K1132",
+          "type": "knowledge",
+          "description": "Knowledge of cyber defense system analysis tools"
+        },
+        {
+          "id": "K1144",
+          "type": "knowledge",
+          "description": "Knowledge of data correlation tools and techniques"
+        },
+        {
+          "id": "K1168",
+          "type": "knowledge",
+          "description": "Knowledge of intrusion set tools and techniques"
+        },
+        {
+          "id": "K1176",
+          "type": "knowledge",
+          "description": "Knowledge of network topologies"
+        },
+        {
+          "id": "K1181",
+          "type": "knowledge",
+          "description": "Knowledge of organizational cybersecurity incident response plans"
+        },
+        {
+          "id": "K1193",
+          "type": "knowledge",
+          "description": "Knowledge of packet analysis tools and techniques"
+        },
+        {
+          "id": "S0156",
+          "type": "skill",
+          "description": "Skill in performing packet-level analysis"
+        },
+        {
+          "id": "S0483",
+          "type": "skill",
+          "description": "Skill in identifying software communications vulnerabilities"
+        },
+        {
+          "id": "S0490",
+          "type": "skill",
+          "description": "Skill in recreating network topologies"
+        },
+        {
+          "id": "S0509",
+          "type": "skill",
+          "description": "Skill in evaluating security products"
+        },
+        {
+          "id": "S0543",
+          "type": "skill",
+          "description": "Skill in scanning for vulnerabilities"
+        },
+        {
+          "id": "S0544",
+          "type": "skill",
+          "description": "Skill in recognizing vulnerabilities"
+        },
+        {
+          "id": "S0566",
+          "type": "skill",
+          "description": "Skill in developing signatures"
+        },
+        {
+          "id": "S0567",
+          "type": "skill",
+          "description": "Skill in deploying signatures"
+        },
+        {
+          "id": "S0572",
+          "type": "skill",
+          "description": "Skill in detecting host- and network-based intrusions"
+        },
+        {
+          "id": "S0574",
+          "type": "skill",
+          "description": "Skill in developing security system controls"
+        },
+        {
+          "id": "S0578",
+          "type": "skill",
+          "description": "Skill in evaluating security designs"
+        },
+        {
+          "id": "S0593",
+          "type": "skill",
+          "description": "Skill in handling incidents"
+        },
+        {
+          "id": "S0600",
+          "type": "skill",
+          "description": "Skill in collecting relevant data from a variety of sources"
+        },
+        {
+          "id": "S0614",
+          "type": "skill",
+          "description": "Skill in categorizing types of vulnerabilities"
+        },
+        {
+          "id": "S0627",
+          "type": "skill",
+          "description": "Skill in reading signatures"
+        },
+        {
+          "id": "S0651",
+          "type": "skill",
+          "description": "Skill in performing malware analysis"
+        },
+        {
+          "id": "S0667",
+          "type": "skill",
+          "description": "Skill in assessing security controls"
+        },
+        {
+          "id": "S0688",
+          "type": "skill",
+          "description": "Skill in performing network data analysis"
+        },
+        {
+          "id": "S0712",
+          "type": "skill",
+          "description": "Skill in evaluating data source quality"
+        },
+        {
+          "id": "S0722",
+          "type": "skill",
+          "description": "Skill in interpreting traceroute results"
+        },
+        {
+          "id": "S0755",
+          "type": "skill",
+          "description": "Skill in reconstructing a network"
+        },
+        {
+          "id": "S0809",
+          "type": "skill",
+          "description": "Skill in utilizing cyber defense service provider information"
+        },
+        {
+          "id": "S0838",
+          "type": "skill",
+          "description": "Skill in identifying anomalous activities"
+        },
+        {
+          "id": "S0839",
+          "type": "skill",
+          "description": "Skill in identifying exploited system weaknesses"
+        },
+        {
+          "id": "S0840",
+          "type": "skill",
+          "description": "Skill in identifying misuse activities"
+        },
+        {
+          "id": "S0846",
+          "type": "skill",
+          "description": "Skill in monitoring system activity"
+        },
+        {
+          "id": "S0854",
+          "type": "skill",
+          "description": "Skill in performing data analysis"
+        },
+        {
+          "id": "S0857",
+          "type": "skill",
+          "description": "Skill in performing dynamic analysis"
+        },
+        {
+          "id": "S0859",
+          "type": "skill",
+          "description": "Skill in performing event correlation"
+        },
+        {
+          "id": "S0863",
+          "type": "skill",
+          "description": "Skill in performing incident analysis"
+        },
+        {
+          "id": "S0866",
+          "type": "skill",
+          "description": "Skill in performing log file analysis"
+        },
+        {
+          "id": "S0867",
+          "type": "skill",
+          "description": "Skill in performing malicious activity analysis"
+        },
+        {
+          "id": "S0869",
+          "type": "skill",
+          "description": "Skill in performing metadata analysis"
+        },
+        {
+          "id": "S0872",
+          "type": "skill",
+          "description": "Skill in performing network data flow analysis"
+        },
+        {
+          "id": "S0874",
+          "type": "skill",
+          "description": "Skill in performing network traffic analysis"
+        },
+        {
+          "id": "S0875",
+          "type": "skill",
+          "description": "Skill in performing network traffic packet analysis"
+        },
+        {
+          "id": "S0885",
+          "type": "skill",
+          "description": "Skill in performing system activity analysis"
+        },
+        {
+          "id": "S0892",
+          "type": "skill",
+          "description": "Skill in performing trend analysis"
+        }
+      ]
+    },
+    {
+      "id": "PD-WRL-002",
+      "title": "Digital Forensics",
+      "description": "Responsible for analyzing digital evidence from computer security incidents to derive useful information in support of system and network vulnerability mitigation.",
+      "tks": [
+        {
+          "id": "T0167",
+          "type": "task",
+          "description": "Perform file signature analysis"
+        },
+        {
+          "id": "T0168",
+          "type": "task",
+          "description": "Perform data comparison against established database"
+        },
+        {
+          "id": "T0172",
+          "type": "task",
+          "description": "Perform real-time forensic analysis"
+        },
+        {
+          "id": "T0173",
+          "type": "task",
+          "description": "Perform timeline analysis"
+        },
+        {
+          "id": "T0179",
+          "type": "task",
+          "description": "Perform static media analysis"
+        },
+        {
+          "id": "T0182",
+          "type": "task",
+          "description": "Perform tier 1, 2, and 3 malware analysis"
+        },
+        {
+          "id": "T0397",
+          "type": "task",
+          "description": "Perform Windows registry analysis"
+        },
+        {
+          "id": "T1051",
+          "type": "task",
+          "description": "Set up a forensic workstation"
+        },
+        {
+          "id": "T1084",
+          "type": "task",
+          "description": "Identify anomalous network activity"
+        },
+        {
+          "id": "T1090",
+          "type": "task",
+          "description": "Determine best methods for identifying network intrusion perpetrators"
+        },
+        {
+          "id": "T1102",
+          "type": "task",
+          "description": "Identify intrusions"
+        },
+        {
+          "id": "T1103",
+          "type": "task",
+          "description": "Analyze intrusions"
+        },
+        {
+          "id": "T1104",
+          "type": "task",
+          "description": "Document what is known about intrusions"
+        },
+        {
+          "id": "T1118",
+          "type": "task",
+          "description": "Identify vulnerabilities"
+        },
+        {
+          "id": "T1119",
+          "type": "task",
+          "description": "Recommend vulnerability remediation strategies"
+        },
+        {
+          "id": "T1120",
+          "type": "task",
+          "description": "Create forensically sound duplicates of evidence"
+        },
+        {
+          "id": "T1121",
+          "type": "task",
+          "description": "Decrypt seized data"
+        },
+        {
+          "id": "T1159",
+          "type": "task",
+          "description": "Create technical summary of findings reports"
+        },
+        {
+          "id": "T1175",
+          "type": "task",
+          "description": "Determine if digital media chain of custody meets evidence requirements"
+        },
+        {
+          "id": "T1191",
+          "type": "task",
+          "description": "Determine relevance of recovered data"
+        },
+        {
+          "id": "T1199",
+          "type": "task",
+          "description": "Identify digital evidence for analysis"
+        },
+        {
+          "id": "T1253",
+          "type": "task",
+          "description": "Perform dynamic analysis on drives"
+        },
+        {
+          "id": "T1260",
+          "type": "task",
+          "description": "Perform real-time cyber defense incident handling"
+        },
+        {
+          "id": "T1282",
+          "type": "task",
+          "description": "Prepare digital media for imaging"
+        },
+        {
+          "id": "T1301",
+          "type": "task",
+          "description": "Report forensic artifacts indicative of particular OS"
+        },
+        {
+          "id": "T1322",
+          "type": "task",
+          "description": "Capture network traffic associated with malicious activities"
+        },
+        {
+          "id": "T1323",
+          "type": "task",
+          "description": "Analyze network traffic associated with malicious activities"
+        },
+        {
+          "id": "T1324",
+          "type": "task",
+          "description": "Process digital evidence"
+        },
+        {
+          "id": "T1325",
+          "type": "task",
+          "description": "Document digital evidence"
+        },
+        {
+          "id": "T1370",
+          "type": "task",
+          "description": "Collect intrusion artifacts"
+        },
+        {
+          "id": "T1371",
+          "type": "task",
+          "description": "Mitigate potential cyber defense incidents"
+        },
+        {
+          "id": "T1372",
+          "type": "task",
+          "description": "Advise law enforcement personnel as technical expert"
+        },
+        {
+          "id": "T1381",
+          "type": "task",
+          "description": "Scan digital media for viruses"
+        },
+        {
+          "id": "T1382",
+          "type": "task",
+          "description": "Mount a drive image"
+        },
+        {
+          "id": "T1383",
+          "type": "task",
+          "description": "Utilize deployable forensics toolkit"
+        },
+        {
+          "id": "T1387",
+          "type": "task",
+          "description": "Validate intrusion detection system alerts"
+        },
+        {
+          "id": "T1407",
+          "type": "task",
+          "description": "Correlate threat assessment data"
+        },
+        {
+          "id": "T1486",
+          "type": "task",
+          "description": "Process forensic images"
+        },
+        {
+          "id": "T1487",
+          "type": "task",
+          "description": "Perform file and registry monitoring on running systems"
+        },
+        {
+          "id": "T1488",
+          "type": "task",
+          "description": "Enter digital media information into tracking databases"
+        },
+        {
+          "id": "T1489",
+          "type": "task",
+          "description": "Correlate incident data"
+        },
+        {
+          "id": "T1490",
+          "type": "task",
+          "description": "Prepare cyber defense toolkits"
+        },
+        {
+          "id": "T1510",
+          "type": "task",
+          "description": "Preserve digital evidence"
+        },
+        {
+          "id": "T1607",
+          "type": "task",
+          "description": "Recover information from forensic data sources"
+        },
+        {
+          "id": "T1617",
+          "type": "task",
+          "description": "Prepare cyber defense reports"
+        },
+        {
+          "id": "K0018",
+          "type": "knowledge",
+          "description": "Knowledge of encryption algorithms"
+        },
+        {
+          "id": "K0635",
+          "type": "knowledge",
+          "description": "Knowledge of decryption"
+        },
+        {
+          "id": "K0636",
+          "type": "knowledge",
+          "description": "Knowledge of decryption tools and techniques"
+        },
+        {
+          "id": "K0637",
+          "type": "knowledge",
+          "description": "Knowledge of data repositories"
+        },
+        {
+          "id": "K0674",
+          "type": "knowledge",
+          "description": "Knowledge of computer networking protocols"
+        },
+        {
+          "id": "K0675",
+          "type": "knowledge",
+          "description": "Knowledge of risk management processes"
+        },
+        {
+          "id": "K0676",
+          "type": "knowledge",
+          "description": "Knowledge of cybersecurity laws and regulations"
+        },
+        {
+          "id": "K0677",
+          "type": "knowledge",
+          "description": "Knowledge of cybersecurity policies and procedures"
+        },
+        {
+          "id": "K0678",
+          "type": "knowledge",
+          "description": "Knowledge of privacy laws and regulations"
+        },
+        {
+          "id": "K0679",
+          "type": "knowledge",
+          "description": "Knowledge of privacy policies and procedures"
+        },
+        {
+          "id": "K0680",
+          "type": "knowledge",
+          "description": "Knowledge of cybersecurity principles and practices"
+        },
+        {
+          "id": "K0681",
+          "type": "knowledge",
+          "description": "Knowledge of privacy principles and practices"
+        },
+        {
+          "id": "K0682",
+          "type": "knowledge",
+          "description": "Knowledge of cybersecurity threats"
+        },
+        {
+          "id": "K0683",
+          "type": "knowledge",
+          "description": "Knowledge of cybersecurity vulnerabilities"
+        },
+        {
+          "id": "K0684",
+          "type": "knowledge",
+          "description": "Knowledge of cybersecurity threat characteristics"
+        },
+        {
+          "id": "K0696",
+          "type": "knowledge",
+          "description": "Knowledge of digital forensic data principles and practices"
+        },
+        {
+          "id": "K0697",
+          "type": "knowledge",
+          "description": "Knowledge of encryption algorithm capabilities and applications"
+        },
+        {
+          "id": "K0701",
+          "type": "knowledge",
+          "description": "Knowledge of data backup and recovery policies and procedures"
+        },
+        {
+          "id": "K0710",
+          "type": "knowledge",
+          "description": "Knowledge of enterprise cybersecurity architecture principles and practices"
+        },
+        {
+          "id": "K0724",
+          "type": "knowledge",
+          "description": "Knowledge of incident response principles and practices"
+        },
+        {
+          "id": "K0725",
+          "type": "knowledge",
+          "description": "Knowledge of incident response tools and techniques"
+        },
+        {
+          "id": "K0726",
+          "type": "knowledge",
+          "description": "Knowledge of incident handling tools and techniques"
+        },
+        {
+          "id": "K0744",
+          "type": "knowledge",
+          "description": "Knowledge of operating system (OS) systems and software"
+        },
+        {
+          "id": "K0751",
+          "type": "knowledge",
+          "description": "Knowledge of system threats"
+        },
+        {
+          "id": "K0752",
+          "type": "knowledge",
+          "description": "Knowledge of system vulnerabilities"
+        },
+        {
+          "id": "K0759",
+          "type": "knowledge",
+          "description": "Knowledge of client and server architecture"
+        },
+        {
+          "id": "K0760",
+          "type": "knowledge",
+          "description": "Knowledge of server diagnostic tools and techniques"
+        },
+        {
+          "id": "K0761",
+          "type": "knowledge",
+          "description": "Knowledge of Fault Detection and Diagnostics (FDD) tools and techniques"
+        },
+        {
+          "id": "K0770",
+          "type": "knowledge",
+          "description": "Knowledge of system administration principles and practices"
+        },
+        {
+          "id": "K0778",
+          "type": "knowledge",
+          "description": "Knowledge of enterprise information technology (IT) architecture principles and practices"
+        },
+        {
+          "id": "K0786",
+          "type": "knowledge",
+          "description": "Knowledge of physical computer components"
+        },
+        {
+          "id": "K0787",
+          "type": "knowledge",
+          "description": "Knowledge of computer peripherals"
+        },
+        {
+          "id": "K0791",
+          "type": "knowledge",
+          "description": "Knowledge of defense-in-depth principles and practices"
+        },
+        {
+          "id": "K0793",
+          "type": "knowledge",
+          "description": "Knowledge of file extensions"
+        },
+        {
+          "id": "K0794",
+          "type": "knowledge",
+          "description": "Knowledge of file system implementation principles and practices"
+        },
+        {
+          "id": "K0795",
+          "type": "knowledge",
+          "description": "Knowledge of digital evidence seizure policies and procedures"
+        },
+        {
+          "id": "K0796",
+          "type": "knowledge",
+          "description": "Knowledge of digital evidence preservation policies and procedures"
+        },
+        {
+          "id": "K0797",
+          "type": "knowledge",
+          "description": "Knowledge of ethical hacking tools and techniques"
+        },
+        {
+          "id": "K0800",
+          "type": "knowledge",
+          "description": "Knowledge of evidence admissibility laws and regulations"
+        },
+        {
+          "id": "K0802",
+          "type": "knowledge",
+          "description": "Knowledge of chain of custody policies and procedures"
+        },
+        {
+          "id": "K0804",
+          "type": "knowledge",
+          "description": "Knowledge of persistent data principles and practices"
+        },
+        {
+          "id": "K0806",
+          "type": "knowledge",
+          "description": "Knowledge of machine virtualization tools and techniques"
+        },
+        {
+          "id": "K0807",
+          "type": "knowledge",
+          "description": "Knowledge of web mail tools and techniques"
+        },
+        {
+          "id": "K0808",
+          "type": "knowledge",
+          "description": "Knowledge of system file characteristics"
+        },
+        {
+          "id": "K0809",
+          "type": "knowledge",
+          "description": "Knowledge of digital forensics data characteristics"
+        },
+        {
+          "id": "K0810",
+          "type": "knowledge",
+          "description": "Knowledge of deployable forensics principles and practices"
+        },
+        {
+          "id": "K0812",
+          "type": "knowledge",
+          "description": "Knowledge of digital communication systems and software"
+        },
+        {
+          "id": "K0817",
+          "type": "knowledge",
+          "description": "Knowledge of event correlation tools and techniques"
+        },
+        {
+          "id": "K0837",
+          "type": "knowledge",
+          "description": "Knowledge of hardening tools and techniques"
+        },
+        {
+          "id": "K0840",
+          "type": "knowledge",
+          "description": "Knowledge of hardware reverse engineering tools and techniques"
+        },
+        {
+          "id": "K0842",
+          "type": "knowledge",
+          "description": "Knowledge of software reverse engineering tools and techniques"
+        },
+        {
+          "id": "K0850",
+          "type": "knowledge",
+          "description": "Knowledge of data carving tools and techniques"
+        },
+        {
+          "id": "K0851",
+          "type": "knowledge",
+          "description": "Knowledge of reverse engineering principles and practices"
+        },
+        {
+          "id": "K0852",
+          "type": "knowledge",
+          "description": "Knowledge of anti-forensics tools and techniques"
+        },
+        {
+          "id": "K0853",
+          "type": "knowledge",
+          "description": "Knowledge of forensics lab design principles and practices"
+        },
+        {
+          "id": "K0854",
+          "type": "knowledge",
+          "description": "Knowledge of forensics lab design systems and software"
+        },
+        {
+          "id": "K0855",
+          "type": "knowledge",
+          "description": "Knowledge of debugging tools and techniques"
+        },
+        {
+          "id": "K0856",
+          "type": "knowledge",
+          "description": "Knowledge of filename extension abuse"
+        },
+        {
+          "id": "K0857",
+          "type": "knowledge",
+          "description": "Knowledge of malware analysis tools and techniques"
+        },
+        {
+          "id": "K0858",
+          "type": "knowledge",
+          "description": "Knowledge of virtual machine detection tools and techniques"
+        },
+        {
+          "id": "K0859",
+          "type": "knowledge",
+          "description": "Knowledge of encryption tools and techniques"
+        },
+        {
+          "id": "K0870",
+          "type": "knowledge",
+          "description": "Knowledge of enterprise architecture (EA) reference models and frameworks"
+        },
+        {
+          "id": "K0871",
+          "type": "knowledge",
+          "description": "Knowledge of enterprise architecture (EA) principles and practices"
+        },
+        {
+          "id": "K0892",
+          "type": "knowledge",
+          "description": "Knowledge of cyber defense laws and regulations"
+        },
+        {
+          "id": "K0914",
+          "type": "knowledge",
+          "description": "Knowledge of binary analysis tools and techniques"
+        },
+        {
+          "id": "K0915",
+          "type": "knowledge",
+          "description": "Knowledge of network architecture principles and practices"
+        },
+        {
+          "id": "K0916",
+          "type": "knowledge",
+          "description": "Knowledge of malware analysis principles and practices"
+        },
+        {
+          "id": "K0923",
+          "type": "knowledge",
+          "description": "Knowledge of operating system structures and internals"
+        },
+        {
+          "id": "K0939",
+          "type": "knowledge",
+          "description": "Knowledge of packet-level analysis tools and techniques"
+        },
+        {
+          "id": "K0959",
+          "type": "knowledge",
+          "description": "Knowledge of operational design principles and practices"
+        },
+        {
+          "id": "K0962",
+          "type": "knowledge",
+          "description": "Knowledge of targeting laws and regulations"
+        },
+        {
+          "id": "K0963",
+          "type": "knowledge",
+          "description": "Knowledge of exploitation laws and regulations"
+        },
+        {
+          "id": "K0977",
+          "type": "knowledge",
+          "description": "Knowledge of intelligence collection management tools and techniques"
+        },
+        {
+          "id": "K0979",
+          "type": "knowledge",
+          "description": "Knowledge of information searching tools and techniques"
+        },
+        {
+          "id": "K0980",
+          "type": "knowledge",
+          "description": "Knowledge of intelligence collection sources"
+        },
+        {
+          "id": "K0983",
+          "type": "knowledge",
+          "description": "Knowledge of computer networking principles and practices"
+        },
+        {
+          "id": "K1004",
+          "type": "knowledge",
+          "description": "Knowledge of reporting policies and procedures"
+        },
+        {
+          "id": "K1014",
+          "type": "knowledge",
+          "description": "Knowledge of network security principles and practices"
+        },
+        {
+          "id": "K1016",
+          "type": "knowledge",
+          "description": "Knowledge of code obfuscation tools and techniques"
+        },
+        {
+          "id": "K1055",
+          "type": "knowledge",
+          "description": "Knowledge of digital forensics principles and practices"
+        },
+        {
+          "id": "K1069",
+          "type": "knowledge",
+          "description": "Knowledge of virtual machine tools and technologies"
+        },
+        {
+          "id": "K1079",
+          "type": "knowledge",
+          "description": "Knowledge of web application security risks"
+        },
+        {
+          "id": "K1091",
+          "type": "knowledge",
+          "description": "Knowledge of media forensics"
+        },
+        {
+          "id": "K1092",
+          "type": "knowledge",
+          "description": "Knowledge of digital forensics tools and techniques"
+        },
+        {
+          "id": "K1115",
+          "type": "knowledge",
+          "description": "Knowledge of Chain of Custody (CoC) processes and procedures"
+        },
+        {
+          "id": "K1147",
+          "type": "knowledge",
+          "description": "Knowledge of data integrity principles and practices"
+        },
+        {
+          "id": "K1151",
+          "type": "knowledge",
+          "description": "Knowledge of digital evidence cataloging tools and techniques"
+        },
+        {
+          "id": "K1152",
+          "type": "knowledge",
+          "description": "Knowledge of digital evidence extraction tools and techniques"
+        },
+        {
+          "id": "K1153",
+          "type": "knowledge",
+          "description": "Knowledge of digital evidence handling principles and practices"
+        },
+        {
+          "id": "K1154",
+          "type": "knowledge",
+          "description": "Knowledge of digital evidence packaging tools and techniques"
+        },
+        {
+          "id": "K1155",
+          "type": "knowledge",
+          "description": "Knowledge of digital evidence preservation tools and techniques"
+        },
+        {
+          "id": "K1163",
+          "type": "knowledge",
+          "description": "Knowledge of forensic image processing tools and techniques"
+        },
+        {
+          "id": "K1175",
+          "type": "knowledge",
+          "description": "Knowledge of network monitoring tools and techniques"
+        },
+        {
+          "id": "K1193",
+          "type": "knowledge",
+          "description": "Knowledge of packet analysis tools and techniques"
+        },
+        {
+          "id": "S0156",
+          "type": "skill",
+          "description": "Skill in performing packet-level analysis"
+        },
+        {
+          "id": "S0378",
+          "type": "skill",
+          "description": "Skill in decrypting information"
+        },
+        {
+          "id": "S0472",
+          "type": "skill",
+          "description": "Skill in developing virtual machines"
+        },
+        {
+          "id": "S0473",
+          "type": "skill",
+          "description": "Skill in maintaining virtual machines"
+        },
+        {
+          "id": "S0474",
+          "type": "skill",
+          "description": "Skill in finding system files"
+        },
+        {
+          "id": "S0475",
+          "type": "skill",
+          "description": "Skill in recognizing digital forensics data"
+        },
+        {
+          "id": "S0476",
+          "type": "skill",
+          "description": "Skill in identifying filename extension abuse"
+        },
+        {
+          "id": "S0491",
+          "type": "skill",
+          "description": "Skill in processing digital forensic data"
+        },
+        {
+          "id": "S0499",
+          "type": "skill",
+          "description": "Skill in performing intelligence collection analysis"
+        },
+        {
+          "id": "S0575",
+          "type": "skill",
+          "description": "Skill in developing network infrastructure contingency and recovery plans"
+        },
+        {
+          "id": "S0576",
+          "type": "skill",
+          "description": "Skill in testing network infrastructure contingency and recovery plans"
+        },
+        {
+          "id": "S0579",
+          "type": "skill",
+          "description": "Skill in preparing reports"
+        },
+        {
+          "id": "S0589",
+          "type": "skill",
+          "description": "Skill in preserving digital evidence integrity"
+        },
+        {
+          "id": "S0599",
+          "type": "skill",
+          "description": "Skill in performing memory dump analysis"
+        },
+        {
+          "id": "S0603",
+          "type": "skill",
+          "description": "Skill in identifying forensics data in diverse media"
+        },
+        {
+          "id": "S0604",
+          "type": "skill",
+          "description": "Skill in extracting forensics data in diverse media"
+        },
+        {
+          "id": "S0605",
+          "type": "skill",
+          "description": "Skill in storing digital evidence"
+        },
+        {
+          "id": "S0606",
+          "type": "skill",
+          "description": "Skill in manipulating operating system components"
+        },
+        {
+          "id": "S0607",
+          "type": "skill",
+          "description": "Skill in collecting digital evidence"
+        },
+        {
+          "id": "S0608",
+          "type": "skill",
+          "description": "Skill in processing digital evidence"
+        },
+        {
+          "id": "S0609",
+          "type": "skill",
+          "description": "Skill in transporting digital evidence"
+        },
+        {
+          "id": "S0611",
+          "type": "skill",
+          "description": "Skill in disassembling Personal Computers (PCs)"
+        },
+        {
+          "id": "S0612",
+          "type": "skill",
+          "description": "Skill in performing digital forensics analysis"
+        },
+        {
+          "id": "S0621",
+          "type": "skill",
+          "description": "Skill in performing binary analysis"
+        },
+        {
+          "id": "S0622",
+          "type": "skill",
+          "description": "Skill in implementing one-way hash functions"
+        },
+        {
+          "id": "S0623",
+          "type": "skill",
+          "description": "Skill in performing source code analysis"
+        },
+        {
+          "id": "S0624",
+          "type": "skill",
+          "description": "Skill in performing volatile data analysis"
+        },
+        {
+          "id": "S0625",
+          "type": "skill",
+          "description": "Skill in interpreting debugger results"
+        },
+        {
+          "id": "S0651",
+          "type": "skill",
+          "description": "Skill in performing malware analysis"
+        },
+        {
+          "id": "S0652",
+          "type": "skill",
+          "description": "Skill in performing bit-level analysis"
+        },
+        {
+          "id": "S0653",
+          "type": "skill",
+          "description": "Skill in creating digital evidence copies"
+        },
+        {
+          "id": "S0671",
+          "type": "skill",
+          "description": "Skill in implementing network infrastructure contingency and recovery plans"
+        },
+        {
+          "id": "S0678",
+          "type": "skill",
+          "description": "Skill in administering operating systems"
+        },
+        {
+          "id": "S0821",
+          "type": "skill",
+          "description": "Skill in collaborating with internal and external stakeholders"
+        },
+        {
+          "id": "S0854",
+          "type": "skill",
+          "description": "Skill in performing data analysis"
+        },
+        {
+          "id": "S0856",
+          "type": "skill",
+          "description": "Skill in performing digital evidence analysis"
+        },
+        {
+          "id": "S0857",
+          "type": "skill",
+          "description": "Skill in performing dynamic analysis"
+        },
+        {
+          "id": "S0860",
+          "type": "skill",
+          "description": "Skill in performing file system forensic analysis"
+        },
+        {
+          "id": "S0866",
+          "type": "skill",
+          "description": "Skill in performing log file analysis"
+        },
+        {
+          "id": "S0875",
+          "type": "skill",
+          "description": "Skill in performing network traffic packet analysis"
+        },
+        {
+          "id": "S0882",
+          "type": "skill",
+          "description": "Skill in performing static analysis"
+        },
+        {
+          "id": "S0884",
+          "type": "skill",
+          "description": "Skill in performing static malware analysis"
+        }
+      ]
+    },
+    {
+      "id": "PD-WRL-003",
+      "title": "Incident Response",
+      "description": "Responsible for investigating, analyzing, and responding to network cybersecurity incidents.",
+      "tks": [
+        {
+          "id": "T0164",
+          "type": "task",
+          "description": "Perform cyber defense trend analysis and reporting"
+        },
+        {
+          "id": "T0262",
+          "type": "task",
+          "description": "Employ approved defense-in-depth principles and practices"
+        },
+        {
+          "id": "T0510",
+          "type": "task",
+          "description": "Coordinate incident response functions"
+        },
+        {
+          "id": "T1084",
+          "type": "task",
+          "description": "Identify anomalous network activity"
+        },
+        {
+          "id": "T1085",
+          "type": "task",
+          "description": "Identify potential threats to network resources"
+        },
+        {
+          "id": "T1109",
+          "type": "task",
+          "description": "Resolve cyber defense incidents"
+        },
+        {
+          "id": "T1110",
+          "type": "task",
+          "description": "Coordinate technical support to enterprise-wide cybersecurity defense technicians"
+        },
+        {
+          "id": "T1118",
+          "type": "task",
+          "description": "Identify vulnerabilities"
+        },
+        {
+          "id": "T1119",
+          "type": "task",
+          "description": "Recommend vulnerability remediation strategies"
+        },
+        {
+          "id": "T1250",
+          "type": "task",
+          "description": "Perform cyber defense incident triage"
+        },
+        {
+          "id": "T1251",
+          "type": "task",
+          "description": "Recommend incident remediation strategies"
+        },
+        {
+          "id": "T1252",
+          "type": "task",
+          "description": "Determine the scope, urgency, and impact of incidents"
+        },
+        {
+          "id": "T1256",
+          "type": "task",
+          "description": "Perform forensically sound image collection"
+        },
+        {
+          "id": "T1257",
+          "type": "task",
+          "description": "Recommend mitigation and remediation strategies"
+        },
+        {
+          "id": "T1260",
+          "type": "task",
+          "description": "Perform real-time cyber defense incident handling"
+        },
+        {
+          "id": "T1299",
+          "type": "task",
+          "description": "Determine causes of network alerts"
+        },
+        {
+          "id": "T1315",
+          "type": "task",
+          "description": "Track cyber defense incidents from detection through resolution"
+        },
+        {
+          "id": "T1316",
+          "type": "task",
+          "description": "Document cyber defense incidents from detection through resolution"
+        },
+        {
+          "id": "T1332",
+          "type": "task",
+          "description": "Produce incident findings reports"
+        },
+        {
+          "id": "T1333",
+          "type": "task",
+          "description": "Communicate incident findings to appropriate constituencies"
+        },
+        {
+          "id": "T1370",
+          "type": "task",
+          "description": "Collect intrusion artifacts"
+        },
+        {
+          "id": "T1371",
+          "type": "task",
+          "description": "Mitigate potential cyber defense incidents"
+        },
+        {
+          "id": "T1372",
+          "type": "task",
+          "description": "Advise law enforcement personnel as technical expert"
+        },
+        {
+          "id": "T1407",
+          "type": "task",
+          "description": "Correlate threat assessment data"
+        },
+        {
+          "id": "T1485",
+          "type": "task",
+          "description": "Prepare after action reviews"
+        },
+        {
+          "id": "T1489",
+          "type": "task",
+          "description": "Correlate incident data"
+        },
+        {
+          "id": "T1582",
+          "type": "task",
+          "description": "Maintain currency of cyber defense threat conditions"
+        },
+        {
+          "id": "T1617",
+          "type": "task",
+          "description": "Prepare cyber defense reports"
+        },
+        {
+          "id": "K0674",
+          "type": "knowledge",
+          "description": "Knowledge of computer networking protocols"
+        },
+        {
+          "id": "K0675",
+          "type": "knowledge",
+          "description": "Knowledge of risk management processes"
+        },
+        {
+          "id": "K0676",
+          "type": "knowledge",
+          "description": "Knowledge of cybersecurity laws and regulations"
+        },
+        {
+          "id": "K0677",
+          "type": "knowledge",
+          "description": "Knowledge of cybersecurity policies and procedures"
+        },
+        {
+          "id": "K0678",
+          "type": "knowledge",
+          "description": "Knowledge of privacy laws and regulations"
+        },
+        {
+          "id": "K0679",
+          "type": "knowledge",
+          "description": "Knowledge of privacy policies and procedures"
+        },
+        {
+          "id": "K0680",
+          "type": "knowledge",
+          "description": "Knowledge of cybersecurity principles and practices"
+        },
+        {
+          "id": "K0681",
+          "type": "knowledge",
+          "description": "Knowledge of privacy principles and practices"
+        },
+        {
+          "id": "K0682",
+          "type": "knowledge",
+          "description": "Knowledge of cybersecurity threats"
+        },
+        {
+          "id": "K0683",
+          "type": "knowledge",
+          "description": "Knowledge of cybersecurity vulnerabilities"
+        },
+        {
+          "id": "K0684",
+          "type": "knowledge",
+          "description": "Knowledge of cybersecurity threat characteristics"
+        },
+        {
+          "id": "K0685",
+          "type": "knowledge",
+          "description": "Knowledge of access control principles and practices"
+        },
+        {
+          "id": "K0686",
+          "type": "knowledge",
+          "description": "Knowledge of authentication and authorization tools and techniques"
+        },
+        {
+          "id": "K0689",
+          "type": "knowledge",
+          "description": "Knowledge of network infrastructure principles and practices"
+        },
+        {
+          "id": "K0701",
+          "type": "knowledge",
+          "description": "Knowledge of data backup and recovery policies and procedures"
+        },
+        {
+          "id": "K0709",
+          "type": "knowledge",
+          "description": "Knowledge of business continuity and disaster recovery (BCDR) policies and procedures"
+        },
+        {
+          "id": "K0710",
+          "type": "knowledge",
+          "description": "Knowledge of enterprise cybersecurity architecture principles and practices"
+        },
+        {
+          "id": "K0716",
+          "type": "knowledge",
+          "description": "Knowledge of host access control (HAC) systems and software"
+        },
+        {
+          "id": "K0717",
+          "type": "knowledge",
+          "description": "Knowledge of network access control (NAC) systems and software"
+        },
+        {
+          "id": "K0718",
+          "type": "knowledge",
+          "description": "Knowledge of network communications principles and practices"
+        },
+        {
+          "id": "K0724",
+          "type": "knowledge",
+          "description": "Knowledge of incident response principles and practices"
+        },
+        {
+          "id": "K0725",
+          "type": "knowledge",
+          "description": "Knowledge of incident response tools and techniques"
+        },
+        {
+          "id": "K0726",
+          "type": "knowledge",
+          "description": "Knowledge of incident handling tools and techniques"
+        },
+        {
+          "id": "K0732",
+          "type": "knowledge",
+          "description": "Knowledge of intrusion detection tools and techniques"
+        },
+        {
+          "id": "K0746",
+          "type": "knowledge",
+          "description": "Knowledge of policy-based access controls"
+        },
+        {
+          "id": "K0747",
+          "type": "knowledge",
+          "description": "Knowledge of Risk Adaptive (Adaptable) Access Controls (RAdAC)"
+        },
+        {
+          "id": "K0751",
+          "type": "knowledge",
+          "description": "Knowledge of system threats"
+        },
+        {
+          "id": "K0752",
+          "type": "knowledge",
+          "description": "Knowledge of system vulnerabilities"
+        },
+        {
+          "id": "K0770",
+          "type": "knowledge",
+          "description": "Knowledge of system administration principles and practices"
+        },
+        {
+          "id": "K0778",
+          "type": "knowledge",
+          "description": "Knowledge of enterprise information technology (IT) architecture principles and practices"
+        },
+        {
+          "id": "K0783",
+          "type": "knowledge",
+          "description": "Knowledge of network attack characteristics"
+        },
+        {
+          "id": "K0791",
+          "type": "knowledge",
+          "description": "Knowledge of defense-in-depth principles and practices"
+        },
+        {
+          "id": "K0829",
+          "type": "knowledge",
+          "description": "Knowledge of account creation policies and procedures"
+        },
+        {
+          "id": "K0830",
+          "type": "knowledge",
+          "description": "Knowledge of password policies and procedures"
+        },
+        {
+          "id": "K0832",
+          "type": "knowledge",
+          "description": "Knowledge of cyberattack characteristics"
+        },
+        {
+          "id": "K0833",
+          "type": "knowledge",
+          "description": "Knowledge of cyberattack actor characteristics"
+        },
+        {
+          "id": "K0837",
+          "type": "knowledge",
+          "description": "Knowledge of hardening tools and techniques"
+        },
+        {
+          "id": "K0844",
+          "type": "knowledge",
+          "description": "Knowledge of cyber attack stages"
+        },
+        {
+          "id": "K0845",
+          "type": "knowledge",
+          "description": "Knowledge of cyber intrusion activity phases"
+        },
+        {
+          "id": "K0857",
+          "type": "knowledge",
+          "description": "Knowledge of malware analysis tools and techniques"
+        },
+        {
+          "id": "K0865",
+          "type": "knowledge",
+          "description": "Knowledge of data classification standards and best practices"
+        },
+        {
+          "id": "K0866",
+          "type": "knowledge",
+          "description": "Knowledge of data classification tools and techniques"
+        },
+        {
+          "id": "K0870",
+          "type": "knowledge",
+          "description": "Knowledge of enterprise architecture (EA) reference models and frameworks"
+        },
+        {
+          "id": "K0871",
+          "type": "knowledge",
+          "description": "Knowledge of enterprise architecture (EA) principles and practices"
+        },
+        {
+          "id": "K0891",
+          "type": "knowledge",
+          "description": "Knowledge of the Open Systems Interconnect (OSI) reference model"
+        },
+        {
+          "id": "K0898",
+          "type": "knowledge",
+          "description": "Knowledge of cloud service models and frameworks"
+        },
+        {
+          "id": "K0915",
+          "type": "knowledge",
+          "description": "Knowledge of network architecture principles and practices"
+        },
+        {
+          "id": "K0916",
+          "type": "knowledge",
+          "description": "Knowledge of malware analysis principles and practices"
+        },
+        {
+          "id": "K0924",
+          "type": "knowledge",
+          "description": "Knowledge of network analysis tools and techniques"
+        },
+        {
+          "id": "K0934",
+          "type": "knowledge",
+          "description": "Knowledge of data classification policies and procedures"
+        },
+        {
+          "id": "K0969",
+          "type": "knowledge",
+          "description": "Knowledge of cyber-attack tools and techniques"
+        },
+        {
+          "id": "K0983",
+          "type": "knowledge",
+          "description": "Knowledge of computer networking principles and practices"
+        },
+        {
+          "id": "K1014",
+          "type": "knowledge",
+          "description": "Knowledge of network security principles and practices"
+        },
+        {
+          "id": "K1049",
+          "type": "knowledge",
+          "description": "Knowledge of routing protocols"
+        },
+        {
+          "id": "K1079",
+          "type": "knowledge",
+          "description": "Knowledge of web application security risks"
+        },
+        {
+          "id": "S0077",
+          "type": "skill",
+          "description": "Skill in securing network communications"
+        },
+        {
+          "id": "S0080",
+          "type": "skill",
+          "description": "Skill in performing damage assessments"
+        },
+        {
+          "id": "S0483",
+          "type": "skill",
+          "description": "Skill in identifying software communications vulnerabilities"
+        },
+        {
+          "id": "S0509",
+          "type": "skill",
+          "description": "Skill in evaluating security products"
+        },
+        {
+          "id": "S0544",
+          "type": "skill",
+          "description": "Skill in recognizing vulnerabilities"
+        },
+        {
+          "id": "S0547",
+          "type": "skill",
+          "description": "Skill in identifying malware"
+        },
+        {
+          "id": "S0548",
+          "type": "skill",
+          "description": "Skill in capturing malware"
+        },
+        {
+          "id": "S0549",
+          "type": "skill",
+          "description": "Skill in containing malware"
+        },
+        {
+          "id": "S0550",
+          "type": "skill",
+          "description": "Skill in reporting malware"
+        },
+        {
+          "id": "S0572",
+          "type": "skill",
+          "description": "Skill in detecting host- and network-based intrusions"
+        },
+        {
+          "id": "S0589",
+          "type": "skill",
+          "description": "Skill in preserving digital evidence integrity"
+        },
+        {
+          "id": "S0607",
+          "type": "skill",
+          "description": "Skill in collecting digital evidence"
+        },
+        {
+          "id": "S0608",
+          "type": "skill",
+          "description": "Skill in processing digital evidence"
+        },
+        {
+          "id": "S0609",
+          "type": "skill",
+          "description": "Skill in transporting digital evidence"
+        },
+        {
+          "id": "S0614",
+          "type": "skill",
+          "description": "Skill in categorizing types of vulnerabilities"
+        },
+        {
+          "id": "S0615",
+          "type": "skill",
+          "description": "Skill in protecting a network against malware"
+        },
+        {
+          "id": "S0651",
+          "type": "skill",
+          "description": "Skill in performing malware analysis"
+        },
+        {
+          "id": "S0688",
+          "type": "skill",
+          "description": "Skill in performing network data analysis"
+        },
+        {
+          "id": "S0805",
+          "type": "skill",
+          "description": "Skill in designing incident responses"
+        },
+        {
+          "id": "S0806",
+          "type": "skill",
+          "description": "Skill in performing incident responses"
+        },
+        {
+          "id": "S0821",
+          "type": "skill",
+          "description": "Skill in collaborating with internal and external stakeholders"
+        },
+        {
+          "id": "S0854",
+          "type": "skill",
+          "description": "Skill in performing data analysis"
+        },
+        {
+          "id": "S0866",
+          "type": "skill",
+          "description": "Skill in performing log file analysis"
+        }
+      ]
+    },
+    {
+      "id": "PD-WRL-004",
+      "title": "Infrastructure Support",
+      "description": "Responsible for testing, implementing, deploying, maintaining, and administering infrastructure hardware and software for cybersecurity.",
+      "tks": [
+        {
+          "id": "T1111",
+          "type": "task",
+          "description": "Administer rule and signature updates for cyber defense applications"
+        },
+        {
+          "id": "T1267",
+          "type": "task",
+          "description": "Perform system administration on specialized cyber defense systems"
+        },
+        {
+          "id": "T1268",
+          "type": "task",
+          "description": "Administer Virtual Private Network devices"
+        },
+        {
+          "id": "T1352",
+          "type": "task",
+          "description": "Coordinate critical cyber defense infrastructure protection"
+        },
+        {
+          "id": "T1353",
+          "type": "task",
+          "description": "Prioritize critical cyber defense infrastructure resources"
+        },
+        {
+          "id": "T1432",
+          "type": "task",
+          "description": "Build dedicated cyber defense hardware"
+        },
+        {
+          "id": "T1433",
+          "type": "task",
+          "description": "Install dedicated cyber defense hardware"
+        },
+        {
+          "id": "T1442",
+          "type": "task",
+          "description": "Assess the impact of implementing dedicated cyber defense infrastructure"
+        },
+        {
+          "id": "T1503",
+          "type": "task",
+          "description": "Evaluate platforms managed by service providers"
+        },
+        {
+          "id": "T1515",
+          "type": "task",
+          "description": "Manage network access control lists on specialized cyber defense systems"
+        },
+        {
+          "id": "T1555",
+          "type": "task",
+          "description": "Implement cyber defense tools"
+        },
+        {
+          "id": "T1561",
+          "type": "task",
+          "description": "Implement dedicated cyber defense systems"
+        },
+        {
+          "id": "T1562",
+          "type": "task",
+          "description": "Document system requirements"
+        },
+        {
+          "id": "K0674",
+          "type": "knowledge",
+          "description": "Knowledge of computer networking protocols"
+        },
+        {
+          "id": "K0675",
+          "type": "knowledge",
+          "description": "Knowledge of risk management processes"
+        },
+        {
+          "id": "K0676",
+          "type": "knowledge",
+          "description": "Knowledge of cybersecurity laws and regulations"
+        },
+        {
+          "id": "K0677",
+          "type": "knowledge",
+          "description": "Knowledge of cybersecurity policies and procedures"
+        },
+        {
+          "id": "K0678",
+          "type": "knowledge",
+          "description": "Knowledge of privacy laws and regulations"
+        },
+        {
+          "id": "K0679",
+          "type": "knowledge",
+          "description": "Knowledge of privacy policies and procedures"
+        },
+        {
+          "id": "K0680",
+          "type": "knowledge",
+          "description": "Knowledge of cybersecurity principles and practices"
+        },
+        {
+          "id": "K0681",
+          "type": "knowledge",
+          "description": "Knowledge of privacy principles and practices"
+        },
+        {
+          "id": "K0682",
+          "type": "knowledge",
+          "description": "Knowledge of cybersecurity threats"
+        },
+        {
+          "id": "K0683",
+          "type": "knowledge",
+          "description": "Knowledge of cybersecurity vulnerabilities"
+        },
+        {
+          "id": "K0684",
+          "type": "knowledge",
+          "description": "Knowledge of cybersecurity threat characteristics"
+        },
+        {
+          "id": "K0685",
+          "type": "knowledge",
+          "description": "Knowledge of access control principles and practices"
+        },
+        {
+          "id": "K0686",
+          "type": "knowledge",
+          "description": "Knowledge of authentication and authorization tools and techniques"
+        },
+        {
+          "id": "K0701",
+          "type": "knowledge",
+          "description": "Knowledge of data backup and recovery policies and procedures"
+        },
+        {
+          "id": "K0710",
+          "type": "knowledge",
+          "description": "Knowledge of enterprise cybersecurity architecture principles and practices"
+        },
+        {
+          "id": "K0716",
+          "type": "knowledge",
+          "description": "Knowledge of host access control (HAC) systems and software"
+        },
+        {
+          "id": "K0717",
+          "type": "knowledge",
+          "description": "Knowledge of network access control (NAC) systems and software"
+        },
+        {
+          "id": "K0724",
+          "type": "knowledge",
+          "description": "Knowledge of incident response principles and practices"
+        },
+        {
+          "id": "K0725",
+          "type": "knowledge",
+          "description": "Knowledge of incident response tools and techniques"
+        },
+        {
+          "id": "K0726",
+          "type": "knowledge",
+          "description": "Knowledge of incident handling tools and techniques"
+        },
+        {
+          "id": "K0728",
+          "type": "knowledge",
+          "description": "Knowledge of Confidentiality, Integrity and Availability (CIA) principles and practices"
+        },
+        {
+          "id": "K0729",
+          "type": "knowledge",
+          "description": "Knowledge of non-repudiation principles and practices"
+        },
+        {
+          "id": "K0730",
+          "type": "knowledge",
+          "description": "Knowledge of cyber safety principles and practices"
+        },
+        {
+          "id": "K0734",
+          "type": "knowledge",
+          "description": "Knowledge of Risk Management Framework (RMF) requirements"
+        },
+        {
+          "id": "K0746",
+          "type": "knowledge",
+          "description": "Knowledge of policy-based access controls"
+        },
+        {
+          "id": "K0747",
+          "type": "knowledge",
+          "description": "Knowledge of Risk Adaptive (Adaptable) Access Controls (RAdAC)"
+        },
+        {
+          "id": "K0751",
+          "type": "knowledge",
+          "description": "Knowledge of system threats"
+        },
+        {
+          "id": "K0752",
+          "type": "knowledge",
+          "description": "Knowledge of system vulnerabilities"
+        },
+        {
+          "id": "K0770",
+          "type": "knowledge",
+          "description": "Knowledge of system administration principles and practices"
+        },
+        {
+          "id": "K0778",
+          "type": "knowledge",
+          "description": "Knowledge of enterprise information technology (IT) architecture principles and practices"
+        },
+        {
+          "id": "K0781",
+          "type": "knowledge",
+          "description": "Knowledge of virtual private network (VPN) systems and software"
+        },
+        {
+          "id": "K0783",
+          "type": "knowledge",
+          "description": "Knowledge of network attack characteristics"
+        },
+        {
+          "id": "K0791",
+          "type": "knowledge",
+          "description": "Knowledge of defense-in-depth principles and practices"
+        },
+        {
+          "id": "K0792",
+          "type": "knowledge",
+          "description": "Knowledge of network configurations"
+        },
+        {
+          "id": "K0811",
+          "type": "knowledge",
+          "description": "Knowledge of web filtering systems and software"
+        },
+        {
+          "id": "K0829",
+          "type": "knowledge",
+          "description": "Knowledge of account creation policies and procedures"
+        },
+        {
+          "id": "K0830",
+          "type": "knowledge",
+          "description": "Knowledge of password policies and procedures"
+        },
+        {
+          "id": "K0837",
+          "type": "knowledge",
+          "description": "Knowledge of hardening tools and techniques"
+        },
+        {
+          "id": "K0870",
+          "type": "knowledge",
+          "description": "Knowledge of enterprise architecture (EA) reference models and frameworks"
+        },
+        {
+          "id": "K0871",
+          "type": "knowledge",
+          "description": "Knowledge of enterprise architecture (EA) principles and practices"
+        },
+        {
+          "id": "K0881",
+          "type": "knowledge",
+          "description": "Knowledge of learning assessment tools and techniques"
+        },
+        {
+          "id": "K0891",
+          "type": "knowledge",
+          "description": "Knowledge of the Open Systems Interconnect (OSI) reference model"
+        },
+        {
+          "id": "K0915",
+          "type": "knowledge",
+          "description": "Knowledge of network architecture principles and practices"
+        },
+        {
+          "id": "K0925",
+          "type": "knowledge",
+          "description": "Knowledge of wireless communication tools and techniques"
+        },
+        {
+          "id": "K0926",
+          "type": "knowledge",
+          "description": "Knowledge of signal jamming tools and techniques"
+        },
+        {
+          "id": "K0950",
+          "type": "knowledge",
+          "description": "Knowledge of Intrusion Detection System (IDS) tools and techniques"
+        },
+        {
+          "id": "K0951",
+          "type": "knowledge",
+          "description": "Knowledge of Intrusion Prevention System (IPS) tools and techniques"
+        },
+        {
+          "id": "K0983",
+          "type": "knowledge",
+          "description": "Knowledge of computer networking principles and practices"
+        },
+        {
+          "id": "K1014",
+          "type": "knowledge",
+          "description": "Knowledge of network security principles and practices"
+        },
+        {
+          "id": "K1211",
+          "type": "knowledge",
+          "description": "Knowledge of security assessment authorization requirements"
+        },
+        {
+          "id": "S0077",
+          "type": "skill",
+          "description": "Skill in securing network communications"
+        },
+        {
+          "id": "S0552",
+          "type": "skill",
+          "description": "Skill in applying host access controls"
+        },
+        {
+          "id": "S0553",
+          "type": "skill",
+          "description": "Skill in applying network access controls"
+        },
+        {
+          "id": "S0592",
+          "type": "skill",
+          "description": "Skill in tuning network sensors"
+        },
+        {
+          "id": "S0593",
+          "type": "skill",
+          "description": "Skill in handling incidents"
+        },
+        {
+          "id": "S0596",
+          "type": "skill",
+          "description": "Skill in encrypting network communications"
+        },
+        {
+          "id": "S0615",
+          "type": "skill",
+          "description": "Skill in protecting a network against malware"
+        },
+        {
+          "id": "S0643",
+          "type": "skill",
+          "description": "Skill in applying hardening techniques"
+        },
+        {
+          "id": "S0645",
+          "type": "skill",
+          "description": "Skill in troubleshooting cyber defense infrastructure anomalies"
+        },
+        {
+          "id": "S0831",
+          "type": "skill",
+          "description": "Skill in configuring hardware"
+        },
+        {
+          "id": "S0898",
+          "type": "skill",
+          "description": "Skill in testing hardware"
+        }
+      ]
+    },
+    {
+      "id": "PD-WRL-005",
+      "title": "Insider Threat Analysis",
+      "description": "Responsible for identifying and assessing the capabilities and activities of cybersecurity insider threats; produces findings to help initialize and support law enforcement and counterintelligence activities and investigations.",
+      "tks": [
+        {
+          "id": "T1084",
+          "type": "task",
+          "description": "Identify anomalous network activity"
+        },
+        {
+          "id": "T1085",
+          "type": "task",
+          "description": "Identify potential threats to network resources"
+        },
+        {
+          "id": "T1160",
+          "type": "task",
+          "description": "Develop risk mitigation strategies"
+        },
+        {
+          "id": "T1162",
+          "type": "task",
+          "description": "Recommend security changes to systems"
+        },
+        {
+          "id": "T1266",
+          "type": "task",
+          "description": "Recommend risk mitigation strategies"
+        },
+        {
+          "id": "T1324",
+          "type": "task",
+          "description": "Process digital evidence"
+        },
+        {
+          "id": "T1325",
+          "type": "task",
+          "description": "Document digital evidence"
+        },
+        {
+          "id": "T1439",
+          "type": "task",
+          "description": "Assess the behavior of individual subjects during cybersecurity investigations"
+        },
+        {
+          "id": "T1510",
+          "type": "task",
+          "description": "Preserve digital evidence"
+        },
+        {
+          "id": "T1592",
+          "type": "task",
+          "description": "Conduct cybersecurity reviews"
+        },
+        {
+          "id": "T1969",
+          "type": "task",
+          "description": "Document system alerts"
+        },
+        {
+          "id": "T1970",
+          "type": "task",
+          "description": "Escalate system alerts that may indicate risks"
+        },
+        {
+          "id": "T1971",
+          "type": "task",
+          "description": "Disseminate anomalous activity reports"
+        },
+        {
+          "id": "T1974",
+          "type": "task",
+          "description": "Conduct insider threat risk assessments"
+        },
+        {
+          "id": "T1975",
+          "type": "task",
+          "description": "Prepare insider threat briefings"
+        },
+        {
+          "id": "T1976",
+          "type": "task",
+          "description": "Recommend risk mitigation courses of action"
+        },
+        {
+          "id": "T1977",
+          "type": "task",
+          "description": "Coordinate with internal and external incident management partners"
+        },
+        {
+          "id": "T1978",
+          "type": "task",
+          "description": "Recommend improvements to insider threat detection processes"
+        },
+        {
+          "id": "T1983",
+          "type": "task",
+          "description": "Identify potential insider threats"
+        },
+        {
+          "id": "T1985",
+          "type": "task",
+          "description": "Identify imminent or hostile intentions or activities"
+        },
+        {
+          "id": "T1986",
+          "type": "task",
+          "description": "Develop continuously updated overview of incidents"
+        },
+        {
+          "id": "T1987",
+          "type": "task",
+          "description": "Develop insider threat cyber operations indicators"
+        },
+        {
+          "id": "T1988",
+          "type": "task",
+          "description": "Integrate information from cyber resources and partners"
+        },
+        {
+          "id": "T1990",
+          "type": "task",
+          "description": "Conduct cybersecurity insider threat inquiries"
+        },
+        {
+          "id": "T1993",
+          "type": "task",
+          "description": "Monitor network activity for vulnerabilities"
+        },
+        {
+          "id": "T1994",
+          "type": "task",
+          "description": "Identify potential insider risks to networks"
+        },
+        {
+          "id": "T1995",
+          "type": "task",
+          "description": "Document potential insider risks to networks"
+        },
+        {
+          "id": "T1996",
+          "type": "task",
+          "description": "Report network vulnerabilities"
+        },
+        {
+          "id": "T1997",
+          "type": "task",
+          "description": "Develop insider threat investigation plans"
+        },
+        {
+          "id": "T1998",
+          "type": "task",
+          "description": "Investigate alleged insider threat policy violations"
+        },
+        {
+          "id": "T2001",
+          "type": "task",
+          "description": "Establish an insider threat risk management assessment program"
+        },
+        {
+          "id": "T2003",
+          "type": "task",
+          "description": "Evaluate organizational insider risk response capabilities"
+        },
+        {
+          "id": "T2010",
+          "type": "task",
+          "description": "Maintain User Activity Monitoring tools"
+        },
+        {
+          "id": "T2011",
+          "type": "task",
+          "description": "Monitor the output from User Activity Monitoring tools"
+        },
+        {
+          "id": "K0635",
+          "type": "knowledge",
+          "description": "Knowledge of decryption"
+        },
+        {
+          "id": "K0636",
+          "type": "knowledge",
+          "description": "Knowledge of decryption tools and techniques"
+        },
+        {
+          "id": "K0637",
+          "type": "knowledge",
+          "description": "Knowledge of data repositories"
+        },
+        {
+          "id": "K0656",
+          "type": "knowledge",
+          "description": "Knowledge of network collection tools and techniques"
+        },
+        {
+          "id": "K0657",
+          "type": "knowledge",
+          "description": "Knowledge of network collection policies and procedures"
+        },
+        {
+          "id": "K0674",
+          "type": "knowledge",
+          "description": "Knowledge of computer networking protocols"
+        },
+        {
+          "id": "K0675",
+          "type": "knowledge",
+          "description": "Knowledge of risk management processes"
+        },
+        {
+          "id": "K0676",
+          "type": "knowledge",
+          "description": "Knowledge of cybersecurity laws and regulations"
+        },
+        {
+          "id": "K0677",
+          "type": "knowledge",
+          "description": "Knowledge of cybersecurity policies and procedures"
+        },
+        {
+          "id": "K0678",
+          "type": "knowledge",
+          "description": "Knowledge of privacy laws and regulations"
+        },
+        {
+          "id": "K0679",
+          "type": "knowledge",
+          "description": "Knowledge of privacy policies and procedures"
+        },
+        {
+          "id": "K0682",
+          "type": "knowledge",
+          "description": "Knowledge of cybersecurity threats"
+        },
+        {
+          "id": "K0683",
+          "type": "knowledge",
+          "description": "Knowledge of cybersecurity vulnerabilities"
+        },
+        {
+          "id": "K0684",
+          "type": "knowledge",
+          "description": "Knowledge of cybersecurity threat characteristics"
+        },
+        {
+          "id": "K0689",
+          "type": "knowledge",
+          "description": "Knowledge of network infrastructure principles and practices"
+        },
+        {
+          "id": "K0707",
+          "type": "knowledge",
+          "description": "Knowledge of database systems and software"
+        },
+        {
+          "id": "K0710",
+          "type": "knowledge",
+          "description": "Knowledge of enterprise cybersecurity architecture principles and practices"
+        },
+        {
+          "id": "K0721",
+          "type": "knowledge",
+          "description": "Knowledge of risk management principles and practices"
+        },
+        {
+          "id": "K0734",
+          "type": "knowledge",
+          "description": "Knowledge of Risk Management Framework (RMF) requirements"
+        },
+        {
+          "id": "K0735",
+          "type": "knowledge",
+          "description": "Knowledge of risk management models and frameworks"
+        },
+        {
+          "id": "K0751",
+          "type": "knowledge",
+          "description": "Knowledge of system threats"
+        },
+        {
+          "id": "K0752",
+          "type": "knowledge",
+          "description": "Knowledge of system vulnerabilities"
+        },
+        {
+          "id": "K0778",
+          "type": "knowledge",
+          "description": "Knowledge of enterprise information technology (IT) architecture principles and practices"
+        },
+        {
+          "id": "K0784",
+          "type": "knowledge",
+          "description": "Knowledge of insider threat laws and regulations"
+        },
+        {
+          "id": "K0785",
+          "type": "knowledge",
+          "description": "Knowledge of insider threat tools and techniques"
+        },
+        {
+          "id": "K0802",
+          "type": "knowledge",
+          "description": "Knowledge of chain of custody policies and procedures"
+        },
+        {
+          "id": "K0862",
+          "type": "knowledge",
+          "description": "Knowledge of data remediation tools and techniques"
+        },
+        {
+          "id": "K0870",
+          "type": "knowledge",
+          "description": "Knowledge of enterprise architecture (EA) reference models and frameworks"
+        },
+        {
+          "id": "K0871",
+          "type": "knowledge",
+          "description": "Knowledge of enterprise architecture (EA) principles and practices"
+        },
+        {
+          "id": "K0909",
+          "type": "knowledge",
+          "description": "Knowledge of abnormal physical and physiological behaviors"
+        },
+        {
+          "id": "K1014",
+          "type": "knowledge",
+          "description": "Knowledge of network security principles and practices"
+        },
+        {
+          "id": "K1023",
+          "type": "knowledge",
+          "description": "Knowledge of network exploitation tools and techniques"
+        },
+        {
+          "id": "K1031",
+          "type": "knowledge",
+          "description": "Knowledge of risk mitigation tools and techniques"
+        },
+        {
+          "id": "K1085",
+          "type": "knowledge",
+          "description": "Knowledge of exploitation tools and techniques"
+        },
+        {
+          "id": "K1096",
+          "type": "knowledge",
+          "description": "Knowledge of data analysis tools and techniques"
+        },
+        {
+          "id": "K1151",
+          "type": "knowledge",
+          "description": "Knowledge of digital evidence cataloging tools and techniques"
+        },
+        {
+          "id": "K1152",
+          "type": "knowledge",
+          "description": "Knowledge of digital evidence extraction tools and techniques"
+        },
+        {
+          "id": "K1154",
+          "type": "knowledge",
+          "description": "Knowledge of digital evidence packaging tools and techniques"
+        },
+        {
+          "id": "K1155",
+          "type": "knowledge",
+          "description": "Knowledge of digital evidence preservation tools and techniques"
+        },
+        {
+          "id": "K1180",
+          "type": "knowledge",
+          "description": "Knowledge of organizational cybersecurity goals and objectives"
+        },
+        {
+          "id": "K1188",
+          "type": "knowledge",
+          "description": "Knowledge of organizational policies and procedures"
+        },
+        {
+          "id": "K1197",
+          "type": "knowledge",
+          "description": "Knowledge of priority intelligence requirements"
+        },
+        {
+          "id": "K1209",
+          "type": "knowledge",
+          "description": "Knowledge of risk mitigation principles and practices"
+        },
+        {
+          "id": "K1241",
+          "type": "knowledge",
+          "description": "Knowledge of cultural, political, and organizational assets"
+        },
+        {
+          "id": "K1242",
+          "type": "knowledge",
+          "description": "Knowledge of cybersecurity review processes and procedures"
+        },
+        {
+          "id": "K1243",
+          "type": "knowledge",
+          "description": "Knowledge of cybersecurity threat remediation principles and practices"
+        },
+        {
+          "id": "K1244",
+          "type": "knowledge",
+          "description": "Knowledge of cybersecurity tools and techniques"
+        },
+        {
+          "id": "K1245",
+          "type": "knowledge",
+          "description": "Knowledge of data exfiltration tools and techniques"
+        },
+        {
+          "id": "K1246",
+          "type": "knowledge",
+          "description": "Knowledge of data handling tools and techniques"
+        },
+        {
+          "id": "K1247",
+          "type": "knowledge",
+          "description": "Knowledge of data monitoring tools and techniques"
+        },
+        {
+          "id": "K1248",
+          "type": "knowledge",
+          "description": "Knowledge of digital and physical security vulnerabilities"
+        },
+        {
+          "id": "K1249",
+          "type": "knowledge",
+          "description": "Knowledge of digital and physical security vulnerability remediation principles and practices"
+        },
+        {
+          "id": "K1250",
+          "type": "knowledge",
+          "description": "Knowledge of external organization roles and responsibilities"
+        },
+        {
+          "id": "K1251",
+          "type": "knowledge",
+          "description": "Knowledge of external referrals policies and procedures"
+        },
+        {
+          "id": "K1252",
+          "type": "knowledge",
+          "description": "Knowledge of high value asset characteristics"
+        },
+        {
+          "id": "K1254",
+          "type": "knowledge",
+          "description": "Knowledge of insider threat hub policies and procedures"
+        },
+        {
+          "id": "K1255",
+          "type": "knowledge",
+          "description": "Knowledge of insider threat hub operations"
+        },
+        {
+          "id": "K1256",
+          "type": "knowledge",
+          "description": "Knowledge of insider threat operational indicators"
+        },
+        {
+          "id": "K1257",
+          "type": "knowledge",
+          "description": "Knowledge of insider threat policies and procedures"
+        },
+        {
+          "id": "K1258",
+          "type": "knowledge",
+          "description": "Knowledge of insider threat tactics"
+        },
+        {
+          "id": "K1259",
+          "type": "knowledge",
+          "description": "Knowledge of insider threat targets"
+        },
+        {
+          "id": "K1260",
+          "type": "knowledge",
+          "description": "Knowledge of intelligence laws and regulations"
+        },
+        {
+          "id": "K1261",
+          "type": "knowledge",
+          "description": "Knowledge of known insider attacks"
+        },
+        {
+          "id": "K1262",
+          "type": "knowledge",
+          "description": "Knowledge of network endpoints"
+        },
+        {
+          "id": "K1263",
+          "type": "knowledge",
+          "description": "Knowledge of notification policies and procedures"
+        },
+        {
+          "id": "K1265",
+          "type": "knowledge",
+          "description": "Knowledge of organizational objectives, resources, and capabilities"
+        },
+        {
+          "id": "K1267",
+          "type": "knowledge",
+          "description": "Knowledge of previously referred potential insider threats"
+        },
+        {
+          "id": "K1268",
+          "type": "knowledge",
+          "description": "Knowledge of risk reduction metrics"
+        },
+        {
+          "id": "K1269",
+          "type": "knowledge",
+          "description": "Knowledge of security information and event management (SIEM) tools and techniques"
+        },
+        {
+          "id": "K1270",
+          "type": "knowledge",
+          "description": "Knowledge of suspicious activity response processes"
+        },
+        {
+          "id": "K1271",
+          "type": "knowledge",
+          "description": "Knowledge of system alert policies and procedures"
+        },
+        {
+          "id": "K1272",
+          "type": "knowledge",
+          "description": "Knowledge of system components"
+        },
+        {
+          "id": "K1273",
+          "type": "knowledge",
+          "description": "Knowledge of threat investigation policies and procedures"
+        },
+        {
+          "id": "K1274",
+          "type": "knowledge",
+          "description": "Knowledge of threat modeling tools and techniques"
+        },
+        {
+          "id": "K1275",
+          "type": "knowledge",
+          "description": "Knowledge of User Activity Monitoring (UAM) tools and techniques"
+        },
+        {
+          "id": "S0378",
+          "type": "skill",
+          "description": "Skill in decrypting information"
+        },
+        {
+          "id": "S0391",
+          "type": "skill",
+          "description": "Skill in creating technical documentation"
+        },
+        {
+          "id": "S0442",
+          "type": "skill",
+          "description": "Skill in collecting network data"
+        },
+        {
+          "id": "S0477",
+          "type": "skill",
+          "description": "Skill in identifying anomalous activity"
+        },
+        {
+          "id": "S0540",
+          "type": "skill",
+          "description": "Skill in identifying network threats"
+        },
+        {
+          "id": "S0558",
+          "type": "skill",
+          "description": "Skill in developing algorithms"
+        },
+        {
+          "id": "S0559",
+          "type": "skill",
+          "description": "Skill in performing data structure analysis"
+        },
+        {
+          "id": "S0579",
+          "type": "skill",
+          "description": "Skill in preparing reports"
+        },
+        {
+          "id": "S0588",
+          "type": "skill",
+          "description": "Skill in performing threat modeling"
+        },
+        {
+          "id": "S0610",
+          "type": "skill",
+          "description": "Skill in communicating effectively"
+        },
+        {
+          "id": "S0688",
+          "type": "skill",
+          "description": "Skill in performing network data analysis"
+        },
+        {
+          "id": "S0690",
+          "type": "skill",
+          "description": "Skill in performing midpoint collection data analysis"
+        },
+        {
+          "id": "S0728",
+          "type": "skill",
+          "description": "Skill in preparing briefings"
+        },
+        {
+          "id": "S0748",
+          "type": "skill",
+          "description": "Skill in querying data"
+        },
+        {
+          "id": "S0791",
+          "type": "skill",
+          "description": "Skill in presenting to an audience"
+        },
+        {
+          "id": "S0817",
+          "type": "skill",
+          "description": "Skill in building internal and external relationships"
+        },
+        {
+          "id": "S0821",
+          "type": "skill",
+          "description": "Skill in collaborating with internal and external stakeholders"
+        },
+        {
+          "id": "S0848",
+          "type": "skill",
+          "description": "Skill in performing behavioral analysis"
+        },
+        {
+          "id": "S0854",
+          "type": "skill",
+          "description": "Skill in performing data analysis"
+        },
+        {
+          "id": "S0866",
+          "type": "skill",
+          "description": "Skill in performing log file analysis"
+        },
+        {
+          "id": "S0874",
+          "type": "skill",
+          "description": "Skill in performing network traffic analysis"
+        },
+        {
+          "id": "S0890",
+          "type": "skill",
+          "description": "Skill in performing threat analysis"
+        },
+        {
+          "id": "S0896",
+          "type": "skill",
+          "description": "Skill in recognizing behavioral patterns"
+        },
+        {
+          "id": "S0900",
+          "type": "skill",
+          "description": "Skill in analyzing information from multiple sources"
+        },
+        {
+          "id": "S0902",
+          "type": "skill",
+          "description": "Skill in building relationships remotely and in person"
+        },
+        {
+          "id": "S0904",
+          "type": "skill",
+          "description": "Skill in correlating data from multiple tools"
+        },
+        {
+          "id": "S0905",
+          "type": "skill",
+          "description": "Skill in determining what information may helpful to a specific audience"
+        },
+        {
+          "id": "S0906",
+          "type": "skill",
+          "description": "Skill in identifying insider risk security gaps"
+        },
+        {
+          "id": "S0907",
+          "type": "skill",
+          "description": "Skill in identifying insider threats"
+        },
+        {
+          "id": "S0908",
+          "type": "skill",
+          "description": "Skill in determining the importance of assets"
+        },
+        {
+          "id": "S0909",
+          "type": "skill",
+          "description": "Skill in integrating information from multiple sources"
+        },
+        {
+          "id": "S0910",
+          "type": "skill",
+          "description": "Skill in performing cyberintelligence data analysis"
+        },
+        {
+          "id": "S0911",
+          "type": "skill",
+          "description": "Skill in performing data queries"
+        },
+        {
+          "id": "S0912",
+          "type": "skill",
+          "description": "Skill in performing human behavioral analysis"
+        },
+        {
+          "id": "S0913",
+          "type": "skill",
+          "description": "Skill in performing link analysis"
+        },
+        {
+          "id": "S0916",
+          "type": "skill",
+          "description": "Skill in recognizing recurring threat incidents"
+        }
+      ]
+    },
+    {
+      "id": "PD-WRL-006",
+      "title": "Threat Analysis",
+      "description": "Responsible for collecting, processing, analyzing, and disseminating cybersecurity threat assessments. Develops cybersecurity indicators to maintain awareness of the status of the highly dynamic operating environment.",
+      "tks": [
+        {
+          "id": "T0569",
+          "type": "task",
+          "description": "Answer requests for information"
+        },
+        {
+          "id": "T0685",
+          "type": "task",
+          "description": "Evaluate threat decision-making processes"
+        },
+        {
+          "id": "T0707",
+          "type": "task",
+          "description": "Generate requests for information"
+        },
+        {
+          "id": "T0718",
+          "type": "task",
+          "description": "Identify intelligence gaps and shortfalls"
+        },
+        {
+          "id": "T0751",
+          "type": "task",
+          "description": "Monitor open source websites for hostile content"
+        },
+        {
+          "id": "T0845",
+          "type": "task",
+          "description": "Identify cyber threat tactics and methodologies"
+        },
+        {
+          "id": "T1035",
+          "type": "task",
+          "description": "Determine how threat groups employ encryption"
+        },
+        {
+          "id": "T1053",
+          "type": "task",
+          "description": "Identify and characterize intrusion activities"
+        },
+        {
+          "id": "T1055",
+          "type": "task",
+          "description": "Determine if priority information requirements are satisfied"
+        },
+        {
+          "id": "T1640",
+          "type": "task",
+          "description": "Determine effectiveness of intelligence collection operations"
+        },
+        {
+          "id": "T1641",
+          "type": "task",
+          "description": "Recommend adjustments to intelligence collection strategies"
+        },
+        {
+          "id": "T1643",
+          "type": "task",
+          "description": "Develop common operational pictures"
+        },
+        {
+          "id": "T1644",
+          "type": "task",
+          "description": "Develop cyber operations indicators"
+        },
+        {
+          "id": "T1645",
+          "type": "task",
+          "description": "Coordinate all-source collection activities"
+        },
+        {
+          "id": "T1646",
+          "type": "task",
+          "description": "Validate all-source collection requirements and plans"
+        },
+        {
+          "id": "T1647",
+          "type": "task",
+          "description": "Develop priority information requirements"
+        },
+        {
+          "id": "T1651",
+          "type": "task",
+          "description": "Prepare threat and target briefings"
+        },
+        {
+          "id": "T1652",
+          "type": "task",
+          "description": "Prepare threat and target situational updates"
+        },
+        {
+          "id": "T1686",
+          "type": "task",
+          "description": "Identify intelligence requirements"
+        },
+        {
+          "id": "T1762",
+          "type": "task",
+          "description": "Modify collection requirements"
+        },
+        {
+          "id": "T1763",
+          "type": "task",
+          "description": "Determine effectiveness of collection requirements"
+        },
+        {
+          "id": "T1765",
+          "type": "task",
+          "description": "Monitor changes to designated cyber operations warning problem sets"
+        },
+        {
+          "id": "T1766",
+          "type": "task",
+          "description": "Prepare change reports for designated warning problem sets"
+        },
+        {
+          "id": "T1767",
+          "type": "task",
+          "description": "Monitor threat activities"
+        },
+        {
+          "id": "T1768",
+          "type": "task",
+          "description": "Prepare threat activity reports"
+        },
+        {
+          "id": "T1770",
+          "type": "task",
+          "description": "Report on adversarial activities that fulfill priority information requirements"
+        },
+        {
+          "id": "T1772",
+          "type": "task",
+          "description": "Identify indications and warnings of target communication changes"
+        },
+        {
+          "id": "T1775",
+          "type": "task",
+          "description": "Prepare cyber operations intelligence reports"
+        },
+        {
+          "id": "T1776",
+          "type": "task",
+          "description": "Prepare indications and warnings intelligence reports"
+        },
+        {
+          "id": "T1792",
+          "type": "task",
+          "description": "Assess effectiveness of intelligence production"
+        },
+        {
+          "id": "T1793",
+          "type": "task",
+          "description": "Assess effectiveness of intelligence reporting"
+        },
+        {
+          "id": "T1798",
+          "type": "task",
+          "description": "Provide intelligence analysis and support"
+        },
+        {
+          "id": "T1799",
+          "type": "task",
+          "description": "Notify appropriate personnel of imminent hostile intentions"
+        },
+        {
+          "id": "T1804",
+          "type": "task",
+          "description": "Prepare network intrusion reports"
+        },
+        {
+          "id": "T1835",
+          "type": "task",
+          "description": "Determine if intelligence requirements and collection plans are accurate"
+        },
+        {
+          "id": "K0018",
+          "type": "knowledge",
+          "description": "Knowledge of encryption algorithms"
+        },
+        {
+          "id": "K0480",
+          "type": "knowledge",
+          "description": "Knowledge of malware"
+        },
+        {
+          "id": "K0655",
+          "type": "knowledge",
+          "description": "Knowledge of intelligence fusion"
+        },
+        {
+          "id": "K0658",
+          "type": "knowledge",
+          "description": "Knowledge of cognitive biases"
+        },
+        {
+          "id": "K0674",
+          "type": "knowledge",
+          "description": "Knowledge of computer networking protocols"
+        },
+        {
+          "id": "K0675",
+          "type": "knowledge",
+          "description": "Knowledge of risk management processes"
+        },
+        {
+          "id": "K0676",
+          "type": "knowledge",
+          "description": "Knowledge of cybersecurity laws and regulations"
+        },
+        {
+          "id": "K0677",
+          "type": "knowledge",
+          "description": "Knowledge of cybersecurity policies and procedures"
+        },
+        {
+          "id": "K0678",
+          "type": "knowledge",
+          "description": "Knowledge of privacy laws and regulations"
+        },
+        {
+          "id": "K0679",
+          "type": "knowledge",
+          "description": "Knowledge of privacy policies and procedures"
+        },
+        {
+          "id": "K0680",
+          "type": "knowledge",
+          "description": "Knowledge of cybersecurity principles and practices"
+        },
+        {
+          "id": "K0681",
+          "type": "knowledge",
+          "description": "Knowledge of privacy principles and practices"
+        },
+        {
+          "id": "K0682",
+          "type": "knowledge",
+          "description": "Knowledge of cybersecurity threats"
+        },
+        {
+          "id": "K0683",
+          "type": "knowledge",
+          "description": "Knowledge of cybersecurity vulnerabilities"
+        },
+        {
+          "id": "K0684",
+          "type": "knowledge",
+          "description": "Knowledge of cybersecurity threat characteristics"
+        },
+        {
+          "id": "K0689",
+          "type": "knowledge",
+          "description": "Knowledge of network infrastructure principles and practices"
+        },
+        {
+          "id": "K0690",
+          "type": "knowledge",
+          "description": "Knowledge of requirements analysis principles and practices"
+        },
+        {
+          "id": "K0697",
+          "type": "knowledge",
+          "description": "Knowledge of encryption algorithm capabilities and applications"
+        },
+        {
+          "id": "K0718",
+          "type": "knowledge",
+          "description": "Knowledge of network communications principles and practices"
+        },
+        {
+          "id": "K0719",
+          "type": "knowledge",
+          "description": "Knowledge of human-computer interaction (HCI) principles and practices"
+        },
+        {
+          "id": "K0751",
+          "type": "knowledge",
+          "description": "Knowledge of system threats"
+        },
+        {
+          "id": "K0752",
+          "type": "knowledge",
+          "description": "Knowledge of system vulnerabilities"
+        },
+        {
+          "id": "K0766",
+          "type": "knowledge",
+          "description": "Knowledge of data asset management principles and practices"
+        },
+        {
+          "id": "K0773",
+          "type": "knowledge",
+          "description": "Knowledge of telecommunications principles and practices"
+        },
+        {
+          "id": "K0786",
+          "type": "knowledge",
+          "description": "Knowledge of physical computer components"
+        },
+        {
+          "id": "K0787",
+          "type": "knowledge",
+          "description": "Knowledge of computer peripherals"
+        },
+        {
+          "id": "K0788",
+          "type": "knowledge",
+          "description": "Knowledge of adversarial tactics principles and practices"
+        },
+        {
+          "id": "K0789",
+          "type": "knowledge",
+          "description": "Knowledge of adversarial tactics tools and techniques"
+        },
+        {
+          "id": "K0790",
+          "type": "knowledge",
+          "description": "Knowledge of adversarial tactics policies and procedures"
+        },
+        {
+          "id": "K0792",
+          "type": "knowledge",
+          "description": "Knowledge of network configurations"
+        },
+        {
+          "id": "K0806",
+          "type": "knowledge",
+          "description": "Knowledge of machine virtualization tools and techniques"
+        },
+        {
+          "id": "K0812",
+          "type": "knowledge",
+          "description": "Knowledge of digital communication systems and software"
+        },
+        {
+          "id": "K0818",
+          "type": "knowledge",
+          "description": "Knowledge of new and emerging cybersecurity risks"
+        },
+        {
+          "id": "K0825",
+          "type": "knowledge",
+          "description": "Knowledge of threat vector characteristics"
+        },
+        {
+          "id": "K0831",
+          "type": "knowledge",
+          "description": "Knowledge of network attack vectors"
+        },
+        {
+          "id": "K0844",
+          "type": "knowledge",
+          "description": "Knowledge of cyber attack stages"
+        },
+        {
+          "id": "K0845",
+          "type": "knowledge",
+          "description": "Knowledge of cyber intrusion activity phases"
+        },
+        {
+          "id": "K0857",
+          "type": "knowledge",
+          "description": "Knowledge of malware analysis tools and techniques"
+        },
+        {
+          "id": "K0858",
+          "type": "knowledge",
+          "description": "Knowledge of virtual machine detection tools and techniques"
+        },
+        {
+          "id": "K0865",
+          "type": "knowledge",
+          "description": "Knowledge of data classification standards and best practices"
+        },
+        {
+          "id": "K0866",
+          "type": "knowledge",
+          "description": "Knowledge of data classification tools and techniques"
+        },
+        {
+          "id": "K0915",
+          "type": "knowledge",
+          "description": "Knowledge of network architecture principles and practices"
+        },
+        {
+          "id": "K0916",
+          "type": "knowledge",
+          "description": "Knowledge of malware analysis principles and practices"
+        },
+        {
+          "id": "K0925",
+          "type": "knowledge",
+          "description": "Knowledge of wireless communication tools and techniques"
+        },
+        {
+          "id": "K0926",
+          "type": "knowledge",
+          "description": "Knowledge of signal jamming tools and techniques"
+        },
+        {
+          "id": "K0934",
+          "type": "knowledge",
+          "description": "Knowledge of data classification policies and procedures"
+        },
+        {
+          "id": "K0960",
+          "type": "knowledge",
+          "description": "Knowledge of content management system (CMS) capabilities and applications"
+        },
+        {
+          "id": "K0969",
+          "type": "knowledge",
+          "description": "Knowledge of cyber-attack tools and techniques"
+        },
+        {
+          "id": "K0983",
+          "type": "knowledge",
+          "description": "Knowledge of computer networking principles and practices"
+        },
+        {
+          "id": "K0984",
+          "type": "knowledge",
+          "description": "Knowledge of web security principles and practices"
+        },
+        {
+          "id": "K0989",
+          "type": "knowledge",
+          "description": "Knowledge of intelligence information repositories"
+        },
+        {
+          "id": "K0990",
+          "type": "knowledge",
+          "description": "Knowledge of cyber operations principles and practices"
+        },
+        {
+          "id": "K0994",
+          "type": "knowledge",
+          "description": "Knowledge of denial and deception tools and techniques"
+        },
+        {
+          "id": "K1002",
+          "type": "knowledge",
+          "description": "Knowledge of supervisory control and data acquisition (SCADA) systems and software"
+        },
+        {
+          "id": "K1005",
+          "type": "knowledge",
+          "description": "Knowledge of intelligence collection capabilities and applications"
+        },
+        {
+          "id": "K1007",
+          "type": "knowledge",
+          "description": "Knowledge of intelligence requirements tasking systems and software"
+        },
+        {
+          "id": "K1008",
+          "type": "knowledge",
+          "description": "Knowledge of intelligence support activities"
+        },
+        {
+          "id": "K1009",
+          "type": "knowledge",
+          "description": "Knowledge of threat intelligence principles and practices"
+        },
+        {
+          "id": "K1010",
+          "type": "knowledge",
+          "description": "Knowledge of intelligence policies and procedures"
+        },
+        {
+          "id": "K1011",
+          "type": "knowledge",
+          "description": "Knowledge of network addressing principles and practices"
+        },
+        {
+          "id": "K1014",
+          "type": "knowledge",
+          "description": "Knowledge of network security principles and practices"
+        },
+        {
+          "id": "K1019",
+          "type": "knowledge",
+          "description": "Knowledge of operations security (OPSEC) principles and practices"
+        },
+        {
+          "id": "K1025",
+          "type": "knowledge",
+          "description": "Knowledge of decision-making policies and procedures"
+        },
+        {
+          "id": "K1028",
+          "type": "knowledge",
+          "description": "Knowledge of target development principles and practices"
+        },
+        {
+          "id": "K1035",
+          "type": "knowledge",
+          "description": "Knowledge of target research tools and techniques"
+        },
+        {
+          "id": "K1049",
+          "type": "knowledge",
+          "description": "Knowledge of routing protocols"
+        },
+        {
+          "id": "K1059",
+          "type": "knowledge",
+          "description": "Knowledge of request for information processes"
+        },
+        {
+          "id": "K1066",
+          "type": "knowledge",
+          "description": "Knowledge of threat behaviors"
+        },
+        {
+          "id": "K1067",
+          "type": "knowledge",
+          "description": "Knowledge of target behaviors"
+        },
+        {
+          "id": "K1068",
+          "type": "knowledge",
+          "description": "Knowledge of threat systems and software"
+        },
+        {
+          "id": "K1069",
+          "type": "knowledge",
+          "description": "Knowledge of virtual machine tools and technologies"
+        },
+        {
+          "id": "K1100",
+          "type": "knowledge",
+          "description": "Knowledge of analytical tools and techniques"
+        },
+        {
+          "id": "K1101",
+          "type": "knowledge",
+          "description": "Knowledge of analytics"
+        },
+        {
+          "id": "K1109",
+          "type": "knowledge",
+          "description": "Knowledge of virtual collaborative workspace tools and techniques"
+        },
+        {
+          "id": "K1113",
+          "type": "knowledge",
+          "description": "Knowledge of blue force tracking"
+        },
+        {
+          "id": "K1197",
+          "type": "knowledge",
+          "description": "Knowledge of priority intelligence requirements"
+        },
+        {
+          "id": "S0111",
+          "type": "skill",
+          "description": "Skill in interfacing with customers"
+        },
+        {
+          "id": "S0194",
+          "type": "skill",
+          "description": "Skill in conducting non-attributable research"
+        },
+        {
+          "id": "S0385",
+          "type": "skill",
+          "description": "Skill in communicating complex concepts"
+        },
+        {
+          "id": "S0430",
+          "type": "skill",
+          "description": "Skill in collaborating with others"
+        },
+        {
+          "id": "S0433",
+          "type": "skill",
+          "description": "Skill in creating analytics"
+        },
+        {
+          "id": "S0434",
+          "type": "skill",
+          "description": "Skill in extrapolating from incomplete data sets"
+        },
+        {
+          "id": "S0435",
+          "type": "skill",
+          "description": "Skill in analyzing large data sets"
+        },
+        {
+          "id": "S0436",
+          "type": "skill",
+          "description": "Skill in creating target intelligence products"
+        },
+        {
+          "id": "S0438",
+          "type": "skill",
+          "description": "Skill in functioning effectively in a dynamic, fast-paced environment"
+        },
+        {
+          "id": "S0443",
+          "type": "skill",
+          "description": "Skill in mitigating cognitive biases"
+        },
+        {
+          "id": "S0444",
+          "type": "skill",
+          "description": "Skill in mitigating deception in reporting and analysis"
+        },
+        {
+          "id": "S0446",
+          "type": "skill",
+          "description": "Skill in mimicking threat actors"
+        },
+        {
+          "id": "S0472",
+          "type": "skill",
+          "description": "Skill in developing virtual machines"
+        },
+        {
+          "id": "S0473",
+          "type": "skill",
+          "description": "Skill in maintaining virtual machines"
+        },
+        {
+          "id": "S0494",
+          "type": "skill",
+          "description": "Skill in performing operational environment analysis"
+        },
+        {
+          "id": "S0505",
+          "type": "skill",
+          "description": "Skill in performing intrusion data analysis"
+        },
+        {
+          "id": "S0506",
+          "type": "skill",
+          "description": "Skill in identifying customer information needs"
+        },
+        {
+          "id": "S0509",
+          "type": "skill",
+          "description": "Skill in evaluating security products"
+        },
+        {
+          "id": "S0511",
+          "type": "skill",
+          "description": "Skill in establishing priorities"
+        },
+        {
+          "id": "S0512",
+          "type": "skill",
+          "description": "Skill in extracting metadata"
+        },
+        {
+          "id": "S0514",
+          "type": "skill",
+          "description": "Skill in preparing operational environments"
+        },
+        {
+          "id": "S0516",
+          "type": "skill",
+          "description": "Skill in performing threat emulation tactics"
+        },
+        {
+          "id": "S0517",
+          "type": "skill",
+          "description": "Skill in anticipating threats"
+        },
+        {
+          "id": "S0535",
+          "type": "skill",
+          "description": "Skill in performing threat factor analysis"
+        },
+        {
+          "id": "S0537",
+          "type": "skill",
+          "description": "Skill in designing wireless communications systems"
+        },
+        {
+          "id": "S0540",
+          "type": "skill",
+          "description": "Skill in identifying network threats"
+        },
+        {
+          "id": "S0555",
+          "type": "skill",
+          "description": "Skill in performing capabilities analysis"
+        },
+        {
+          "id": "S0556",
+          "type": "skill",
+          "description": "Skill in performing requirements analysis"
+        },
+        {
+          "id": "S0579",
+          "type": "skill",
+          "description": "Skill in preparing reports"
+        },
+        {
+          "id": "S0600",
+          "type": "skill",
+          "description": "Skill in collecting relevant data from a variety of sources"
+        },
+        {
+          "id": "S0633",
+          "type": "skill",
+          "description": "Skill in developing position qualification requirements"
+        },
+        {
+          "id": "S0673",
+          "type": "skill",
+          "description": "Skill in translating operational requirements into security controls"
+        },
+        {
+          "id": "S0696",
+          "type": "skill",
+          "description": "Skill in conducting deep web research"
+        },
+        {
+          "id": "S0702",
+          "type": "skill",
+          "description": "Skill in defining an operational environment"
+        },
+        {
+          "id": "S0704",
+          "type": "skill",
+          "description": "Skill in performing target analysis"
+        },
+        {
+          "id": "S0709",
+          "type": "skill",
+          "description": "Skill in developing analytics"
+        },
+        {
+          "id": "S0712",
+          "type": "skill",
+          "description": "Skill in evaluating data source quality"
+        },
+        {
+          "id": "S0713",
+          "type": "skill",
+          "description": "Skill in evaluating information quality"
+        },
+        {
+          "id": "S0718",
+          "type": "skill",
+          "description": "Skill in identifying cybersecurity threats"
+        },
+        {
+          "id": "S0719",
+          "type": "skill",
+          "description": "Skill in identifying intelligence gaps"
+        },
+        {
+          "id": "S0724",
+          "type": "skill",
+          "description": "Skill in managing client relationships"
+        },
+        {
+          "id": "S0728",
+          "type": "skill",
+          "description": "Skill in preparing briefings"
+        },
+        {
+          "id": "S0748",
+          "type": "skill",
+          "description": "Skill in querying data"
+        },
+        {
+          "id": "S0751",
+          "type": "skill",
+          "description": "Skill in conducting open-source searches"
+        },
+        {
+          "id": "S0756",
+          "type": "skill",
+          "description": "Skill in incorporating feedback"
+        },
+        {
+          "id": "S0765",
+          "type": "skill",
+          "description": "Skill in converting intelligence requirements into intelligence production tasks"
+        },
+        {
+          "id": "S0777",
+          "type": "skill",
+          "description": "Skill in developing collection strategies"
+        },
+        {
+          "id": "S0779",
+          "type": "skill",
+          "description": "Skill in determining information requirements"
+        },
+        {
+          "id": "S0791",
+          "type": "skill",
+          "description": "Skill in presenting to an audience"
+        },
+        {
+          "id": "S0869",
+          "type": "skill",
+          "description": "Skill in performing metadata analysis"
+        },
+        {
+          "id": "S0876",
+          "type": "skill",
+          "description": "Skill in performing nodal analysis"
+        }
+      ]
+    },
+    {
+      "id": "PD-WRL-007",
+      "title": "Vulnerability Analysis",
+      "description": "Responsible for assessing systems and networks to identify deviations from acceptable configurations, enclave policy, or local policy. Measure effectiveness of defense-in-depth architecture against known vulnerabilities.",
+      "tks": [
+        {
+          "id": "T1041",
+          "type": "task",
+          "description": "Determine impact of software configurations"
+        },
+        {
+          "id": "T1069",
+          "type": "task",
+          "description": "Evaluate organizational cybersecurity policy regulatory compliance"
+        },
+        {
+          "id": "T1070",
+          "type": "task",
+          "description": "Evaluate organizational cybersecurity policy alignment"
+        },
+        {
+          "id": "T1079",
+          "type": "task",
+          "description": "Develop cybersecurity risk profiles"
+        },
+        {
+          "id": "T1084",
+          "type": "task",
+          "description": "Identify anomalous network activity"
+        },
+        {
+          "id": "T1091",
+          "type": "task",
+          "description": "Perform authorized penetration testing on enterprise network assets"
+        },
+        {
+          "id": "T1118",
+          "type": "task",
+          "description": "Identify vulnerabilities"
+        },
+        {
+          "id": "T1119",
+          "type": "task",
+          "description": "Recommend vulnerability remediation strategies"
+        },
+        {
+          "id": "T1229",
+          "type": "task",
+          "description": "Maintain deployable cyber defense audit toolkits"
+        },
+        {
+          "id": "T1279",
+          "type": "task",
+          "description": "Prepare audit reports"
+        },
+        {
+          "id": "T1341",
+          "type": "task",
+          "description": "Perform required reviews"
+        },
+        {
+          "id": "T1489",
+          "type": "task",
+          "description": "Correlate incident data"
+        },
+        {
+          "id": "T1619",
+          "type": "task",
+          "description": "Perform risk and vulnerability assessments"
+        },
+        {
+          "id": "T1620",
+          "type": "task",
+          "description": "Recommend cost-effective security controls"
+        },
+        {
+          "id": "K0068",
+          "type": "knowledge",
+          "description": "Knowledge of programming language structures and logic"
+        },
+        {
+          "id": "K0674",
+          "type": "knowledge",
+          "description": "Knowledge of computer networking protocols"
+        },
+        {
+          "id": "K0675",
+          "type": "knowledge",
+          "description": "Knowledge of risk management processes"
+        },
+        {
+          "id": "K0676",
+          "type": "knowledge",
+          "description": "Knowledge of cybersecurity laws and regulations"
+        },
+        {
+          "id": "K0677",
+          "type": "knowledge",
+          "description": "Knowledge of cybersecurity policies and procedures"
+        },
+        {
+          "id": "K0678",
+          "type": "knowledge",
+          "description": "Knowledge of privacy laws and regulations"
+        },
+        {
+          "id": "K0679",
+          "type": "knowledge",
+          "description": "Knowledge of privacy policies and procedures"
+        },
+        {
+          "id": "K0680",
+          "type": "knowledge",
+          "description": "Knowledge of cybersecurity principles and practices"
+        },
+        {
+          "id": "K0681",
+          "type": "knowledge",
+          "description": "Knowledge of privacy principles and practices"
+        },
+        {
+          "id": "K0682",
+          "type": "knowledge",
+          "description": "Knowledge of cybersecurity threats"
+        },
+        {
+          "id": "K0683",
+          "type": "knowledge",
+          "description": "Knowledge of cybersecurity vulnerabilities"
+        },
+        {
+          "id": "K0684",
+          "type": "knowledge",
+          "description": "Knowledge of cybersecurity threat characteristics"
+        },
+        {
+          "id": "K0685",
+          "type": "knowledge",
+          "description": "Knowledge of access control principles and practices"
+        },
+        {
+          "id": "K0686",
+          "type": "knowledge",
+          "description": "Knowledge of authentication and authorization tools and techniques"
+        },
+        {
+          "id": "K0688",
+          "type": "knowledge",
+          "description": "Knowledge of common application vulnerabilities"
+        },
+        {
+          "id": "K0698",
+          "type": "knowledge",
+          "description": "Knowledge of cryptographic key management principles and practices"
+        },
+        {
+          "id": "K0701",
+          "type": "knowledge",
+          "description": "Knowledge of data backup and recovery policies and procedures"
+        },
+        {
+          "id": "K0710",
+          "type": "knowledge",
+          "description": "Knowledge of enterprise cybersecurity architecture principles and practices"
+        },
+        {
+          "id": "K0716",
+          "type": "knowledge",
+          "description": "Knowledge of host access control (HAC) systems and software"
+        },
+        {
+          "id": "K0717",
+          "type": "knowledge",
+          "description": "Knowledge of network access control (NAC) systems and software"
+        },
+        {
+          "id": "K0728",
+          "type": "knowledge",
+          "description": "Knowledge of Confidentiality, Integrity and Availability (CIA) principles and practices"
+        },
+        {
+          "id": "K0729",
+          "type": "knowledge",
+          "description": "Knowledge of non-repudiation principles and practices"
+        },
+        {
+          "id": "K0730",
+          "type": "knowledge",
+          "description": "Knowledge of cyber safety principles and practices"
+        },
+        {
+          "id": "K0742",
+          "type": "knowledge",
+          "description": "Knowledge of identity and access management (IAM) principles and practices"
+        },
+        {
+          "id": "K0751",
+          "type": "knowledge",
+          "description": "Knowledge of system threats"
+        },
+        {
+          "id": "K0752",
+          "type": "knowledge",
+          "description": "Knowledge of system vulnerabilities"
+        },
+        {
+          "id": "K0760",
+          "type": "knowledge",
+          "description": "Knowledge of server diagnostic tools and techniques"
+        },
+        {
+          "id": "K0761",
+          "type": "knowledge",
+          "description": "Knowledge of Fault Detection and Diagnostics (FDD) tools and techniques"
+        },
+        {
+          "id": "K0770",
+          "type": "knowledge",
+          "description": "Knowledge of system administration principles and practices"
+        },
+        {
+          "id": "K0778",
+          "type": "knowledge",
+          "description": "Knowledge of enterprise information technology (IT) architecture principles and practices"
+        },
+        {
+          "id": "K0779",
+          "type": "knowledge",
+          "description": "Knowledge of systems engineering processes"
+        },
+        {
+          "id": "K0783",
+          "type": "knowledge",
+          "description": "Knowledge of network attack characteristics"
+        },
+        {
+          "id": "K0791",
+          "type": "knowledge",
+          "description": "Knowledge of defense-in-depth principles and practices"
+        },
+        {
+          "id": "K0797",
+          "type": "knowledge",
+          "description": "Knowledge of ethical hacking tools and techniques"
+        },
+        {
+          "id": "K0813",
+          "type": "knowledge",
+          "description": "Knowledge of interpreted and compiled programming language characteristics"
+        },
+        {
+          "id": "K0832",
+          "type": "knowledge",
+          "description": "Knowledge of cyberattack characteristics"
+        },
+        {
+          "id": "K0833",
+          "type": "knowledge",
+          "description": "Knowledge of cyberattack actor characteristics"
+        },
+        {
+          "id": "K0837",
+          "type": "knowledge",
+          "description": "Knowledge of hardening tools and techniques"
+        },
+        {
+          "id": "K0844",
+          "type": "knowledge",
+          "description": "Knowledge of cyber attack stages"
+        },
+        {
+          "id": "K0845",
+          "type": "knowledge",
+          "description": "Knowledge of cyber intrusion activity phases"
+        },
+        {
+          "id": "K0865",
+          "type": "knowledge",
+          "description": "Knowledge of data classification standards and best practices"
+        },
+        {
+          "id": "K0866",
+          "type": "knowledge",
+          "description": "Knowledge of data classification tools and techniques"
+        },
+        {
+          "id": "K0870",
+          "type": "knowledge",
+          "description": "Knowledge of enterprise architecture (EA) reference models and frameworks"
+        },
+        {
+          "id": "K0871",
+          "type": "knowledge",
+          "description": "Knowledge of enterprise architecture (EA) principles and practices"
+        },
+        {
+          "id": "K0879",
+          "type": "knowledge",
+          "description": "Knowledge of industry cybersecurity models and frameworks"
+        },
+        {
+          "id": "K0880",
+          "type": "knowledge",
+          "description": "Knowledge of access control models and frameworks"
+        },
+        {
+          "id": "K0882",
+          "type": "knowledge",
+          "description": "Knowledge of ethical hacking principles and practices"
+        },
+        {
+          "id": "K0891",
+          "type": "knowledge",
+          "description": "Knowledge of the Open Systems Interconnect (OSI) reference model"
+        },
+        {
+          "id": "K0915",
+          "type": "knowledge",
+          "description": "Knowledge of network architecture principles and practices"
+        },
+        {
+          "id": "K0924",
+          "type": "knowledge",
+          "description": "Knowledge of network analysis tools and techniques"
+        },
+        {
+          "id": "K0934",
+          "type": "knowledge",
+          "description": "Knowledge of data classification policies and procedures"
+        },
+        {
+          "id": "K0939",
+          "type": "knowledge",
+          "description": "Knowledge of packet-level analysis tools and techniques"
+        },
+        {
+          "id": "K0942",
+          "type": "knowledge",
+          "description": "Knowledge of cryptology principles and practices"
+        },
+        {
+          "id": "K0955",
+          "type": "knowledge",
+          "description": "Knowledge of penetration testing principles and practices"
+        },
+        {
+          "id": "K0956",
+          "type": "knowledge",
+          "description": "Knowledge of penetration testing tools and techniques"
+        },
+        {
+          "id": "K0969",
+          "type": "knowledge",
+          "description": "Knowledge of cyber-attack tools and techniques"
+        },
+        {
+          "id": "K0983",
+          "type": "knowledge",
+          "description": "Knowledge of computer networking principles and practices"
+        },
+        {
+          "id": "K1014",
+          "type": "knowledge",
+          "description": "Knowledge of network security principles and practices"
+        },
+        {
+          "id": "K1076",
+          "type": "knowledge",
+          "description": "Knowledge of risk scoring principles and practices"
+        },
+        {
+          "id": "K1079",
+          "type": "knowledge",
+          "description": "Knowledge of web application security risks"
+        },
+        {
+          "id": "K1087",
+          "type": "knowledge",
+          "description": "Knowledge of social engineering tools and techniques"
+        },
+        {
+          "id": "K1129",
+          "type": "knowledge",
+          "description": "Knowledge of cyber defense auditing laws and regulations"
+        },
+        {
+          "id": "K1130",
+          "type": "knowledge",
+          "description": "Knowledge of cyber defense auditing policies and practices"
+        },
+        {
+          "id": "K1182",
+          "type": "knowledge",
+          "description": "Knowledge of organizational cybersecurity policies and configurations"
+        },
+        {
+          "id": "S0483",
+          "type": "skill",
+          "description": "Skill in identifying software communications vulnerabilities"
+        },
+        {
+          "id": "S0492",
+          "type": "skill",
+          "description": "Skill in performing threat environment analysis"
+        },
+        {
+          "id": "S0532",
+          "type": "skill",
+          "description": "Skill in analyzing software configurations"
+        },
+        {
+          "id": "S0543",
+          "type": "skill",
+          "description": "Skill in scanning for vulnerabilities"
+        },
+        {
+          "id": "S0544",
+          "type": "skill",
+          "description": "Skill in recognizing vulnerabilities"
+        },
+        {
+          "id": "S0572",
+          "type": "skill",
+          "description": "Skill in detecting host- and network-based intrusions"
+        },
+        {
+          "id": "S0574",
+          "type": "skill",
+          "description": "Skill in developing security system controls"
+        },
+        {
+          "id": "S0578",
+          "type": "skill",
+          "description": "Skill in evaluating security designs"
+        },
+        {
+          "id": "S0588",
+          "type": "skill",
+          "description": "Skill in performing threat modeling"
+        },
+        {
+          "id": "S0591",
+          "type": "skill",
+          "description": "Skill in performing social engineering"
+        },
+        {
+          "id": "S0597",
+          "type": "skill",
+          "description": "Skill in writing code in a currently supported programming language"
+        },
+        {
+          "id": "S0641",
+          "type": "skill",
+          "description": "Skill in reviewing logs"
+        },
+        {
+          "id": "S0642",
+          "type": "skill",
+          "description": "Skill in identifying evidence of past intrusions"
+        },
+        {
+          "id": "S0656",
+          "type": "skill",
+          "description": "Skill in assessing application vulnerabilities"
+        },
+        {
+          "id": "S0675",
+          "type": "skill",
+          "description": "Skill in optimizing system performance"
+        },
+        {
+          "id": "S0686",
+          "type": "skill",
+          "description": "Skill in performing risk assessments"
+        },
+        {
+          "id": "S0688",
+          "type": "skill",
+          "description": "Skill in performing network data analysis"
+        },
+        {
+          "id": "S0804",
+          "type": "skill",
+          "description": "Skill in assessing an organization's threat environment"
+        }
+      ]
+    }
+  ]
+}

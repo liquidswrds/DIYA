@@ -1,0 +1,753 @@
+{
+  "source": "Wazuh Dashboard UI workflows mapped to NICE PROTECTION and DEFENSE TKS items (Rev 1)",
+  "tool": "wazuh",
+  "tasks": [
+    {
+      "id": "TASK-001",
+      "name": "Authenticate and access Wazuh Dashboard",
+      "description": "Log into the Wazuh Dashboard using credentials to establish an authenticated session before performing security monitoring tasks.",
+      "page": "Overview",
+      "steps": [
+        "Navigate to Wazuh Dashboard login page",
+        "Locate the username input field",
+        "Enter username credentials",
+        "Locate the password input field",
+        "Enter password credentials",
+        "Submit the login form",
+        "Verify successful authentication and redirect to dashboard"
+      ],
+      "targetElement": "login form fields and submit button",
+      "completionIndicator": "Redirected to Wazuh home page after successful login",
+      "tks": [
+        "K0680",
+        "K0685",
+        "K0742"
+      ]
+    },
+    {
+      "id": "TASK-002",
+      "name": "Review threat hunting overview",
+      "description": "Navigate to the Threat Hunting module to examine alert summaries, severity distributions, and recent event trends for situational awareness.",
+      "page": "Threat Hunting",
+      "steps": [
+        "Navigate to Threat Hunting module page",
+        "Read the alert level distribution chart",
+        "Identify top alert categories",
+        "Review the events timeline",
+        "Check total alert counts by severity",
+        "Identify any critical or high severity alerts requiring attention"
+      ],
+      "targetElement": "threat hunting dashboard panels",
+      "completionIndicator": "Threat hunting overview displays with alert summaries and charts populated",
+      "tks": [
+        "K0684",
+        "K0732",
+        "K0783",
+        "K0789",
+        "K0924",
+        "S0572",
+        "S0600",
+        "S0904"
+      ]
+    },
+    {
+      "id": "TASK-003",
+      "name": "Filter and search threat hunting events",
+      "description": "Apply search filters on the Threat Hunting page to narrow down alerts by agent, rule group, severity level, or time range for focused investigation.",
+      "page": "Threat Hunting",
+      "steps": [
+        "Navigate to Threat Hunting page",
+        "Locate the search/filter bar",
+        "Enter a search query or select filter criteria",
+        "Apply time range filter",
+        "Review filtered results in the events table",
+        "Identify patterns in filtered events"
+      ],
+      "targetElement": "search bar and filter controls",
+      "completionIndicator": "Events table updates to show filtered results matching criteria",
+      "tks": [
+        "K0732",
+        "K0816",
+        "K0924",
+        "S0572",
+        "S0600",
+        "S0892",
+        "S0904"
+      ]
+    },
+    {
+      "id": "TASK-004",
+      "name": "Monitor agent status and health",
+      "description": "Navigate to the Agents page to review the status of connected agents, identify disconnected agents, and monitor agent health metrics.",
+      "page": "Agents",
+      "steps": [
+        "Navigate to Agents preview page",
+        "Read the agent status summary (active, disconnected, never connected)",
+        "Identify agent counts by operating system",
+        "Review the agents table with connection status",
+        "Sort or filter agents by status",
+        "Identify any disconnected or problematic agents"
+      ],
+      "targetElement": "agent status panels and agents table",
+      "completionIndicator": "Agent overview displays with status counts and agent listing populated",
+      "tks": [
+        "K0674",
+        "K0848",
+        "K0924",
+        "S0600",
+        "S0645"
+      ]
+    },
+    {
+      "id": "TASK-005",
+      "name": "Investigate individual agent details",
+      "description": "Select a specific agent from the Agents list to examine its detailed status, configuration, running processes, and security events.",
+      "page": "Agents",
+      "steps": [
+        "Navigate to Agents page",
+        "Locate a specific agent in the table",
+        "Click the agent to open its detail view",
+        "Review agent metadata (OS, IP, version, last keep-alive)",
+        "Navigate through agent detail tabs",
+        "Review agent-specific security events"
+      ],
+      "targetElement": "agent row in agents table",
+      "completionIndicator": "Agent detail panel opens showing metadata and agent-specific information",
+      "tks": [
+        "K0674",
+        "K0848",
+        "K0924",
+        "S0600",
+        "S0645"
+      ]
+    },
+    {
+      "id": "TASK-006",
+      "name": "Review file integrity monitoring alerts",
+      "description": "Navigate to the File Integrity Monitoring module to examine file change events, identify unauthorized modifications, and review FIM statistics.",
+      "page": "File Integrity Monitoring",
+      "steps": [
+        "Navigate to File Integrity Monitoring module page",
+        "Read the file integrity events summary",
+        "Identify top agents with file changes",
+        "Review the actions distribution (added, modified, deleted)",
+        "Examine the events timeline for change patterns",
+        "Identify any suspicious file modifications"
+      ],
+      "targetElement": "file integrity monitoring dashboard panels",
+      "completionIndicator": "FIM overview displays with file change statistics and event listings",
+      "tks": [
+        "K0732",
+        "K0844",
+        "K0849",
+        "K0924",
+        "S0572",
+        "S0600",
+        "S0614",
+        "S0642"
+      ]
+    },
+    {
+      "id": "TASK-007",
+      "name": "Filter file integrity monitoring events by action type",
+      "description": "Apply filters on the File Integrity Monitoring page to focus on specific file actions (added, modified, deleted) for targeted investigation.",
+      "page": "File Integrity Monitoring",
+      "steps": [
+        "Navigate to File Integrity Monitoring page",
+        "Locate filter controls",
+        "Filter by action type (added, modified, or deleted)",
+        "Apply the filter",
+        "Review the filtered file integrity events",
+        "Cross-reference affected files with known sensitive paths"
+      ],
+      "targetElement": "filter controls and events table",
+      "completionIndicator": "Events table updates to show only file events matching the selected action type",
+      "tks": [
+        "K0732",
+        "K0849",
+        "K0924",
+        "S0600",
+        "S0614",
+        "S0642"
+      ]
+    },
+    {
+      "id": "TASK-008",
+      "name": "Review vulnerability detection overview",
+      "description": "Navigate to the Vulnerability Detection module to examine detected software vulnerabilities, their severity, and affected agents.",
+      "page": "Vulnerability Detection",
+      "steps": [
+        "Navigate to Vulnerability Detection module page",
+        "Read the vulnerability severity distribution",
+        "Identify top affected agents",
+        "Review the most critical vulnerabilities listed",
+        "Check CVE references for identified vulnerabilities",
+        "Identify remediation priorities based on severity"
+      ],
+      "targetElement": "vulnerability detection dashboard panels",
+      "completionIndicator": "Vulnerability detection overview displays with severity distribution and vulnerability listings",
+      "tks": [
+        "K0682",
+        "K0688",
+        "K0723",
+        "K0924",
+        "S0544",
+        "S0614"
+      ]
+    },
+    {
+      "id": "TASK-009",
+      "name": "Search vulnerabilities by CVE",
+      "description": "Use the search functionality on the Vulnerability Detection page to find specific CVE entries and assess their impact across monitored agents.",
+      "page": "Vulnerability Detection",
+      "steps": [
+        "Navigate to Vulnerability Detection page",
+        "Locate the search input",
+        "Enter a CVE identifier or keyword",
+        "Submit the search query",
+        "Review matching vulnerability entries",
+        "Identify affected agents and severity for matched CVEs"
+      ],
+      "targetElement": "search input on vulnerability detection page",
+      "completionIndicator": "Vulnerability results filtered to show matching CVE entries with agent impact",
+      "tks": [
+        "K0682",
+        "K0688",
+        "K0723",
+        "K0924",
+        "S0544",
+        "S0614",
+        "S0688"
+      ]
+    },
+    {
+      "id": "TASK-010",
+      "name": "Navigate Wazuh main dashboard overview",
+      "description": "Use the Wazuh main overview page to get a high-level summary of the security posture including agent status, alert levels, and module summaries.",
+      "page": "Overview",
+      "steps": [
+        "Navigate to Wazuh main overview page",
+        "Read the agent status summary widget",
+        "Review the alert level summary",
+        "Identify available security modules",
+        "Navigate between module cards",
+        "Identify any modules showing critical alerts"
+      ],
+      "targetElement": "main dashboard overview widgets",
+      "completionIndicator": "Main overview page displays with agent and alert summary widgets populated",
+      "tks": [
+        "K0848",
+        "K0924",
+        "S0600",
+        "S0645",
+        "S0904"
+      ]
+    },
+    {
+      "id": "TASK-011",
+      "name": "Detect potential intrusion via threat hunting correlation",
+      "description": "Use the Threat Hunting page to correlate multiple alerts across agents and time periods to identify potential intrusion patterns.",
+      "page": "Threat Hunting",
+      "steps": [
+        "Navigate to Threat Hunting page",
+        "Set time range to investigation period",
+        "Filter for high-severity alerts (level 10+)",
+        "Review alert rule groups for attack patterns",
+        "Cross-reference alerts across multiple agents",
+        "Identify correlated events indicating potential intrusion"
+      ],
+      "targetElement": "events table and filter controls",
+      "completionIndicator": "Correlated high-severity events identified across agents",
+      "tks": [
+        "K0684",
+        "K0688",
+        "K0732",
+        "K0783",
+        "K0789",
+        "K0831",
+        "K0844",
+        "K0924",
+        "S0572",
+        "S0614",
+        "S0627",
+        "S0904"
+      ]
+    },
+    {
+      "id": "TASK-012",
+      "name": "Analyze alert trends over time",
+      "description": "Use time-based visualizations on the Threat Hunting page to identify changes in alert patterns, detecting anomalies or escalation trends.",
+      "page": "Threat Hunting",
+      "steps": [
+        "Navigate to Threat Hunting page",
+        "Locate the events timeline chart",
+        "Adjust the time range for analysis",
+        "Examine alert frequency patterns over time",
+        "Compare current patterns to baseline activity",
+        "Identify anomalous spikes or trend changes"
+      ],
+      "targetElement": "events timeline chart and time range selector",
+      "completionIndicator": "Alert trends over time are visible and comparable for anomaly detection",
+      "tks": [
+        "K0816",
+        "K0848",
+        "K0924",
+        "S0600",
+        "S0892",
+        "S0904"
+      ]
+    },
+    {
+      "id": "TASK-013",
+      "name": "Investigate unauthorized file changes",
+      "description": "Use File Integrity Monitoring to investigate unauthorized file modifications on critical systems by analyzing FIM events, file paths, and change details.",
+      "page": "File Integrity Monitoring",
+      "steps": [
+        "Navigate to File Integrity Monitoring page",
+        "Filter for modified or deleted files",
+        "Focus on critical system directories",
+        "Review file change details (what changed, when, by whom)",
+        "Cross-reference changes with authorized change windows",
+        "Determine if changes indicate compromise"
+      ],
+      "targetElement": "FIM events table and detail panels",
+      "completionIndicator": "Unauthorized file modifications identified with change details visible",
+      "tks": [
+        "K0688",
+        "K0732",
+        "K0844",
+        "K0849",
+        "K0924",
+        "S0572",
+        "S0614",
+        "S0642"
+      ]
+    },
+    {
+      "id": "TASK-014",
+      "name": "Prioritize vulnerability remediation",
+      "description": "Use the Vulnerability Detection page to prioritize remediation efforts by analyzing vulnerability severity, exploit availability, and affected agent counts.",
+      "page": "Vulnerability Detection",
+      "steps": [
+        "Navigate to Vulnerability Detection page",
+        "Sort vulnerabilities by severity (critical first)",
+        "Identify vulnerabilities affecting the most agents",
+        "Review CVE details for exploit availability",
+        "Cross-reference with organizational asset criticality",
+        "Generate a remediation priority list"
+      ],
+      "targetElement": "vulnerability table with sorting controls",
+      "completionIndicator": "Vulnerabilities sorted and prioritized for remediation action",
+      "tks": [
+        "K0675",
+        "K0682",
+        "K0688",
+        "K0723",
+        "K0924",
+        "S0080",
+        "S0544",
+        "S0614"
+      ]
+    },
+    {
+      "id": "TASK-015",
+      "name": "Configure time range for analysis",
+      "description": "Adjust the global time range selector on any Wazuh page to focus analysis on a specific incident window or reporting period.",
+      "page": "Overview",
+      "steps": [
+        "Locate the time range selector in the top bar",
+        "Open the time range picker",
+        "Set the start date/time",
+        "Set the end date/time",
+        "Apply the time range",
+        "Verify dashboard data updates to reflect the new time window"
+      ],
+      "targetElement": "time range selector control",
+      "completionIndicator": "Dashboard data updates to display only data within the specified time range",
+      "tks": [
+        "K0724",
+        "K0924",
+        "S0593",
+        "S0600"
+      ]
+    },
+    {
+      "id": "TASK-016",
+      "name": "Review configuration assessment scan results",
+      "description": "Navigate to the Configuration Assessment module to review SCA scan results, examining pass/fail checks and configuration compliance status for a selected agent.",
+      "page": "Configuration Assessment",
+      "steps": [
+        "Navigate to Configuration Assessment module page",
+        "Observe the tablist with Dashboard, Inventory, and Events tabs",
+        "Click the 'Select agent' button or 'Explore agent' button to choose an agent",
+        "Select an agent from the agent list",
+        "Review the Dashboard tab with SCA scan summaries",
+        "Switch to the Inventory tab to view detailed pass/fail check results",
+        "Identify failed configuration checks requiring remediation"
+      ],
+      "targetElement": "tablist with Dashboard, Inventory, and Events tabs; Select agent button",
+      "completionIndicator": "Configuration assessment scan results displayed with pass/fail status for agent checks",
+      "tks": [
+        "K0674",
+        "K0675",
+        "K0924",
+        "S0600"
+      ]
+    },
+    {
+      "id": "TASK-017",
+      "name": "Review malware detection dashboard",
+      "description": "Navigate to the Malware Detection module to examine IoC alerts from rootcheck, VirusTotal, and YARA rule groups, reviewing event trends and affected agents.",
+      "page": "Malware Detection",
+      "steps": [
+        "Navigate to Malware Detection module page",
+        "Observe the Dashboard tab is selected by default",
+        "Review the 'Agents evolution' panel for agent activity over time",
+        "Review the 'Events by rule group' panel for rootcheck/virustotal/yara distribution",
+        "Examine the 'Rule group' and 'Source file' panels for detection details",
+        "Review the 'Yara scanned files' and 'Rootcheck data title' panels",
+        "Check the 'Top 10 agents by rule group' and 'Rule description' panels"
+      ],
+      "targetElement": "Dashboard panels including Agents evolution, Events by rule group, Rule group, Source file, Yara scanned files, Rootcheck data title, Top 10 agents by rule group, Rule description",
+      "completionIndicator": "Malware detection dashboard displays with IoC alert panels populated",
+      "tks": [
+        "K0684",
+        "K0732",
+        "K0789",
+        "K0924",
+        "S0547",
+        "S0572",
+        "S0600"
+      ]
+    },
+    {
+      "id": "TASK-018",
+      "name": "Filter and search malware detection events",
+      "description": "Use the search bar and filter controls on the Malware Detection page to narrow down IoC events by rule group, agent, or time range for focused investigation.",
+      "page": "Malware Detection",
+      "steps": [
+        "Navigate to Malware Detection module page",
+        "Locate the DQL search bar with placeholder 'Search'",
+        "Enter a search query to filter malware events",
+        "Use the 'Date quick select' button to adjust the time range",
+        "Review the default filters: manager.name and rule.groups (rootcheck, virustotal, yara)",
+        "Click 'Add filter' to add additional filter criteria",
+        "Switch to the Events tab to view filtered event details"
+      ],
+      "targetElement": "DQL search bar, Date quick select button, Add filter button, Events tab",
+      "completionIndicator": "Malware detection events filtered and displayed matching search criteria",
+      "tks": [
+        "K0732",
+        "K0924",
+        "S0572",
+        "S0600",
+        "S0904"
+      ]
+    },
+    {
+      "id": "TASK-019",
+      "name": "Review MITRE ATT&CK dashboard for tactics and techniques",
+      "description": "Navigate to the MITRE ATT&CK module to examine alerts mapped to adversary tactics and techniques, reviewing attack distribution and affected agents.",
+      "page": "MITRE ATT&CK",
+      "steps": [
+        "Navigate to MITRE ATT&CK module page",
+        "Observe the Dashboard tab is selected with 4 tabs available: Dashboard, Intelligence, Framework, Events",
+        "Review the 'Alerts evolution over time' panel for temporal patterns",
+        "Examine the 'Top tactics' panel for most frequent adversary tactics",
+        "Review the 'Attacks by technique' panel for technique distribution",
+        "Check the 'Top tactics by agent' and 'Mitre techniques by agent' panels for per-agent breakdown"
+      ],
+      "targetElement": "Dashboard panels including Alerts evolution over time, Top tactics, Attacks by technique, Top tactics by agent, Mitre techniques by agent",
+      "completionIndicator": "MITRE ATT&CK dashboard displays with tactic and technique alert panels populated",
+      "tks": [
+        "K0684",
+        "K0789",
+        "K0831",
+        "K0844",
+        "K0924",
+        "S0572",
+        "S0904"
+      ]
+    },
+    {
+      "id": "TASK-020",
+      "name": "Explore MITRE ATT&CK Intelligence and Framework mapping",
+      "description": "Use the Intelligence and Framework tabs on the MITRE ATT&CK page to explore detailed technique descriptions and the full ATT&CK matrix mapping of detected alerts.",
+      "page": "MITRE ATT&CK",
+      "steps": [
+        "Navigate to MITRE ATT&CK module page",
+        "Switch to the Intelligence tab to explore technique details",
+        "Review technique descriptions and associated alerts",
+        "Switch to the Framework tab to view the full ATT&CK matrix",
+        "Identify techniques with the highest alert counts in the matrix",
+        "Use the DQL search bar to filter for specific tactics or techniques"
+      ],
+      "targetElement": "Intelligence tab and Framework tab in the MITRE ATT&CK tablist",
+      "completionIndicator": "MITRE ATT&CK framework matrix displayed with technique coverage visible",
+      "tks": [
+        "K0789",
+        "K0831",
+        "K0844",
+        "K0924",
+        "S0600"
+      ]
+    },
+    {
+      "id": "TASK-021",
+      "name": "Assess system and software inventory via IT Hygiene",
+      "description": "Navigate to the IT Hygiene module to review system inventory, software packages, running processes, network connections, and identity information across monitored agents.",
+      "page": "IT Hygiene",
+      "steps": [
+        "Navigate to IT Hygiene module page",
+        "Observe the 7-tab layout: Dashboard, System, Software, Processes, Network, Identity, Services",
+        "Review the Dashboard tab with overview panels including Package types, Top 5 destination/source ports, Processes start time",
+        "Switch to the System tab to review system inventory data",
+        "Switch to the Software tab to examine installed packages",
+        "Switch to the Processes tab to review running processes",
+        "Use the DQL search bar to filter inventory data"
+      ],
+      "targetElement": "tablist with Dashboard, System, Software, Processes, Network, Identity, Services tabs; DQL search bar",
+      "completionIndicator": "IT Hygiene inventory data displayed across system, software, and process tabs",
+      "tks": [
+        "K0674",
+        "K0744",
+        "K0848",
+        "K0924",
+        "S0600",
+        "S0645"
+      ]
+    },
+    {
+      "id": "TASK-022",
+      "name": "Review network and service configurations via IT Hygiene",
+      "description": "Use the Network, Identity, and Services tabs on the IT Hygiene page to assess network connections, user accounts, and running services across monitored agents.",
+      "page": "IT Hygiene",
+      "steps": [
+        "Navigate to IT Hygiene module page",
+        "Switch to the Network tab to review network connections and ports",
+        "Examine the Top 5 destination ports and Top 5 source ports panels",
+        "Switch to the Identity tab to review user account information",
+        "Switch to the Services tab to review running services",
+        "Use the 'Explore agent' button to focus on a specific agent",
+        "Apply filters to identify anomalous network activity or services"
+      ],
+      "targetElement": "Network, Identity, and Services tabs; Explore agent button",
+      "completionIndicator": "Network connections, user accounts, and running services data displayed for review",
+      "tks": [
+        "K0674",
+        "K0848",
+        "K0924",
+        "S0600"
+      ]
+    },
+    {
+      "id": "TASK-023",
+      "name": "Review PCI DSS compliance dashboard and controls",
+      "description": "Navigate to the PCI DSS module to review compliance status against Payment Card Industry Data Security Standard requirements, examining top requirements and agent alert distribution.",
+      "page": "PCI DSS",
+      "steps": [
+        "Navigate to PCI DSS module page",
+        "Observe the 3-tab layout: Dashboard, Controls, Events",
+        "Review the 'Top 10 PCI DSS requirements' panel for most triggered requirements",
+        "Examine the 'Top 10 agents by alerts count' panel for agent distribution",
+        "Review the 'Last alerts' panel for recent compliance events",
+        "Check the 'Requirements by agent' panel for per-agent compliance status",
+        "Switch to the Controls tab to review specific PCI DSS control requirements"
+      ],
+      "targetElement": "Dashboard panels including Top 10 PCI DSS requirements, Top 10 agents by alerts count, Last alerts, Requirements by agent; Controls tab",
+      "completionIndicator": "PCI DSS compliance dashboard displays with requirement and agent alert panels populated",
+      "tks": [
+        "K0675",
+        "K0723",
+        "K0918",
+        "K0924",
+        "S0600"
+      ]
+    },
+    {
+      "id": "TASK-024",
+      "name": "Review GDPR compliance dashboard and controls",
+      "description": "Navigate to the GDPR module to review compliance status against General Data Protection Regulation requirements, examining triggered requirements and agent alert distribution.",
+      "page": "GDPR",
+      "steps": [
+        "Navigate to GDPR module page",
+        "Observe the 3-tab layout: Dashboard, Controls, Events",
+        "Review the 'Top 10 agents by alerts number' panel for agent distribution",
+        "Examine the 'GDPR requirements' panel for triggered requirements",
+        "Review the 'Top requirements over time' panel for temporal trends",
+        "Check the 'Last alerts' and 'Requirements by agent' panels",
+        "Switch to the Controls tab to review specific GDPR control articles"
+      ],
+      "targetElement": "Dashboard panels including Top 10 agents by alerts number, GDPR requirements, Top requirements over time, Last alerts, Requirements by agent; Controls tab",
+      "completionIndicator": "GDPR compliance dashboard displays with requirement and agent alert panels populated",
+      "tks": [
+        "K0675",
+        "K0723",
+        "K0917",
+        "K0924",
+        "S0600"
+      ]
+    },
+    {
+      "id": "TASK-025",
+      "name": "Review HIPAA compliance dashboard and controls",
+      "description": "Navigate to the HIPAA module to review compliance status against Health Insurance Portability and Accountability Act requirements, examining triggered requirements and agent activity.",
+      "page": "HIPAA",
+      "steps": [
+        "Navigate to HIPAA module page",
+        "Observe the 3-tab layout: Dashboard, Controls, Events",
+        "Review the compliance requirement dashboard panels",
+        "Examine agent distribution across HIPAA requirements",
+        "Review the 'Last alerts' panel for recent compliance events",
+        "Switch to the Controls tab to review specific HIPAA control sections",
+        "Use the DQL search bar to filter for specific HIPAA requirement IDs"
+      ],
+      "targetElement": "Dashboard panels for HIPAA requirements and agent alerts; Controls tab; DQL search bar",
+      "completionIndicator": "HIPAA compliance dashboard displays with requirement and agent alert panels populated",
+      "tks": [
+        "K0675",
+        "K0723",
+        "K0919",
+        "K0924",
+        "S0600"
+      ]
+    },
+    {
+      "id": "TASK-026",
+      "name": "Review NIST 800-53 compliance dashboard and controls",
+      "description": "Navigate to the NIST 800-53 module to review compliance status against NIST Special Publication 800-53 security controls, examining most active agents, requirements distribution, and alert volume.",
+      "page": "NIST 800-53",
+      "steps": [
+        "Navigate to NIST 800-53 module page",
+        "Observe the 3-tab layout: Dashboard, Controls, Events",
+        "Review the 'Most active agents' panel for agent distribution",
+        "Examine the 'Top 10 requirements over time' panel for temporal trends",
+        "Review the 'Requirements distribution by agent' panel",
+        "Check the 'Alerts volume by agent' panel and 'Stats' panel (Total alerts, Max rule level detected)",
+        "Examine the 'Top 10 requirements' panel for most triggered NIST controls",
+        "Switch to the Controls tab to review specific NIST 800-53 control families"
+      ],
+      "targetElement": "Dashboard panels including Most active agents, Top 10 requirements over time, Requirements distribution by agent, Alerts volume by agent, Stats, Top 10 requirements; Controls tab",
+      "completionIndicator": "NIST 800-53 compliance dashboard displays with requirement distribution, agent alerts, and stats panels populated",
+      "tks": [
+        "K0675",
+        "K0723",
+        "K0924",
+        "S0600"
+      ]
+    },
+    {
+      "id": "TASK-027",
+      "name": "Review TSC compliance dashboard and controls",
+      "description": "Navigate to the TSC module to review compliance status against Trust Services Criteria for Security, Availability, Processing Integrity, Confidentiality, and Privacy.",
+      "page": "TSC",
+      "steps": [
+        "Navigate to TSC module page",
+        "Observe the 3-tab layout: Dashboard, Controls, Events",
+        "Review the compliance requirement dashboard panels",
+        "Examine agent distribution across TSC criteria",
+        "Review the 'Last alerts' panel for recent compliance events",
+        "Switch to the Controls tab to review specific TSC control criteria",
+        "Use the DQL search bar to filter for specific TSC requirement IDs"
+      ],
+      "targetElement": "Dashboard panels for TSC requirements and agent alerts; Controls tab; DQL search bar",
+      "completionIndicator": "TSC compliance dashboard displays with Trust Services Criteria alert panels populated",
+      "tks": [
+        "K0675",
+        "K0723",
+        "K0924",
+        "S0600"
+      ]
+    },
+    {
+      "id": "TASK-028",
+      "name": "Monitor Docker container security events",
+      "description": "Navigate to the Docker module to monitor container activity including creation, start, stop, and pause events, reviewing top images, event sources, and event timelines.",
+      "page": "Docker Monitoring",
+      "steps": [
+        "Navigate to Docker module page",
+        "Observe the 2-tab layout: Dashboard, Events",
+        "Review the 'Top 5 images' panel for most active container images",
+        "Examine the 'Top 5 events' panel for most frequent event types",
+        "Review the 'Events by source over time' panel for temporal patterns",
+        "Check the 'Events' panel for recent container activity",
+        "Use the DQL search bar with the default filter rule.groups: docker to refine results",
+        "Switch to the Events tab for detailed event listings"
+      ],
+      "targetElement": "Dashboard panels including Top 5 images, Top 5 events, Events by source over time, Events; DQL search bar with docker filter",
+      "completionIndicator": "Docker monitoring dashboard displays with container event panels populated",
+      "tks": [
+        "K0674",
+        "K0732",
+        "K0924",
+        "S0572",
+        "S0600"
+      ]
+    }
+  ],
+  "unmappableTks": {
+    "description": "TKS items that cannot be assessed through Wazuh's Dashboard UI. These require organizational knowledge, different tools, or activities outside host-based security monitoring. K0918, K0917, K0919, K0744, and S0547 were reclassified to tasks in US-014 (K0918 → TASK-023/PCI DSS; K0917 → TASK-024/GDPR; K0919 → TASK-025/HIPAA; K0744 → TASK-021/IT Hygiene OS/software inventory; S0547 → TASK-017/Malware Detection IoC identification).",
+    "categories": {
+      "legal-regulatory-policy": {
+        "description": "Legal, regulatory, or organizational policy knowledge not assessable via tool UI",
+        "tks": [
+          "K0676",
+          "K0677",
+          "K0701",
+          "K0709",
+          "K0784",
+          "K0892",
+          "K0934"
+        ]
+      },
+      "non-network-domain": {
+        "description": "Knowledge or skills in domains outside Wazuh's monitoring and alerting scope",
+        "tks": [
+          "K0018",
+          "K0068",
+          "K0689",
+          "K0707",
+          "K0743",
+          "K0747",
+          "K0756",
+          "K0781",
+          "K0811",
+          "K0813",
+          "K0898",
+          "K0937",
+          "K0942",
+          "K0948",
+          "S0077",
+          "S0446",
+          "S0552",
+          "S0566",
+          "S0574",
+          "S0578",
+          "S0592",
+          "S0597",
+          "S0643",
+          "S0719",
+          "S0804"
+        ]
+      },
+      "requires-different-tools": {
+        "description": "Skills requiring tools or activities Wazuh does not provide",
+        "tks": [
+          "K0691",
+          "K0692",
+          "K0757",
+          "K0760",
+          "K0772",
+          "K0797",
+          "K0805",
+          "K0857",
+          "K0956",
+          "K1108",
+          "S0591",
+          "S0615",
+          "S0651"
+        ]
+      }
+    }
+  }
+}
